@@ -1,0 +1,3139 @@
+[
+  {
+    "name": "Pointer",
+    "source": "Magic UI",
+    "group": "Component",
+    "summary": "Replace the cursor inside a hover region with a React element. Try a pulsing heart, a colored arrow, a custom shape or an emoji.",
+    "url": "https://magicui.design/docs/components/pointer",
+    "repo": "https://github.com/magicuidesign/magicui",
+    "install": "pnpm dlx shadcn@latest add @magicui/pointer",
+    "usage": "Manual setup requires motion and the cn utility. Place the client component in components/ui/pointer.tsx and check its imports. Nest Pointer inside the target container. Keep touch and keyboard actions independent of hover.",
+    "example": "import { Pointer } from \"@/components/ui/pointer\"\n\n<div className=\"relative\">\n  Explore<Pointer><span>✦</span></Pointer>\n</div>",
+    "props": {
+      "ref?": "Ref<HTMLDivElement> · DOM reference",
+      "className?": "string · CSS classes",
+      "style?": "MotionStyle · inline values",
+      "children?": "ReactNode | MotionValueNumber | MotionValueString · pointer contents"
+    },
+    "links": {
+      "Registry source": "https://magicui.design/r/pointer.json",
+      "Report an issue": "https://github.com/magicuidesign/magicui/issues/new?title=%5Bbug%5D%3A+%2Fdocs%2Fcomponents%2Fpointer&labels=bug&labels=documentation&template=bug_report.yml",
+      "Request a feature": "https://github.com/magicuidesign/magicui/issues/new?title=%5Bfeat%5D%3A+%2Fdocs%2Fcomponents%2Fpointer&labels=enhancement&template=feature_request.yml",
+      "Edit this page": "https://github.com/magicuidesign/magicui/edit/main/apps/www/content/docs/components/pointer.mdx",
+      "Demo source": "https://magicui.design/r/pointer-demo-1.json",
+      "Introduction": "https://magicui.design/docs",
+      "Installation": "https://magicui.design/docs/installation",
+      "MCP": "https://magicui.design/docs/mcp",
+      "Story": "https://magicui.design/docs/story",
+      "Legacy": "https://magicui.design/docs/legacy",
+      "CodeForge": "https://magicui.design/docs/templates/codeforge",
+      "AI Agent": "https://magicui.design/docs/templates/agent",
+      "Dev Tool": "https://magicui.design/docs/templates/devtool",
+      "Mobile": "https://magicui.design/docs/templates/mobile",
+      "SaaS": "https://magicui.design/docs/templates/saas",
+      "Startup": "https://magicui.design/docs/templates/startup",
+      "Portfolio": "https://magicui.design/docs/templates/portfolio",
+      "Changelog": "https://magicui.design/docs/templates/changelog",
+      "Blog": "https://magicui.design/docs/templates/blog",
+      "Author": "https://twitter.com/dillionverma",
+      "Docs": "https://magicui.design/docs"
+    },
+    "author": "dillion"
+  },
+  {
+    "name": "Ponytail",
+    "source": "Extras",
+    "group": "Engineering",
+    "summary": "Choose the smallest change that fully solves a coding task. Check existing capabilities before adding code or dependencies.",
+    "repo": "https://github.com/DietrichGebert/ponytail",
+    "url": "https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail/SKILL.md",
+    "install": "npx skills add DietrichGebert/ponytail"
+  },
+  {
+    "name": "pstack",
+    "source": "Extras",
+    "group": "Engineering",
+    "summary": "A standalone mirror of Cursor’s engineering toolkit. Start with poteto-mode for the full workflow or inspect individual skills and their dependencies.",
+    "repo": "https://github.com/backnotprop/pstack",
+    "url": "https://github.com/cursor/plugins/blob/main/pstack/skills/poteto-mode/SKILL.md",
+    "install": "npx skills add backnotprop/pstack",
+    "links": {
+      "Upstream package": "https://github.com/cursor/plugins/tree/main/pstack",
+      "Mirror notes": "https://github.com/backnotprop/pstack/blob/main/MIRROR.md"
+    }
+  },
+  {
+    "name": "Thermo-Nuclear Code Quality Review",
+    "source": "Extras",
+    "group": "Engineering",
+    "summary": "Review maintainability, especially weak abstractions, sprawling files and tangled conditionals.",
+    "repo": "https://github.com/cursor/plugins",
+    "url": "https://github.com/cursor/plugins/blob/main/cursor-team-kit/skills/thermo-nuclear-code-quality-review/SKILL.md",
+    "install": "npx skills add cursor/plugins --skill thermo-nuclear-code-quality-review"
+  },
+  {
+    "name": "Apple Design",
+    "source": "Logiaweb",
+    "group": "Motion",
+    "summary": "Tune press feedback, inertia and gestures for Apple-style interactions.",
+    "url": "https://logiaweb.net/hub/library/skills/apple-design",
+    "author": "Emil Kowalski",
+    "pricing": "Free",
+    "platforms": "Claude Code Codex",
+    "related": [
+      "cinetic",
+      "scroll-animation-hero-clip",
+      "motion-design-skill",
+      "gsap"
+    ],
+    "usage": "Run the listed command, then start a fresh agent session.",
+    "repo": "https://github.com/emilkowalski/skills/tree/main/skills/apple-design",
+    "install": "npx skills add emilkowalski/skills --skill apple-design"
+  },
+  {
+    "name": "Awwwards",
+    "source": "Logiaweb",
+    "group": "Build",
+    "summary": "Create and browser-test a site from a brief. Requires Node 22.20 or newer. Invoke /awwwards.",
+    "url": "https://logiaweb.net/hub/library/skills/awwwards",
+    "author": "Julio Barbosa",
+    "pricing": "Free",
+    "platforms": "Claude Code Codex",
+    "related": [
+      "design-to-code",
+      "frontend-design",
+      "figma-design-to-code",
+      "shadcn"
+    ],
+    "usage": "Run the listed command, then start a fresh agent session.",
+    "repo": "https://github.com/juliobsz/skills",
+    "install": "npx skills add juliobsz/skills -g"
+  },
+  {
+    "name": "Break UI",
+    "source": "Logiaweb",
+    "group": "Polish",
+    "summary": "Stress-test layouts with empty collections, long labels and large numbers.",
+    "url": "https://logiaweb.net/hub/library/skills/break-ui",
+    "author": "Emil Kowalski",
+    "pricing": "Free",
+    "platforms": "Claude Code Codex",
+    "related": [
+      "limora-unslop",
+      "unslop",
+      "make-interfaces-feel-better",
+      "web-design-guidelines"
+    ],
+    "usage": "Run the listed command, then start a fresh agent session.",
+    "repo": "https://github.com/emilkowalski/skills/tree/main/skills/break-ui",
+    "install": "npx skills add emilkowalski/skills --skill break-ui"
+  },
+  {
+    "name": "Cinetic",
+    "source": "Logiaweb",
+    "group": "Motion",
+    "summary": "Produce scripted product films with timed artwork, audio and export checks.",
+    "url": "https://logiaweb.net/hub/library/skills/cinetic",
+    "author": "Leon Lin",
+    "pricing": "Free",
+    "platforms": "Claude Code Codex",
+    "related": [
+      "scroll-animation-hero-clip",
+      "motion-design-skill",
+      "apple-design",
+      "gsap"
+    ],
+    "usage": "Run the listed command, then start a fresh agent session.",
+    "repo": "https://github.com/Leonxlnx/cinetic",
+    "install": "npx skills add Leonxlnx/cinetic --skill cinetic-studio"
+  },
+  {
+    "name": "design-to-code",
+    "source": "Logiaweb",
+    "group": "Build",
+    "summary": "Rebuild a reference image or Figma layout and compare the responsive result with the original.",
+    "url": "https://logiaweb.net/hub/library/skills/design-to-code",
+    "author": "Athrix",
+    "pricing": "Free",
+    "platforms": "Claude Code Codex",
+    "related": [
+      "awwwards",
+      "frontend-design",
+      "figma-design-to-code",
+      "shadcn"
+    ],
+    "usage": "Run the listed command, then start a fresh agent session.",
+    "repo": "https://github.com/Atharvsinh-codez/skills",
+    "install": "npx skills add Atharvsinh-codez/skills"
+  },
+  {
+    "name": "Figma Design to Code",
+    "source": "Logiaweb",
+    "group": "Build",
+    "summary": "Connect Figma MCP, sign in and provide a frame URL to reproduce its typography and layout.",
+    "url": "https://logiaweb.net/hub/library/skills/figma-design-to-code",
+    "author": "Figma",
+    "pricing": "Free",
+    "platforms": "Claude Code Codex",
+    "related": [
+      "design-to-code",
+      "awwwards",
+      "frontend-design",
+      "shadcn"
+    ],
+    "usage": "Run the listed command, then start a fresh agent session.",
+    "repo": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-design-to-code",
+    "install": "claude plugin install figma@claude-plugins-official"
+  },
+  {
+    "name": "Frontend Design",
+    "source": "Logiaweb",
+    "group": "Build",
+    "summary": "Choose a visual direction before implementing a page.",
+    "url": "https://logiaweb.net/hub/library/skills/frontend-design",
+    "author": "Anthropic",
+    "pricing": "Free",
+    "platforms": "Claude Code Codex",
+    "related": [
+      "design-to-code",
+      "awwwards",
+      "figma-design-to-code",
+      "shadcn"
+    ],
+    "usage": "Run the listed command, then start a fresh agent session.",
+    "repo": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+    "install": "npx skills add anthropics/skills --skill frontend-design"
+  },
+  {
+    "name": "GSAP",
+    "source": "Logiaweb",
+    "group": "Motion",
+    "summary": "Coordinate pinned sections, text reveals and scrolling with GSAP timelines and ScrollTrigger.",
+    "url": "https://logiaweb.net/hub/library/skills/gsap",
+    "author": "GreenSock",
+    "pricing": "Free",
+    "platforms": "Claude Code Codex",
+    "related": [
+      "cinetic",
+      "scroll-animation-hero-clip",
+      "motion-design-skill",
+      "apple-design"
+    ],
+    "usage": "Run the listed command, then start a fresh agent session.",
+    "repo": "https://github.com/greensock/gsap-skills",
+    "install": "npx skills add greensock/gsap-skills"
+  },
+  {
+    "name": "Hairline Create",
+    "source": "Logiaweb",
+    "group": "Design",
+    "summary": "Generate interactive isometric line art. Give /hairline-create a subject.",
+    "url": "https://logiaweb.net/hub/library/skills/hairline-create",
+    "author": "Lucas Markes",
+    "pricing": "Free",
+    "platforms": "Claude Code Codex",
+    "related": [
+      "icon-design",
+      "oil-ui",
+      "kubai-icons",
+      "stageshow"
+    ],
+    "usage": "Run the listed command, then start a fresh agent session.",
+    "repo": "https://github.com/lucasmarkes/hairline/tree/main/skills/hairline-create",
+    "install": "npx skills add lucasmarkes/hairline --skill hairline-create"
+  },
+  {
+    "name": "Icon Design",
+    "source": "Logiaweb",
+    "group": "Design",
+    "summary": "Audit or draw SVG sets and check optical alignment at small sizes on both themes.",
+    "url": "https://logiaweb.net/hub/library/skills/icon-design",
+    "author": "Jaksenc",
+    "pricing": "Free",
+    "platforms": "Claude Code Codex",
+    "related": [
+      "oil-ui",
+      "kubai-icons",
+      "stageshow",
+      "taste"
+    ],
+    "usage": "Run the listed command, then start a fresh agent session.",
+    "repo": "https://github.com/Jaksenc/icon-design",
+    "install": "npx skills add Jaksenc/icon-design -g"
+  },
+  {
+    "name": "Impeccable",
+    "source": "Logiaweb",
+    "group": "Design",
+    "summary": "Initialize a product-specific design language with /impeccable init.",
+    "url": "https://logiaweb.net/hub/library/skills/impeccable",
+    "author": "Paul Bakaus",
+    "pricing": "Free",
+    "platforms": "Claude Code Codex",
+    "related": [
+      "icon-design",
+      "oil-ui",
+      "kubai-icons",
+      "stageshow"
+    ],
+    "usage": "Run the listed command, then start a fresh agent session. Run it from the project directory.",
+    "repo": "https://github.com/pbakaus/impeccable",
+    "install": "npx impeccable install"
+  },
+  {
+    "name": "Kubai Icons",
+    "source": "Logiaweb",
+    "group": "Design",
+    "summary": "Draw animated feature icons and check them at interface scale.",
+    "url": "https://logiaweb.net/hub/library/skills/kubai-icons",
+    "author": "Kubai087",
+    "pricing": "Free",
+    "platforms": "Claude Code Codex",
+    "related": [
+      "icon-design",
+      "oil-ui",
+      "stageshow",
+      "taste"
+    ],
+    "usage": "Run the listed command, then start a fresh agent session.",
+    "repo": "https://github.com/kubai087/kubai-icons",
+    "install": "git clone https://github.com/kubai087/kubai-icons.git ~/.claude/skills/kubai-icons"
+  },
+  {
+    "name": "Limora Unslop",
+    "source": "Logiaweb",
+    "group": "Polish",
+    "summary": "Rework a screen around a product detail using Limora-generated visuals. Create a Limora account and connect MCP before invoking /limora-unslop.",
+    "url": "https://logiaweb.net/hub/library/skills/limora-unslop",
+    "author": "Adrien Ninet",
+    "pricing": "Free",
+    "platforms": "Claude Code Codex Limora AI",
+    "related": [
+      "unslop",
+      "make-interfaces-feel-better",
+      "web-design-guidelines",
+      "playwright-cli"
+    ],
+    "usage": "Run the listed command, then start a fresh agent session.",
+    "repo": "https://github.com/Logiaweb/limora-unslop",
+    "install": "git clone https://github.com/Logiaweb/limora-unslop ~/.claude/skills/limora-unslop\nclaude mcp add --transport http limora https://limora.ai/mcp"
+  },
+  {
+    "name": "Make Interfaces Feel Better",
+    "source": "Logiaweb",
+    "group": "Polish",
+    "summary": "Refine alignment, elevation, transitions and interaction states.",
+    "url": "https://logiaweb.net/hub/library/skills/make-interfaces-feel-better",
+    "author": "Jakub Krehel",
+    "pricing": "Free",
+    "platforms": "Claude Code Codex",
+    "related": [
+      "limora-unslop",
+      "unslop",
+      "web-design-guidelines",
+      "playwright-cli"
+    ],
+    "usage": "Run the listed command, then start a fresh agent session.",
+    "repo": "https://github.com/jakubkrehel/make-interfaces-feel-better",
+    "install": "npx skills add jakubkrehel/make-interfaces-feel-better"
+  },
+  {
+    "name": "Motion Design Skill",
+    "source": "Logiaweb",
+    "group": "Motion",
+    "summary": "Plan rhythm, easing and sequence across CSS, Motion, GSAP, springs and Lottie.",
+    "url": "https://logiaweb.net/hub/library/skills/motion-design-skill",
+    "author": "LottieFiles",
+    "pricing": "Free",
+    "platforms": "Claude Code Codex",
+    "related": [
+      "cinetic",
+      "scroll-animation-hero-clip",
+      "apple-design",
+      "gsap"
+    ],
+    "usage": "Run the listed command, then start a fresh agent session.",
+    "repo": "https://github.com/LottieFiles/motion-design-skill",
+    "install": "npx skills add LottieFiles/motion-design-skill"
+  },
+  {
+    "name": "Oil UI",
+    "source": "Logiaweb",
+    "group": "Design",
+    "summary": "Compare three layout directions and validate the chosen interface in a browser.",
+    "url": "https://logiaweb.net/hub/library/skills/oil-ui",
+    "author": "Zhihuang Lin",
+    "pricing": "Free",
+    "platforms": "Claude Code Codex",
+    "related": [
+      "icon-design",
+      "kubai-icons",
+      "stageshow",
+      "taste"
+    ],
+    "usage": "Run the listed command, then start a fresh agent session.",
+    "repo": "https://github.com/oil-oil/oil-ui",
+    "install": "npx skills add oil-oil/oil-ui --skill oil-ui"
+  },
+  {
+    "name": "Playwright CLI",
+    "source": "Logiaweb",
+    "group": "Polish",
+    "summary": "Use browser actions and page captures to inspect a running site.",
+    "url": "https://logiaweb.net/hub/library/skills/playwright-cli",
+    "author": "Microsoft",
+    "pricing": "Free",
+    "platforms": "Claude Code Codex",
+    "related": [
+      "limora-unslop",
+      "unslop",
+      "make-interfaces-feel-better",
+      "web-design-guidelines"
+    ],
+    "usage": "Run the listed command, then start a fresh agent session. Run it from the project directory.",
+    "repo": "https://github.com/microsoft/playwright-cli",
+    "install": "npm install -g @playwright/cli@latest && playwright-cli install --skills"
+  },
+  {
+    "name": "Remotion",
+    "source": "Logiaweb",
+    "group": "Motion",
+    "summary": "Render React product animations to MP4.",
+    "url": "https://logiaweb.net/hub/library/skills/remotion",
+    "author": "Remotion",
+    "pricing": "Free",
+    "platforms": "Claude Code Codex",
+    "related": [
+      "cinetic",
+      "scroll-animation-hero-clip",
+      "motion-design-skill",
+      "apple-design"
+    ],
+    "usage": "Run the listed command, then start a fresh agent session.",
+    "repo": "https://github.com/remotion-dev/skills",
+    "install": "npx skills add remotion-dev/skills"
+  },
+  {
+    "name": "Run the Council",
+    "source": "Logiaweb",
+    "group": "Decide",
+    "summary": "Compare two options through five independent advisory perspectives.",
+    "url": "https://logiaweb.net/hub/library/skills/run-the-council",
+    "author": "Remy Gaskell",
+    "pricing": "Free",
+    "platforms": "Claude Code Codex",
+    "related": [
+      "cinetic",
+      "icon-design",
+      "oil-ui",
+      "limora-unslop"
+    ],
+    "usage": "Run the listed command, then start a fresh agent session.",
+    "repo": "https://github.com/aiwithremy/claude-skills-llm-council",
+    "install": "npx skills add aiwithremy/claude-skills-llm-council"
+  },
+  {
+    "name": "Scroll animation hero clip",
+    "source": "Logiaweb",
+    "group": "Motion",
+    "summary": "Supply a product image or description in Limora, run Vinci and map the exported frames to scroll progress. No GitHub destination was supplied.",
+    "url": "https://logiaweb.net/hub/library/skills/scroll-animation-hero-clip",
+    "author": "@bootdevs2",
+    "pricing": "Free",
+    "platforms": "Claude Code Codex Limora AI",
+    "related": [
+      "cinetic",
+      "motion-design-skill",
+      "apple-design",
+      "gsap"
+    ],
+    "usage": "Open the linked Limora skill.",
+    "links": {
+      "Run with Vinci": "https://limora.ai/app/community?skill=v17dwtjxj29jkq2pdq1fpp05698jmzf5"
+    }
+  },
+  {
+    "name": "shadcn",
+    "source": "Logiaweb",
+    "group": "Build",
+    "summary": "Build pages using shadcn components and conventions.",
+    "url": "https://logiaweb.net/hub/library/skills/shadcn",
+    "author": "shadcn",
+    "pricing": "Free",
+    "platforms": "Claude Code Codex",
+    "related": [
+      "design-to-code",
+      "awwwards",
+      "frontend-design",
+      "figma-design-to-code"
+    ],
+    "usage": "Run the listed command, then start a fresh agent session.",
+    "repo": "https://github.com/shadcn-ui/ui/tree/main/skills/shadcn",
+    "install": "npx skills add shadcn/ui"
+  },
+  {
+    "name": "Stageshow",
+    "source": "Logiaweb",
+    "group": "Design",
+    "summary": "Prototype React feature demos, cursor interactions and hero sequences, then record the result.",
+    "url": "https://logiaweb.net/hub/library/skills/stageshow",
+    "author": "Benji Taylor",
+    "pricing": "Free",
+    "platforms": "Claude Code Codex",
+    "related": [
+      "icon-design",
+      "oil-ui",
+      "kubai-icons",
+      "taste"
+    ],
+    "usage": "Run the listed command, then start a fresh agent session.",
+    "repo": "https://github.com/benjitaylor/skills",
+    "install": "npx skills add benjitaylor/skills --skill stageshow"
+  },
+  {
+    "name": "Taste",
+    "source": "Logiaweb",
+    "group": "Design",
+    "summary": "Direct typography, composition and movement for a landing page.",
+    "url": "https://logiaweb.net/hub/library/skills/taste",
+    "author": "Leon Lin",
+    "pricing": "Free",
+    "platforms": "Claude Code Codex",
+    "related": [
+      "icon-design",
+      "oil-ui",
+      "kubai-icons",
+      "stageshow"
+    ],
+    "usage": "Run the listed command, then start a fresh agent session.",
+    "repo": "https://github.com/Leonxlnx/taste-skill",
+    "install": "npx skills add Leonxlnx/taste-skill"
+  },
+  {
+    "name": "unslop",
+    "source": "Logiaweb",
+    "group": "Polish",
+    "summary": "Redesign a generic interface around its content. Invoke /unslop with the target screen.",
+    "url": "https://logiaweb.net/hub/library/skills/unslop",
+    "author": "Damir Sokolovsky",
+    "pricing": "Free",
+    "platforms": "Claude Code Codex",
+    "related": [
+      "limora-unslop",
+      "make-interfaces-feel-better",
+      "web-design-guidelines",
+      "playwright-cli"
+    ],
+    "usage": "Run the listed command, then start a fresh agent session.",
+    "repo": "https://github.com/heydamir/unslop",
+    "install": "claude plugin install unslop --marketplace heydamir/unslop"
+  },
+  {
+    "name": "Web Design Guidelines",
+    "source": "Logiaweb",
+    "group": "Polish",
+    "summary": "Review site implementation against Vercel’s interface guidelines.",
+    "url": "https://logiaweb.net/hub/library/skills/web-design-guidelines",
+    "author": "Vercel",
+    "pricing": "Free",
+    "platforms": "Claude Code Codex",
+    "related": [
+      "limora-unslop",
+      "unslop",
+      "make-interfaces-feel-better",
+      "playwright-cli"
+    ],
+    "usage": "Run the listed command, then start a fresh agent session.",
+    "repo": "https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines",
+    "install": "npx skills add vercel-labs/agent-skills --skill web-design-guidelines"
+  },
+  {
+    "name": "svg-3d-design",
+    "source": "ChatGPT",
+    "group": "svg-3d-design",
+    "summary": "Use when a visual reference would improve an SVG illustration, custom icon or original 3D asset, or when creating functional 3D parts with dimensions, fit or parametric CAD."
+  },
+  {
+    "name": "juice",
+    "source": "ChatGPT",
+    "group": "juice",
+    "summary": "Evaluate the visual direction of a design."
+  },
+  {
+    "name": "agency-market-sentiment",
+    "source": "ChatGPT",
+    "group": "tinyfish",
+    "summary": "Market Sentiment role in the TinyFish Hire Your Agency bundle."
+  },
+  {
+    "name": "enrich-list",
+    "source": "ChatGPT",
+    "group": "tinyfish",
+    "summary": "Fill in missing details for a list the user already has, using TinyFish Datasets: one row per item they supplied, with the requested fields found on the web."
+  },
+  {
+    "name": "find-leads",
+    "source": "ChatGPT",
+    "group": "tinyfish",
+    "summary": "Build a lead list from the web as a table with TinyFish Datasets: companies, suppliers, vendors, partners, investors, or people in public professional roles, each row with the same fields."
+  },
+  {
+    "name": "google-forms",
+    "source": "ChatGPT",
+    "group": "tinyfish",
+    "summary": "Create, edit, test, and read responses for Google Forms in the user's own Google account with TinyFish browser automation: surveys, sign-up sheets, RSVPs, quizzes, feedback and order forms."
+  },
+  {
+    "name": "job-postings",
+    "source": "ChatGPT",
+    "group": "tinyfish",
+    "summary": "Find current job listings that fit the user on job boards such as LinkedIn and Indeed, using TinyFish browser automation."
+  },
+  {
+    "name": "listing-watch",
+    "source": "ChatGPT",
+    "group": "tinyfish",
+    "summary": "Watch for new listings that match what the user is looking for, such as a used item, a home to rent or buy, or a vehicle, with a TinyFish Monitor that checks on a schedule and reports new matches."
+  },
+  {
+    "name": "market-landscape",
+    "source": "ChatGPT",
+    "group": "tinyfish",
+    "summary": "Research a market, a set of competitors, or a business or product opportunity with TinyFish deep research, and return a cited landscape report: size, players, pricing and gaps."
+  },
+  {
+    "name": "meta-ads-campaign",
+    "source": "ChatGPT",
+    "group": "tinyfish",
+    "summary": "Research the ads competitors are running in the Meta Ad Library and plan a Facebook and Instagram ad campaign from them, using TinyFish browser automation."
+  },
+  {
+    "name": "onboarding",
+    "source": "ChatGPT",
+    "group": "tinyfish",
+    "summary": "Get started with TinyFish: what its tools do and which one fits a task."
+  },
+  {
+    "name": "product-prices",
+    "source": "ChatGPT",
+    "group": "tinyfish",
+    "summary": "Build a table of products with their prices from a store, a marketplace, or a list of products the user supplies, using TinyFish Datasets: one row per product with price, currency, availability and link."
+  },
+  {
+    "name": "ad-variation",
+    "source": "ChatGPT",
+    "group": "openart",
+    "summary": "Create, remake, edit, or revise complete presenter-led ads and video variations through OpenArt MCP."
+  },
+  {
+    "name": "hook-variants",
+    "source": "ChatGPT",
+    "group": "openart",
+    "summary": "Create complete performance ad videos with different opening hooks through OpenArt MCP from a product brief, reference images, or prompts."
+  },
+  {
+    "name": "performance-ads",
+    "source": "ChatGPT",
+    "group": "openart",
+    "summary": "Create, adapt, or revise paid social feed ads through OpenArt MCP from products, briefs, references, approved copy, or existing results."
+  },
+  {
+    "name": "pgc",
+    "source": "ChatGPT",
+    "group": "openart",
+    "summary": "Generate professional presenter-led PGC footage with Seedance through OpenArt MCP."
+  },
+  {
+    "name": "product-listing-video",
+    "source": "ChatGPT",
+    "group": "openart",
+    "summary": "Create, adapt or revise product listing videos through OpenArt MCP, especially Amazon-style product-detail media galleries alongside product images."
+  },
+  {
+    "name": "shot-plan",
+    "source": "ChatGPT",
+    "group": "openart",
+    "summary": "Plan and generate non-advertising video through OpenArt MCP when no more specific skill fits - short films, short dramas, animation, comedy sketches, music and mood pieces, explainers, personal and occasion videos."
+  },
+  {
+    "name": "talking-head",
+    "source": "ChatGPT",
+    "group": "openart",
+    "summary": "Build Talking Head Video through OpenArt MCP when one person addressing the camera is the main format."
+  },
+  {
+    "name": "tvc",
+    "source": "ChatGPT",
+    "group": "openart",
+    "summary": "Create, adapt, or revise brand commercials with OpenArt MCP, from product images, briefs, reference films, scripts, or existing results."
+  },
+  {
+    "name": "ugc",
+    "source": "ChatGPT",
+    "group": "openart",
+    "summary": "Create, adapt or revise phone-native UGC ads through OpenArt MCP."
+  },
+  {
+    "name": "video-resize",
+    "source": "ChatGPT",
+    "group": "openart",
+    "summary": "Change the aspect ratio of an existing video with the shot-plan workflow, for example a landscape video to 9:16 for TikTok, Reels or Shorts, or a vertical one to 16:9 for YouTube."
+  },
+  {
+    "name": "library",
+    "source": "ChatGPT",
+    "group": "openai-library",
+    "summary": "Use for file and folder requests, native Library links (including Goal plan files), workspace inventory, generated images and saving deliverables, including code, tests and outputs from other skills."
+  },
+  {
+    "name": "library-file-and-goal-links",
+    "source": "ChatGPT",
+    "group": "openai-library",
+    "summary": "Use for a native ChatGPT Library file link, including a link to a Goal plan file."
+  },
+  {
+    "name": "template-creator",
+    "source": "ChatGPT",
+    "group": "template-creator",
+    "summary": "Create or update an installable personal ChatGPT artifact-template skill from a reference document, presentation, spreadsheet, Google Docs, Slides, or Sheets link, ImageGen or Product Design image, email, Slack message, or Site project."
+  },
+  {
+    "name": "skill-creator",
+    "source": "ChatGPT",
+    "group": "work-skill-creator",
+    "summary": "Guide for creating, installing, updating, uninstalling, and deleting effective skills."
+  },
+  {
+    "name": "static-app-previews",
+    "source": "ChatGPT",
+    "group": "static-app-previews",
+    "summary": "Deliver self-contained static web app previews for requests asking for a custom game, app, website, interactive demo, UI prototype, or widget that can be rendered from one complete HTML, JSX, or TSX file."
+  },
+  {
+    "name": "maintain-space",
+    "source": "ChatGPT",
+    "group": "pages",
+    "summary": "Keep existing ChatGPT Pages or a Space current from new evidence, including scheduled Page upkeep and hosted Auto update runs."
+  },
+  {
+    "name": "manage-schedules",
+    "source": "ChatGPT",
+    "group": "pages",
+    "summary": "Review a ChatGPT Space page and its schedules, recommend useful recurring work, and create, update, or remove scheduled automations."
+  },
+  {
+    "name": "organize-space",
+    "source": "ChatGPT",
+    "group": "pages",
+    "summary": "Organize existing ChatGPT Pages and Space structure when the user requests changes to that structure."
+  },
+  {
+    "name": "page-comments",
+    "source": "ChatGPT",
+    "group": "pages",
+    "summary": "Use for tasks sent from a Page comment or requests to reply to an existing discussion on a text Page, slide or workbook."
+  },
+  {
+    "name": "write-page",
+    "source": "ChatGPT",
+    "group": "pages",
+    "summary": "Create or edit Pages."
+  },
+  {
+    "name": "answers-charts",
+    "source": "ChatGPT",
+    "group": "answers-charts",
+    "summary": "Use when a chart would communicate a categorical comparison, trend, composition, or numeric relationship more clearly than prose."
+  },
+  {
+    "name": "control-browser",
+    "source": "ChatGPT",
+    "group": "browser",
+    "summary": "Read tabs in Chat mode or control the user's connected local browser in Work mode through the ChatGPT browser extension for navigation, page inspection, and UI actions."
+  },
+  {
+    "name": "visualize",
+    "source": "ChatGPT",
+    "group": "work-visualize",
+    "summary": "Create visualizations and interactive tools directly in conversation."
+  },
+  {
+    "name": "sites",
+    "source": "ChatGPT",
+    "group": "sites",
+    "summary": "Use Sites when the user wants a website built for them (including a landing page, portfolio, dashboard, portal, tracker, hub, game, event registration, or tool), requests changes to a website already built with Sites, wants to publish a website with Sites, or wants to manage Sites hosting."
+  },
+  {
+    "name": "sites-remix",
+    "source": "ChatGPT",
+    "group": "sites",
+    "summary": "Remix a Site built with the Sites plugin into a new Site."
+  },
+  {
+    "name": "answers-learning",
+    "source": "ChatGPT",
+    "group": "answers-learning",
+    "summary": "Use when the user explicitly requests an objective multiple-choice knowledge quiz or pronunciation help."
+  },
+  {
+    "name": "writing-blocks",
+    "source": "ChatGPT",
+    "group": "writing-blocks",
+    "summary": "Present complete drafts of requested text in a writing block, including emails, messages, social posts, bios, blurbs, statements, and individual paragraphs."
+  },
+  {
+    "name": "answers-images",
+    "source": "ChatGPT",
+    "group": "answers-images",
+    "summary": "Use when retrieved images would visually ground or meaningfully improve an answer."
+  },
+  {
+    "name": "plugin-management",
+    "source": "ChatGPT",
+    "group": "plugin-management",
+    "summary": "Find plugins and manage app connections and permissions."
+  },
+  {
+    "name": "answers-image-picker",
+    "source": "ChatGPT",
+    "group": "answers-image-picker",
+    "summary": "Use to generate three comparable imagegen previews in the background and present them as a three-card visual choice, with no user-visible commentary before the picker, when that choice should materially change what you build next."
+  },
+  {
+    "name": "create-pet",
+    "source": "ChatGPT",
+    "group": "work-pets",
+    "summary": "Create, repair, validate, preview, upload, or activate an animated v2 pet in ChatGPT Work mode from a character idea, brand cue, or reference image."
+  },
+  {
+    "name": "pets",
+    "source": "ChatGPT",
+    "group": "work-pets",
+    "summary": "List, inspect, select, download, or delete animated pets in ChatGPT Work mode."
+  },
+  {
+    "name": "update-pet",
+    "source": "ChatGPT",
+    "group": "work-pets",
+    "summary": "Inspect, validate, preview, repair, or update a custom pet in ChatGPT Work mode, including its name, description, or sprite sheet."
+  },
+  {
+    "name": "personal-context",
+    "source": "ChatGPT",
+    "group": "personal-context",
+    "summary": "Use this skill when either of the following situations are true."
+  },
+  {
+    "name": "video-understanding",
+    "source": "ChatGPT",
+    "group": "video-tool",
+    "summary": "Use video_view throughout visual and audio inspection of an attached video, including timelines, speech, silent clips, event counts, and follow-up questions about a specific moment."
+  },
+  {
+    "name": "answers-ask-user-input",
+    "source": "ChatGPT",
+    "group": "answers-ask-user-input",
+    "summary": "Use when a small amount of missing context would materially improve the answer and tappable options plus a free-text answer can gather it efficiently."
+  },
+  {
+    "name": "superdesign",
+    "source": "ChatGPT",
+    "group": "superdesign",
+    "summary": "Design or redesign frontend UI, presentations, and graphics on the Superdesign canvas with a choice of leading AI models."
+  },
+  {
+    "name": "ai-graphic-design",
+    "source": "ChatGPT",
+    "group": "ai-graphic-design",
+    "summary": "Create and iterate visual work on the Superdesign infinite canvas."
+  },
+  {
+    "name": "auth0",
+    "source": "ChatGPT",
+    "group": "auth0",
+    "summary": "Integrate Auth0 authentication and protect application APIs."
+  },
+  {
+    "name": "ansight-annotate-session",
+    "source": "ChatGPT",
+    "group": "ansight",
+    "summary": "Add, update, verify, or remove timeline and UI-anchored annotations on one Ansight session."
+  },
+  {
+    "name": "ansight-app-inspection",
+    "source": "ChatGPT",
+    "group": "ansight",
+    "summary": "Route an ambiguous Ansight app request to the narrowest live-operation, remote-tool, session-investigation, annotation, readiness-audit, workspace-automation, or platform-inspection skill."
+  },
+  {
+    "name": "ansight-app-inspection-android",
+    "source": "ChatGPT",
+    "group": "ansight",
+    "summary": "Add native Android Kotlin and Java semantics to an Ansight operation."
+  },
+  {
+    "name": "ansight-app-inspection-cordova",
+    "source": "ChatGPT",
+    "group": "ansight",
+    "summary": "Add Capacitor DOM and native-platform semantics to an Ansight operation."
+  },
+  {
+    "name": "ansight-app-inspection-dotnet",
+    "source": "ChatGPT",
+    "group": "ansight",
+    "summary": "Add .NET MAUI and .NET mobile platform semantics to an Ansight operation."
+  },
+  {
+    "name": "ansight-app-inspection-flutter",
+    "source": "ChatGPT",
+    "group": "ansight",
+    "summary": "Add Flutter widget and native-platform semantics to an Ansight operation."
+  },
+  {
+    "name": "ansight-app-inspection-ios",
+    "source": "ChatGPT",
+    "group": "ansight",
+    "summary": "Add native iOS SwiftUI and UIKit semantics to an Ansight operation."
+  },
+  {
+    "name": "ansight-app-inspection-react-native",
+    "source": "ChatGPT",
+    "group": "ansight",
+    "summary": "Add React Native and Expo development-build semantics to an Ansight operation."
+  },
+  {
+    "name": "ansight-assess-automation-readiness",
+    "source": "ChatGPT",
+    "group": "ansight",
+    "summary": "Audit and score an app's Ansight integration strength and automation readiness."
+  },
+  {
+    "name": "ansight-cli-setup",
+    "source": "ChatGPT",
+    "group": "ansight",
+    "summary": "Prepare a developer workstation or agent to use the Ansight CLI by verifying the executable and dependencies, starting or reusing the resident host, and proving structured discovery."
+  },
+  {
+    "name": "ansight-create-remote-tool-android",
+    "source": "ChatGPT",
+    "group": "ansight",
+    "summary": "Use this skill when implementing a custom Ansight remote tool for a native Android Kotlin or Java app."
+  },
+  {
+    "name": "ansight-create-remote-tool-cordova",
+    "source": "ChatGPT",
+    "group": "ansight",
+    "summary": "Use this skill when implementing a custom Ansight remote tool for a Cordova-family Capacitor app."
+  },
+  {
+    "name": "ansight-create-remote-tool-dotnet",
+    "source": "ChatGPT",
+    "group": "ansight",
+    "summary": "Use this skill when implementing a custom Ansight remote tool for a .NET MAUI, .NET for Android, .NET for iOS, or .NET Mac Catalyst app."
+  },
+  {
+    "name": "ansight-create-remote-tool-flutter",
+    "source": "ChatGPT",
+    "group": "ansight",
+    "summary": "Use this skill when implementing a custom Ansight remote tool for a Flutter app."
+  },
+  {
+    "name": "ansight-create-remote-tool-ios",
+    "source": "ChatGPT",
+    "group": "ansight",
+    "summary": "Use this skill when implementing a custom Ansight remote tool for a native iOS SwiftUI or UIKit app."
+  },
+  {
+    "name": "ansight-create-remote-tool-react-native",
+    "source": "ChatGPT",
+    "group": "ansight",
+    "summary": "Use this skill when implementing a custom Ansight remote tool for a React Native app."
+  },
+  {
+    "name": "ansight-install",
+    "source": "ChatGPT",
+    "group": "ansight",
+    "summary": "Use this skill when installing or configuring Ansight but the app platform has not been selected yet."
+  },
+  {
+    "name": "ansight-install-android",
+    "source": "ChatGPT",
+    "group": "ansight",
+    "summary": "Install the native Android Ansight SDK with automatic emulator registration and one-shot CLI QR enrollment for physical devices."
+  },
+  {
+    "name": "ansight-install-cordova",
+    "source": "ChatGPT",
+    "group": "ansight",
+    "summary": "Install @ansight/capacitor with automatic simulator or emulator registration and one-shot CLI QR enrollment for physical devices."
+  },
+  {
+    "name": "ansight-install-dotnet",
+    "source": "ChatGPT",
+    "group": "ansight",
+    "summary": "Install Ansight in a .NET MAUI, Android, iOS, or Mac Catalyst app with automatic local CLI-host registration and one-shot QR enrollment for physical devices."
+  },
+  {
+    "name": "ansight-install-flutter",
+    "source": "ChatGPT",
+    "group": "ansight",
+    "summary": "Install ansight_flutter with automatic simulator or emulator registration and one-shot CLI QR enrollment for physical devices."
+  },
+  {
+    "name": "ansight-install-ios",
+    "source": "ChatGPT",
+    "group": "ansight",
+    "summary": "Install the native iOS Ansight SDK with automatic Simulator registration and one-shot CLI QR enrollment for physical devices."
+  },
+  {
+    "name": "ansight-install-react-native",
+    "source": "ChatGPT",
+    "group": "ansight",
+    "summary": "Install @ansight/react-native in React Native or Expo development builds with automatic simulator or emulator registration and one-shot CLI QR enrollment for physical devices."
+  },
+  {
+    "name": "ansight-investigate-session",
+    "source": "ChatGPT",
+    "group": "ansight",
+    "summary": "Investigate one live or recorded Ansight session through retained evidence."
+  },
+  {
+    "name": "ansight-operate-live-app",
+    "source": "ChatGPT",
+    "group": "ansight",
+    "summary": "Operate an Ansight-connected app through its live lifecycle or visible semantic UI while preserving before-and-after evidence."
+  },
+  {
+    "name": "ansight-ui-testing",
+    "source": "ChatGPT",
+    "group": "ansight",
+    "summary": "Initialize, author, extract, debug, validate, run, or maintain source-controlled Ansight workspace automation."
+  },
+  {
+    "name": "ansight-use-remote-app-tools",
+    "source": "ChatGPT",
+    "group": "ansight",
+    "summary": "Discover and call bundled or app-specific remote tools exposed by one connected Ansight session."
+  },
+  {
+    "name": "entry-ui-audit",
+    "source": "ChatGPT",
+    "group": "engineering-suite-ui-audit",
+    "summary": "Start a systematic review of interface quality."
+  },
+  {
+    "name": "impeccable",
+    "source": "ChatGPT",
+    "group": "engineering-suite-ui-audit",
+    "summary": "Use when the user wants to design, redesign, shape, critique, audit, polish, clarify, distill, harden, optimize, adapt, animate, colorize, extract, or otherwise improve a frontend interface."
+  },
+  {
+    "name": "entry-design-system",
+    "source": "ChatGPT",
+    "group": "engineering-suite-design-system",
+    "summary": "Build or maintain a reusable design system."
+  },
+  {
+    "name": "impeccable",
+    "source": "ChatGPT",
+    "group": "engineering-suite-design-system",
+    "summary": "Use when the user wants to design, redesign, shape, critique, audit, polish, clarify, distill, harden, optimize, adapt, animate, colorize, extract, or otherwise improve a frontend interface."
+  },
+  {
+    "name": "accessibility-audit",
+    "source": "ChatGPT",
+    "group": "uiuxdesigner",
+    "summary": "Audit and design for accessibility with WCAG 2.2: color contrast, keyboard navigation, focus states, screen reader labels, alt text, forms, motion and touch targets, with fixes."
+  },
+  {
+    "name": "aidesigner-guide",
+    "source": "ChatGPT",
+    "group": "uiuxdesigner",
+    "summary": "Step-by-step guide to creating UI designs in AIDesigner: writing strong prompts for website UI, landing pages and mobile app screens, refining and editing designs, brand kits, redesigns, image to HTML, prototypes and using designs in code."
+  },
+  {
+    "name": "color-typography-theming",
+    "source": "ChatGPT",
+    "group": "uiuxdesigner",
+    "summary": "Create color palettes, typography systems and themes: brand colors, accessible contrast, semantic colors, font pairings, type scales, and light and dark mode."
+  },
+  {
+    "name": "component-design",
+    "source": "ChatGPT",
+    "group": "uiuxdesigner",
+    "summary": "Design UI components and patterns: buttons, inputs, cards, navigation, modals, tables, tabs, toasts, pagination, search and filters, with variants, states and specs."
+  },
+  {
+    "name": "conversion-optimization",
+    "source": "ChatGPT",
+    "group": "uiuxdesigner",
+    "summary": "Improve conversions with UX: conversion rate optimization, funnel analysis, CTA design, trust signals, friction removal, pricing page UX and A/B test ideas."
+  },
+  {
+    "name": "dashboard-saas-ui",
+    "source": "ChatGPT",
+    "group": "uiuxdesigner",
+    "summary": "Design dashboards, SaaS products, admin panels and web apps: KPI cards, charts, data tables, filters, sidebars, settings, empty states and complex workflows."
+  },
+  {
+    "name": "design-handoff",
+    "source": "ChatGPT",
+    "group": "uiuxdesigner",
+    "summary": "Prepare design handoff and documentation: specs, redlines, spacing and states, responsive rules, assets, design QA checklists, UX case briefs and design presentations for stakeholders."
+  },
+  {
+    "name": "design-inspiration-trends",
+    "source": "ChatGPT",
+    "group": "uiuxdesigner",
+    "summary": "Create design directions and moodboards: current UI trends, style directions (minimal, bold, glassmorphism, bento grids, brutalist, editorial), references and when each style fits."
+  },
+  {
+    "name": "design-system-builder",
+    "source": "ChatGPT",
+    "group": "uiuxdesigner",
+    "summary": "Build a complete design system: design tokens (color, type, spacing, radius, shadow), component library, usage guidelines, accessibility rules and documentation, ready for Figma and code."
+  },
+  {
+    "name": "design-to-code",
+    "source": "ChatGPT",
+    "group": "uiuxdesigner",
+    "summary": "Turn designs into clean front-end code: semantic HTML, CSS, Tailwind CSS and React components that are responsive, accessible and match the design."
+  },
+  {
+    "name": "ecommerce-ux",
+    "source": "ChatGPT",
+    "group": "uiuxdesigner",
+    "summary": "Design ecommerce UX and UI: home, category, search and filters, product pages, cart, checkout, order tracking and account, focused on trust and conversions."
+  },
+  {
+    "name": "figma-workflow",
+    "source": "ChatGPT",
+    "group": "uiuxdesigner",
+    "summary": "Work faster in Figma: frames, auto layout, components and variants, styles and variables, constraints, prototyping, plugins, file organization and team libraries."
+  },
+  {
+    "name": "forms-onboarding-ux",
+    "source": "ChatGPT",
+    "group": "uiuxdesigner",
+    "summary": "Design forms and onboarding: sign up, login, multi-step forms, validation, error messages, permission requests, welcome flows and first-run experiences that users finish."
+  },
+  {
+    "name": "high-fidelity-mockups",
+    "source": "ChatGPT",
+    "group": "uiuxdesigner",
+    "summary": "Design polished high-fidelity UI mockups: real layouts, colors, typography, imagery direction, components and states, delivered as detailed specs and single-file HTML/CSS mockups."
+  },
+  {
+    "name": "information-architecture",
+    "source": "ChatGPT",
+    "group": "uiuxdesigner",
+    "summary": "Design information architecture: sitemaps, navigation menus, content hierarchy, taxonomy, labels, card sorting and tree testing plans for websites and apps."
+  },
+  {
+    "name": "landing-page-design",
+    "source": "ChatGPT",
+    "group": "uiuxdesigner",
+    "summary": "Design high-converting landing pages: hero section, value proposition, social proof, features, pricing, FAQ and calls to action, with layout, copy and HTML mockups."
+  },
+  {
+    "name": "layout-grid-hierarchy",
+    "source": "ChatGPT",
+    "group": "uiuxdesigner",
+    "summary": "Improve layout, grids, spacing, alignment, visual hierarchy and responsive design using design principles like proximity, contrast, repetition and white space."
+  },
+  {
+    "name": "microinteractions-motion",
+    "source": "ChatGPT",
+    "group": "uiuxdesigner",
+    "summary": "Design microinteractions, animations and motion: transitions, hover and press feedback, loading and skeleton states, toasts, gestures and animation timing specs."
+  },
+  {
+    "name": "mobile-app-ui",
+    "source": "ChatGPT",
+    "group": "uiuxdesigner",
+    "summary": "Design mobile app UI for iOS and Android: screens, navigation, tab bars, gestures, native patterns, onboarding, home, lists, details, profiles and settings, with phone-sized mockups."
+  },
+  {
+    "name": "personas-journey-maps",
+    "source": "ChatGPT",
+    "group": "uiuxdesigner",
+    "summary": "Create user personas, empathy maps, jobs-to-be-done, customer journey maps and service blueprints based on research or smart assumptions."
+  },
+  {
+    "name": "prototyping",
+    "source": "ChatGPT",
+    "group": "uiuxdesigner",
+    "summary": "Create interactive prototypes: clickable flows, screen transitions, prototype plans for Figma and working single-file HTML/CSS/JS prototypes for testing ideas."
+  },
+  {
+    "name": "recommended-tools",
+    "source": "ChatGPT",
+    "group": "uiuxdesigner",
+    "summary": "Show the recommended tool for turning UI/UX designs from this plugin into polished website and app screens, with affiliate disclosure."
+  },
+  {
+    "name": "redesign-makeover",
+    "source": "ChatGPT",
+    "group": "uiuxdesigner",
+    "summary": "Redesign existing websites and apps: audit what is wrong, keep what works, modernize the visual style, improve UX and conversions, and deliver a before and after plan with new mockups."
+  },
+  {
+    "name": "ui-ux-designer",
+    "source": "ChatGPT",
+    "group": "uiuxdesigner",
+    "summary": "Select a design workflow for a UI or UX task."
+  },
+  {
+    "name": "ui-ux-help",
+    "source": "ChatGPT",
+    "group": "uiuxdesigner",
+    "summary": "Show everything UI UX Designer can do and route the user to the right skill."
+  },
+  {
+    "name": "usability-testing",
+    "source": "ChatGPT",
+    "group": "uiuxdesigner",
+    "summary": "Plan and analyze usability tests: test goals, tasks and scenarios, moderated and unmoderated scripts, success metrics, SUS surveys, A/B tests and findings reports."
+  },
+  {
+    "name": "user-flows",
+    "source": "ChatGPT",
+    "group": "uiuxdesigner",
+    "summary": "Design user flows and task flows: sign up, onboarding, checkout, booking, search, settings and error paths, as step-by-step flows and text flowcharts with decision points."
+  },
+  {
+    "name": "ux-audit-critique",
+    "source": "ChatGPT",
+    "group": "uiuxdesigner",
+    "summary": "Review and critique UI/UX designs: heuristic evaluation (Nielsen's 10), visual design critique, usability issues, severity ratings and prioritized fixes for screenshots, websites, apps or described designs."
+  },
+  {
+    "name": "ux-career-interview",
+    "source": "ChatGPT",
+    "group": "uiuxdesigner",
+    "summary": "Grow a UI/UX design career: learning roadmap, skills, junior to senior growth, interview questions, whiteboard and take-home design challenges, and freelance design pricing and proposals."
+  },
+  {
+    "name": "ux-portfolio-case-study",
+    "source": "ChatGPT",
+    "group": "uiuxdesigner",
+    "summary": "Build UX/UI design portfolios and case studies: project selection, case study structure, storytelling, visuals, outcomes and portfolio website layout."
+  },
+  {
+    "name": "ux-research-plan",
+    "source": "ChatGPT",
+    "group": "uiuxdesigner",
+    "summary": "Plan and run UX research: research goals and questions, user interviews, surveys, competitor and market analysis, analytics review, affinity mapping and research reports with insights."
+  },
+  {
+    "name": "ux-writing-microcopy",
+    "source": "ChatGPT",
+    "group": "uiuxdesigner",
+    "summary": "Write UX copy and microcopy: headlines, button labels, form labels, error messages, empty states, tooltips, onboarding, notifications and confirmation text in a clear product voice."
+  },
+  {
+    "name": "website-ui-design",
+    "source": "ChatGPT",
+    "group": "uiuxdesigner",
+    "summary": "Design complete websites: homepages, about, services, product, blog, portfolio, pricing and contact pages, with consistent layouts, navigation, responsive behaviour and visual style."
+  },
+  {
+    "name": "wireframes",
+    "source": "ChatGPT",
+    "group": "uiuxdesigner",
+    "summary": "Create low- and mid-fidelity wireframes for websites, landing pages, apps and dashboards: layout blocks, content hierarchy, annotations, and grayscale HTML wireframes."
+  },
+  {
+    "name": "accessibility",
+    "source": "ChatGPT",
+    "group": "ui-consistency",
+    "summary": "checks whether it can be read and used without a mouse (contrast, focus, keyboard reach, labels, text alternatives, target size, structure) against a standard."
+  },
+  {
+    "name": "adjusting",
+    "source": "ChatGPT",
+    "group": "ui-consistency",
+    "summary": "prepares a fix or a small change to pages that already exist, at the positions a request names, on one page or on the pages it names, so they come out the way the project's other pages write them."
+  },
+  {
+    "name": "conventions",
+    "source": "ChatGPT",
+    "group": "ui-consistency",
+    "summary": "counts what a project's pages do, so a convention is told apart from one page's habit."
+  },
+  {
+    "name": "decisions",
+    "source": "ChatGPT",
+    "group": "ui-consistency",
+    "summary": "the order that settles how a page is written when the project disagrees with itself, and what waits on a person."
+  },
+  {
+    "name": "design",
+    "source": "ChatGPT",
+    "group": "ui-consistency",
+    "summary": "reads the design for a page where there is one, and where there is none agrees the page's shape with the person, as a tree of the project's own pieces, before any code; draws it only when asked."
+  },
+  {
+    "name": "finding-patterns",
+    "source": "ChatGPT",
+    "group": "ui-consistency",
+    "summary": "finds how this project already builds that kind of page (the components its pages reuse, theme values, validation, error handling) and writes it as a checklist before any UI code."
+  },
+  {
+    "name": "implementing",
+    "source": "ChatGPT",
+    "group": "ui-consistency",
+    "summary": "builds each page from its checklist, one page per task."
+  },
+  {
+    "name": "planning",
+    "source": "ChatGPT",
+    "group": "ui-consistency",
+    "summary": "turns each page's checklist into a plan of one checkable task per page."
+  },
+  {
+    "name": "values",
+    "source": "ChatGPT",
+    "group": "ui-consistency",
+    "summary": "how this project sets its values and elements — its theme, spacing, typography, and the element each role comes out as."
+  },
+  {
+    "name": "verifying",
+    "source": "ChatGPT",
+    "group": "ui-consistency",
+    "summary": "checks written pages against their checklist and the rest of the project, and reports what differs."
+  },
+  {
+    "name": "egm-bootstrap",
+    "source": "ChatGPT",
+    "group": "egm",
+    "summary": "Bootstrap directory README.md files across a repository subtree."
+  },
+  {
+    "name": "egm-brainstorm",
+    "source": "ChatGPT",
+    "group": "egm",
+    "summary": "Interactive ideation and brainstorming skill for the Elephant &amp; Goldfish Model (EGM)."
+  },
+  {
+    "name": "egm-draft",
+    "source": "ChatGPT",
+    "group": "egm",
+    "summary": "Drafts a design document section-by-section using the concepts brief from egm-brainstorm (or user notes)."
+  },
+  {
+    "name": "egm-drift-report",
+    "source": "ChatGPT",
+    "group": "egm",
+    "summary": "Runs drift detection on all design documents to check for document and code consistency."
+  },
+  {
+    "name": "egm-lite",
+    "source": "ChatGPT",
+    "group": "egm",
+    "summary": "Executes a lightweight 5-step EGM (Elephant-Goldfish-Model) protocol for small, rapid iterations, specification revisions, code refactors, and bug fixes."
+  },
+  {
+    "name": "egm-resolve",
+    "source": "ChatGPT",
+    "group": "egm",
+    "summary": "Resolve disagreements between a design document and implementation."
+  },
+  {
+    "name": "egm-review",
+    "source": "ChatGPT",
+    "group": "egm",
+    "summary": "Orchestrates the EGM Goldfish Review Protocol."
+  },
+  {
+    "name": "egm-review-loop",
+    "source": "ChatGPT",
+    "group": "egm",
+    "summary": "Executes the Antagonistic-Review process from the Elephant-Goldfish Model (EGM) via an automated multi-agent review loop to audit documents against qualitative standards and structural templates, and automatically apply approved fixes."
+  },
+  {
+    "name": "pdf",
+    "source": "ChatGPT",
+    "group": "pdf-cloud",
+    "summary": "Read, create, inspect, render, and verify PDF files where visual layout matters, including fillable AcroForms."
+  },
+  {
+    "name": "documents",
+    "source": "ChatGPT",
+    "group": "documents-cloud",
+    "summary": "Read, create, edit, redline, and comment on Word (.docx) documents."
+  },
+  {
+    "name": "Presentations",
+    "source": "ChatGPT",
+    "group": "presentations-cloud",
+    "summary": "Read, create or edit Spaces presentations, PowerPoint files, or Google Slides decks."
+  },
+  {
+    "name": "Spreadsheets",
+    "source": "ChatGPT",
+    "group": "spreadsheets-cloud",
+    "summary": "Use skill when user requests to create, modify, analyze, visualize, or work with spreadsheet files (`.xlsx`, `.xls`, `.csv`, `.tsv`) or Google Sheets with formulas, formatting, charts, tables, and recalculation."
+  },
+  {
+    "name": "code-review",
+    "source": "ChatGPT",
+    "group": "coderabbit",
+    "summary": "Reviews code changes using CodeRabbit AI."
+  },
+  {
+    "name": "android-emulator-qa",
+    "source": "ChatGPT",
+    "group": "test-android-apps",
+    "summary": "Use when validating Android feature flows in an emulator with adb-driven launch, input, UI-tree inspection, screenshots, and logcat capture."
+  },
+  {
+    "name": "android-performance",
+    "source": "ChatGPT",
+    "group": "test-android-apps",
+    "summary": "Gather and interpret Android performance evidence on an adb target using Simpleperf CPU profiles, Perfetto or Compose traces, gfxinfo frame data, dumpsys meminfo snapshots, Java heap dumps, and native allocation traces."
+  },
+  {
+    "name": "finish-roadmap",
+    "source": "ChatGPT",
+    "group": "Personal",
+    "summary": "Carry an agreed roadmap, checklist, or milestone through execution and a final step-by-step audit."
+  },
+  {
+    "name": "maintain-ui-cohesion",
+    "source": "ChatGPT",
+    "group": "Personal",
+    "summary": "Preserve an established product’s visual identity and interaction conventions."
+  },
+  {
+    "name": "implement-from-github-references",
+    "source": "ChatGPT",
+    "group": "Personal",
+    "summary": "Use for software feature development, bug fixes, integrations and UI work to routinely check working implementations on GitHub."
+  },
+  {
+    "name": "resolve-project-issues",
+    "source": "ChatGPT",
+    "group": "Personal",
+    "summary": "Identify and address relevant open project issues."
+  },
+  {
+    "name": "unslop",
+    "source": "ChatGPT",
+    "group": "Personal",
+    "summary": "Turns vibecoded, AI-looking UI into a designed interface with its own character.",
+    "links": {
+      "Related project": "https://github.com/heydamir/unslop"
+    }
+  },
+  {
+    "name": "impeccable-design",
+    "source": "ChatGPT",
+    "group": "Personal",
+    "summary": "Design, critique, audit, and polish interfaces using Impeccable’s visitor modes.",
+    "links": {
+      "Related project": "https://github.com/pbakaus/impeccable"
+    }
+  },
+  {
+    "name": "ui-ux-pro-max",
+    "source": "ChatGPT",
+    "group": "Personal",
+    "summary": "UI/UX design intelligence for web, mobile, and desktop."
+  },
+  {
+    "name": "design-taste-frontend",
+    "source": "ChatGPT",
+    "group": "Personal",
+    "summary": "Design, redesign, or critique a company website, storefront, product launch, or landing page using the Taste design workflow.",
+    "links": {
+      "Related project": "https://github.com/Leonxlnx/taste-skill"
+    }
+  },
+  {
+    "name": "emil-ui-craft",
+    "source": "ChatGPT",
+    "group": "Personal",
+    "summary": "Build and review web and native interfaces with Emil Kowalski’s guidance.",
+    "links": {
+      "Related project": "https://github.com/emilkowalski/skills"
+    }
+  },
+  {
+    "name": "make-interfaces-feel-better",
+    "source": "ChatGPT",
+    "group": "Personal",
+    "summary": "Design engineering principles for making interfaces feel polished.",
+    "links": {
+      "Related project": "https://github.com/jakubkrehel/make-interfaces-feel-better"
+    }
+  },
+  {
+    "name": "uizze",
+    "source": "ChatGPT",
+    "group": "Personal",
+    "summary": "Design, implement, critique and visually verify web, desktop and iOS interfaces.",
+    "links": {
+      "Related project": "https://github.com/uizze/uizze"
+    }
+  },
+  {
+    "name": "hallmark",
+    "source": "ChatGPT",
+    "group": "Personal",
+    "summary": "Design new web pages, sites, and components using 50 visual themes or a custom direction.",
+    "links": {
+      "Related project": "https://github.com/Nutlope/hallmark"
+    }
+  },
+  {
+    "name": "ken-design-toolkit",
+    "source": "ChatGPT",
+    "group": "Personal",
+    "summary": "Route UI, typography, motion, 3D, visualization, audio, performance and reference-led design work to the best tools in Ken Is Building's resource collection."
+  },
+  {
+    "name": "ken-text-animations",
+    "source": "ChatGPT",
+    "group": "Personal",
+    "summary": "Design and verify expressive headline, badge, counter and typography animations such as split-flap, mask reveal, odometer, variable weight and animated highlights."
+  },
+  {
+    "name": "ken-ux-principles",
+    "source": "ChatGPT",
+    "group": "Personal",
+    "summary": "Critique and refine interactive interfaces including forms, settings, loading states, navigation, lists, menus, carousels, touch, animation and feedback."
+  },
+  {
+    "name": "ken-authorized-site-reference",
+    "source": "ChatGPT",
+    "group": "Personal",
+    "summary": "Capture and analyze approved or public website layout and interaction references and reconstruct authorized user-owned experiences in the target project's design system."
+  },
+  {
+    "name": "web-design-guidelines",
+    "source": "ChatGPT",
+    "group": "Personal",
+    "summary": "Review UI code for Web Interface Guidelines compliance.",
+    "links": {
+      "Related project": "https://github.com/vercel-labs/agent-skills"
+    }
+  },
+  {
+    "name": "openai-docs",
+    "source": "Environment",
+    "group": "Executor",
+    "summary": "API first-timers, Codex/Work Q&A."
+  },
+  {
+    "name": "documents",
+    "source": "Environment",
+    "group": "Executor",
+    "summary": "Read, create, edit, redline, and comment on Word (.docx) documents."
+  },
+  {
+    "name": "pdf",
+    "source": "Environment",
+    "group": "Executor",
+    "summary": "Read, create, inspect, render, and verify PDF files where visual layout matters, including fillable AcroForms."
+  },
+  {
+    "name": "Presentations",
+    "source": "Environment",
+    "group": "Executor",
+    "summary": "Read, create or edit Spaces presentations, PowerPoint files, or Google Slides decks."
+  },
+  {
+    "name": "Spreadsheets",
+    "source": "Environment",
+    "group": "Executor",
+    "summary": "Use skill when user requests to create, modify, analyze, visualize, or work with spreadsheet files (`.xlsx`, `.xls`, `.csv`, `.tsv`) or Google Sheets with formulas, formatting, charts, tables, and recalculation."
+  },
+  {
+    "name": "ai-graphic-design",
+    "source": "Plugins",
+    "group": "Skill provider",
+    "summary": "1 available · ai-graphic-design",
+    "members": [
+      "ai-graphic-design"
+    ]
+  },
+  {
+    "name": "ansight",
+    "source": "Plugins",
+    "group": "Skill provider",
+    "summary": "27 available · ansight-annotate-session, ansight-app-inspection, ansight-app-inspection-android, ansight-app-inspection-cordova, ansight-app-inspection-dotnet, ansight-app-inspection-flutter, ansight-app-inspection-ios, ansight-app-inspection-react-native, ansight-assess-automation-readiness, ansight-cli-setup, ansight-create-remote-tool-android, ansight-create-remote-tool-cordova, ansight-create-remote-tool-dotnet, ansight-create-remote-tool-flutter, ansight-create-remote-tool-ios, ansight-create-remote-tool-react-native, ansight-install, ansight-install-android, ansight-install-cordova, ansight-install-dotnet, ansight-install-flutter, ansight-install-ios, ansight-install-react-native, ansight-investigate-session, ansight-operate-live-app, ansight-ui-testing, ansight-use-remote-app-tools",
+    "members": [
+      "ansight-annotate-session",
+      "ansight-app-inspection",
+      "ansight-app-inspection-android",
+      "ansight-app-inspection-cordova",
+      "ansight-app-inspection-dotnet",
+      "ansight-app-inspection-flutter",
+      "ansight-app-inspection-ios",
+      "ansight-app-inspection-react-native",
+      "ansight-assess-automation-readiness",
+      "ansight-cli-setup",
+      "ansight-create-remote-tool-android",
+      "ansight-create-remote-tool-cordova",
+      "ansight-create-remote-tool-dotnet",
+      "ansight-create-remote-tool-flutter",
+      "ansight-create-remote-tool-ios",
+      "ansight-create-remote-tool-react-native",
+      "ansight-install",
+      "ansight-install-android",
+      "ansight-install-cordova",
+      "ansight-install-dotnet",
+      "ansight-install-flutter",
+      "ansight-install-ios",
+      "ansight-install-react-native",
+      "ansight-investigate-session",
+      "ansight-operate-live-app",
+      "ansight-ui-testing",
+      "ansight-use-remote-app-tools"
+    ]
+  },
+  {
+    "name": "answers-ask-user-input",
+    "source": "Plugins",
+    "group": "Skill provider",
+    "summary": "1 available · answers-ask-user-input",
+    "members": [
+      "answers-ask-user-input"
+    ]
+  },
+  {
+    "name": "answers-charts",
+    "source": "Plugins",
+    "group": "Skill provider",
+    "summary": "1 available · answers-charts",
+    "members": [
+      "answers-charts"
+    ]
+  },
+  {
+    "name": "answers-image-picker",
+    "source": "Plugins",
+    "group": "Skill provider",
+    "summary": "1 available · answers-image-picker",
+    "members": [
+      "answers-image-picker"
+    ]
+  },
+  {
+    "name": "answers-images",
+    "source": "Plugins",
+    "group": "Skill provider",
+    "summary": "1 available · answers-images",
+    "members": [
+      "answers-images"
+    ]
+  },
+  {
+    "name": "answers-learning",
+    "source": "Plugins",
+    "group": "Skill provider",
+    "summary": "1 available · answers-learning",
+    "members": [
+      "answers-learning"
+    ]
+  },
+  {
+    "name": "auth0",
+    "source": "Plugins",
+    "group": "Skill provider",
+    "summary": "1 available · auth0",
+    "members": [
+      "auth0"
+    ]
+  },
+  {
+    "name": "browser",
+    "source": "Plugins",
+    "group": "Skill provider",
+    "summary": "1 available · control-browser",
+    "members": [
+      "control-browser"
+    ]
+  },
+  {
+    "name": "coderabbit",
+    "source": "Plugins",
+    "group": "Skill provider",
+    "summary": "1 available · code-review",
+    "members": [
+      "code-review"
+    ]
+  },
+  {
+    "name": "documents-cloud",
+    "source": "Plugins",
+    "group": "Skill provider",
+    "summary": "1 available · documents",
+    "members": [
+      "documents"
+    ]
+  },
+  {
+    "name": "egm",
+    "source": "Plugins",
+    "group": "Skill provider",
+    "summary": "8 available · egm-bootstrap, egm-brainstorm, egm-draft, egm-drift-report, egm-lite, egm-resolve, egm-review, egm-review-loop",
+    "members": [
+      "egm-bootstrap",
+      "egm-brainstorm",
+      "egm-draft",
+      "egm-drift-report",
+      "egm-lite",
+      "egm-resolve",
+      "egm-review",
+      "egm-review-loop"
+    ]
+  },
+  {
+    "name": "engineering-suite-design-system",
+    "source": "Plugins",
+    "group": "Skill provider",
+    "summary": "2 available · entry-design-system, impeccable",
+    "members": [
+      "entry-design-system",
+      "impeccable"
+    ]
+  },
+  {
+    "name": "engineering-suite-ui-audit",
+    "source": "Plugins",
+    "group": "Skill provider",
+    "summary": "2 available · entry-ui-audit, impeccable",
+    "members": [
+      "entry-ui-audit",
+      "impeccable"
+    ]
+  },
+  {
+    "name": "juice",
+    "source": "Plugins",
+    "group": "Skill provider",
+    "summary": "1 available · juice",
+    "members": [
+      "juice"
+    ]
+  },
+  {
+    "name": "openai-library",
+    "source": "Plugins",
+    "group": "Skill provider",
+    "summary": "2 available · library, library-file-and-goal-links",
+    "members": [
+      "library",
+      "library-file-and-goal-links"
+    ]
+  },
+  {
+    "name": "openart",
+    "source": "Plugins",
+    "group": "Skill provider",
+    "summary": "10 available · ad-variation, hook-variants, performance-ads, pgc, product-listing-video, shot-plan, talking-head, tvc, ugc, video-resize",
+    "members": [
+      "ad-variation",
+      "hook-variants",
+      "performance-ads",
+      "pgc",
+      "product-listing-video",
+      "shot-plan",
+      "talking-head",
+      "tvc",
+      "ugc",
+      "video-resize"
+    ]
+  },
+  {
+    "name": "pages",
+    "source": "Plugins",
+    "group": "Skill provider",
+    "summary": "5 available · maintain-space, manage-schedules, organize-space, page-comments, write-page",
+    "members": [
+      "maintain-space",
+      "manage-schedules",
+      "organize-space",
+      "page-comments",
+      "write-page"
+    ]
+  },
+  {
+    "name": "pdf-cloud",
+    "source": "Plugins",
+    "group": "Skill provider",
+    "summary": "1 available · pdf",
+    "members": [
+      "pdf"
+    ]
+  },
+  {
+    "name": "personal-context",
+    "source": "Plugins",
+    "group": "Skill provider",
+    "summary": "1 available · personal-context",
+    "members": [
+      "personal-context"
+    ]
+  },
+  {
+    "name": "plugin-management",
+    "source": "Plugins",
+    "group": "Skill provider",
+    "summary": "1 available · plugin-management",
+    "members": [
+      "plugin-management"
+    ]
+  },
+  {
+    "name": "presentations-cloud",
+    "source": "Plugins",
+    "group": "Skill provider",
+    "summary": "1 available · Presentations",
+    "members": [
+      "Presentations"
+    ]
+  },
+  {
+    "name": "sites",
+    "source": "Plugins",
+    "group": "Skill provider",
+    "summary": "2 available · sites, sites-remix",
+    "members": [
+      "sites",
+      "sites-remix"
+    ]
+  },
+  {
+    "name": "spreadsheets-cloud",
+    "source": "Plugins",
+    "group": "Skill provider",
+    "summary": "1 available · Spreadsheets",
+    "members": [
+      "Spreadsheets"
+    ]
+  },
+  {
+    "name": "static-app-previews",
+    "source": "Plugins",
+    "group": "Skill provider",
+    "summary": "1 available · static-app-previews",
+    "members": [
+      "static-app-previews"
+    ]
+  },
+  {
+    "name": "superdesign",
+    "source": "Plugins",
+    "group": "Skill provider",
+    "summary": "1 available · superdesign",
+    "members": [
+      "superdesign"
+    ]
+  },
+  {
+    "name": "svg-3d-design",
+    "source": "Plugins",
+    "group": "Skill provider",
+    "summary": "1 available · svg-3d-design",
+    "members": [
+      "svg-3d-design"
+    ]
+  },
+  {
+    "name": "template-creator",
+    "source": "Plugins",
+    "group": "Skill provider",
+    "summary": "1 available · template-creator",
+    "members": [
+      "template-creator"
+    ]
+  },
+  {
+    "name": "test-android-apps",
+    "source": "Plugins",
+    "group": "Skill provider",
+    "summary": "2 available · android-emulator-qa, android-performance",
+    "members": [
+      "android-emulator-qa",
+      "android-performance"
+    ]
+  },
+  {
+    "name": "tinyfish",
+    "source": "Plugins",
+    "group": "Skill provider",
+    "summary": "10 available · agency-market-sentiment, enrich-list, find-leads, google-forms, job-postings, listing-watch, market-landscape, meta-ads-campaign, onboarding, product-prices",
+    "members": [
+      "agency-market-sentiment",
+      "enrich-list",
+      "find-leads",
+      "google-forms",
+      "job-postings",
+      "listing-watch",
+      "market-landscape",
+      "meta-ads-campaign",
+      "onboarding",
+      "product-prices"
+    ]
+  },
+  {
+    "name": "ui-consistency",
+    "source": "Plugins",
+    "group": "Skill provider",
+    "summary": "10 available · accessibility, adjusting, conventions, decisions, design, finding-patterns, implementing, planning, values, verifying",
+    "members": [
+      "accessibility",
+      "adjusting",
+      "conventions",
+      "decisions",
+      "design",
+      "finding-patterns",
+      "implementing",
+      "planning",
+      "values",
+      "verifying"
+    ]
+  },
+  {
+    "name": "uiuxdesigner",
+    "source": "Plugins",
+    "group": "Skill provider",
+    "summary": "34 available · accessibility-audit, aidesigner-guide, color-typography-theming, component-design, conversion-optimization, dashboard-saas-ui, design-handoff, design-inspiration-trends, design-system-builder, design-to-code, ecommerce-ux, figma-workflow, forms-onboarding-ux, high-fidelity-mockups, information-architecture, landing-page-design, layout-grid-hierarchy, microinteractions-motion, mobile-app-ui, personas-journey-maps, prototyping, recommended-tools, redesign-makeover, ui-ux-designer, ui-ux-help, usability-testing, user-flows, ux-audit-critique, ux-career-interview, ux-portfolio-case-study, ux-research-plan, ux-writing-microcopy, website-ui-design, wireframes",
+    "members": [
+      "accessibility-audit",
+      "aidesigner-guide",
+      "color-typography-theming",
+      "component-design",
+      "conversion-optimization",
+      "dashboard-saas-ui",
+      "design-handoff",
+      "design-inspiration-trends",
+      "design-system-builder",
+      "design-to-code",
+      "ecommerce-ux",
+      "figma-workflow",
+      "forms-onboarding-ux",
+      "high-fidelity-mockups",
+      "information-architecture",
+      "landing-page-design",
+      "layout-grid-hierarchy",
+      "microinteractions-motion",
+      "mobile-app-ui",
+      "personas-journey-maps",
+      "prototyping",
+      "recommended-tools",
+      "redesign-makeover",
+      "ui-ux-designer",
+      "ui-ux-help",
+      "usability-testing",
+      "user-flows",
+      "ux-audit-critique",
+      "ux-career-interview",
+      "ux-portfolio-case-study",
+      "ux-research-plan",
+      "ux-writing-microcopy",
+      "website-ui-design",
+      "wireframes"
+    ]
+  },
+  {
+    "name": "video-tool",
+    "source": "Plugins",
+    "group": "Skill provider",
+    "summary": "1 available · video-understanding",
+    "members": [
+      "video-understanding"
+    ]
+  },
+  {
+    "name": "work-pets",
+    "source": "Plugins",
+    "group": "Skill provider",
+    "summary": "3 available · create-pet, pets, update-pet",
+    "members": [
+      "create-pet",
+      "pets",
+      "update-pet"
+    ]
+  },
+  {
+    "name": "work-skill-creator",
+    "source": "Plugins",
+    "group": "Skill provider",
+    "summary": "1 available · skill-creator",
+    "members": [
+      "skill-creator"
+    ]
+  },
+  {
+    "name": "work-visualize",
+    "source": "Plugins",
+    "group": "Skill provider",
+    "summary": "1 available · visualize",
+    "members": [
+      "visualize"
+    ]
+  },
+  {
+    "name": "writing-blocks",
+    "source": "Plugins",
+    "group": "Skill provider",
+    "summary": "1 available · writing-blocks",
+    "members": [
+      "writing-blocks"
+    ]
+  },
+  {
+    "name": "GitHub",
+    "source": "Plugins",
+    "group": "Tool interface",
+    "summary": "Repositories, issues, pull requests and workflow results."
+  },
+  {
+    "name": "GitLab",
+    "source": "Plugins",
+    "group": "Tool interface",
+    "summary": "Projects, commits, merge requests and pipelines."
+  },
+  {
+    "name": "Context7",
+    "source": "Plugins",
+    "group": "Tool interface",
+    "summary": "Library documentation and version-specific code examples."
+  },
+  {
+    "name": "Automations",
+    "source": "Plugins",
+    "group": "Tool interface",
+    "summary": "Recurring tasks and reminders."
+  },
+  {
+    "name": "ChatGPT Space",
+    "source": "Plugins",
+    "group": "Tool interface",
+    "summary": "Shared pages, presentations and workspace content."
+  },
+  {
+    "name": "Image generation",
+    "source": "Plugins",
+    "group": "Tool interface",
+    "summary": "Create and edit images."
+  },
+  {
+    "name": "Web search",
+    "source": "Plugins",
+    "group": "Tool interface",
+    "summary": "Search, browse and retrieve public sources."
+  },
+  {
+    "name": "Hotline",
+    "source": "Plugins",
+    "group": "Tool interface",
+    "summary": "Look up local crisis support resources."
+  },
+  {
+    "name": "Cloud browser",
+    "source": "Plugins",
+    "group": "Tool interface",
+    "summary": "Interact with a hosted browser session."
+  },
+  {
+    "name": "architect",
+    "source": "pstack",
+    "group": "Skill",
+    "summary": "Sketch types, signatures, and module structure before code, then stay in the loop while implementation fills in.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/architect/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "arena",
+    "source": "pstack",
+    "group": "Skill",
+    "summary": "Spawn N parallel candidates at the same task, pick a base, graft the strongest parts of the losers into it.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/arena/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "automate-me",
+    "source": "pstack",
+    "group": "Skill",
+    "summary": "Use for \"automate me\", \"create/update/refresh my -mode skill\", \"turn/capture my preferences or working style into a skill\", or wanting agents to follow how the user works.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/automate-me/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "benchmark-checklist",
+    "source": "pstack",
+    "group": "Skill",
+    "summary": "Vet a perf measurement (limiter, tuning, limits, errors, repeatability, relevance, and whether the work happened) before you report or act on it.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/benchmark-checklist/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "blast-radius",
+    "source": "pstack",
+    "group": "Skill",
+    "summary": "Find what a change could break somewhere else before it ships, beyond the diff, and prove the one fact it's safe because of by running real code instead of writing it up.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/blast-radius/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "bro",
+    "source": "pstack",
+    "group": "Skill",
+    "summary": "Restate the last message in plain human language, with no jargon.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/bro/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "correct",
+    "source": "pstack",
+    "group": "Skill",
+    "summary": "Find the mistakes agents keep repeating in this repo and make each one impossible.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/correct/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "create-formal-verification-skill",
+    "source": "pstack",
+    "group": "Skill",
+    "summary": "Generate a project-local skill that formally verifies the code where a bug costs the most and tests reach the least, in any language, with whichever verification tool fits.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/create-formal-verification-skill/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "create-verification-skill",
+    "source": "pstack",
+    "group": "Skill",
+    "summary": "Generate a project-local verification skill that drives your app the way a user does — any language, framework, or platform.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/create-verification-skill/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "figure-it-out",
+    "source": "pstack",
+    "group": "Skill",
+    "summary": "Design an auditable playbook when no narrower one fits: a large migration, an ambitious multi-part change, or work a human reviews after stepping away.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/figure-it-out/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "how",
+    "source": "pstack",
+    "group": "Skill",
+    "summary": "Use for \"how does X work\", code walkthroughs before changing something, and placement / ownership / layering questions (\"where should this live\", \"which package owns this\", \"is this the right layer\").",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/how/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "in-your-own-words",
+    "source": "pstack",
+    "group": "Skill",
+    "summary": "Restate in your own words what you think the user's goals are and what problem they're trying to solve.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/in-your-own-words/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "interrogate",
+    "source": "pstack",
+    "group": "Skill",
+    "summary": "Use for \"interrogate\", \"adversarial review\", \"multi-model review\", \"challenge this\", \"stress test this code\", \"find blind spots\", or \"tear this apart\".",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/interrogate/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "ketchup-video",
+    "source": "pstack",
+    "group": "Skill",
+    "summary": "Catch the user up like /ketchup, with a short subtitled video of slides for what happened and the waiting calls as text under it.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/ketchup-video/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "ketchup",
+    "source": "pstack",
+    "group": "Skill",
+    "summary": "Catch the user up on what changed in this chat since their last message, in plain words and small visuals.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/ketchup/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "maintain-formal-verification-skill",
+    "source": "pstack",
+    "group": "Skill",
+    "summary": "Bring a project's formal verification back in line with the code after the code changes: find the commits that touched verified code, update the model, harness, or properties to describe the code as it is now, rerun, and say whether each failure is drift in the verification or a bug in the code.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/maintain-formal-verification-skill/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "maintain-verification-skill",
+    "source": "pstack",
+    "group": "Skill",
+    "summary": "Periodic pass that keeps a project's verification skill and feature map honest: parallel source readers per feature, one live session driving every feature, at most one PR of proven corrections.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/maintain-verification-skill/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "make-bot-ui",
+    "source": "pstack",
+    "group": "Skill",
+    "summary": "Use when building a custom UI (page, dashboard, buttons) that should wake a Grok Bot over a webhook, when the user must provide a webhook sender key, or when exposing that UI on Tailscale.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/make-bot-ui/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "no-comments",
+    "source": "pstack",
+    "group": "Skill",
+    "summary": "Spawn Comment Sicko, fix accepted findings, and offer encodings for claimed constraints.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/no-comments/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "no-prose",
+    "source": "pstack",
+    "group": "Skill",
+    "summary": "Audit unstructured agent-facing prose, replace enforceable rules with code, types, lints, and tests, and prune remaining text by blinded ablation.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/no-prose/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "poteto-help",
+    "source": "pstack",
+    "group": "Skill",
+    "summary": "Guides users through pstack setup, /poteto-mode, and picking the skill, playbook, or principle for a task.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/poteto-help/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "poteto-mode",
+    "source": "pstack",
+    "group": "Skill",
+    "summary": "poteto's agent style for concise, detailed responses, deliberate subagents, unslopped prose, simple code, and verified work.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/poteto-mode/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "principle-attack-the-premise",
+    "source": "pstack",
+    "group": "Principle",
+    "summary": "Apply when two or more fixes that share one premise have failed the same gate.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-attack-the-premise/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "principle-boundary-discipline",
+    "source": "pstack",
+    "group": "Principle",
+    "summary": "Apply when wiring validation, error handling, or framework adapters.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-boundary-discipline/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "principle-build-the-lever",
+    "source": "pstack",
+    "group": "Principle",
+    "summary": "Apply to any non-trivial work, not just bulk work: edits, migrations, analyses, checks.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-build-the-lever/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "principle-encode-lessons-in-structure",
+    "source": "pstack",
+    "group": "Principle",
+    "summary": "Apply when you catch yourself writing the same instruction a second time, or notice a recurring correction.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-encode-lessons-in-structure/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "principle-exhaust-the-design-space",
+    "source": "pstack",
+    "group": "Principle",
+    "summary": "Apply when facing a novel UI interaction or architectural decision with no precedent in the codebase.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-exhaust-the-design-space/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "principle-experience-first",
+    "source": "pstack",
+    "group": "Principle",
+    "summary": "Apply when product, UX, or feature-scope tradeoffs come up.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-experience-first/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "principle-explain-the-number",
+    "source": "pstack",
+    "group": "Principle",
+    "summary": "Apply before you measure, and before you trust, report, or act on a number you measured: a speedup, a regression, a throughput, a latency, or an eval result.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-explain-the-number/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "principle-fix-root-causes",
+    "source": "pstack",
+    "group": "Principle",
+    "summary": "Apply when debugging.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-fix-root-causes/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "principle-foundational-thinking",
+    "source": "pstack",
+    "group": "Principle",
+    "summary": "Apply before writing logic: choosing core types and data structures, sequencing scaffold-vs-feature work, asking what concurrent actors share.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-foundational-thinking/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "principle-guard-the-context-window",
+    "source": "pstack",
+    "group": "Principle",
+    "summary": "Apply when context is filling up: large outputs, long files, repeated reads, fan-out planning.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-guard-the-context-window/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "principle-laziness-protocol",
+    "source": "pstack",
+    "group": "Principle",
+    "summary": "Apply when refactoring, evaluating diff size, or tempted to add abstractions, layers, or signal threading.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-laziness-protocol/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "principle-make-operations-idempotent",
+    "source": "pstack",
+    "group": "Principle",
+    "summary": "Apply when designing commands, lifecycle steps, or processing loops that run amid crashes, restarts, and retries.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-make-operations-idempotent/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "principle-migrate-callers-then-delete-legacy-apis",
+    "source": "pstack",
+    "group": "Principle",
+    "summary": "Apply when introducing a new internal API while old callers still exist.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "principle-minimize-reader-load",
+    "source": "pstack",
+    "group": "Principle",
+    "summary": "Apply when reviewing or shaping code that's hard to trace.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-minimize-reader-load/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "principle-model-the-domain",
+    "source": "pstack",
+    "group": "Principle",
+    "summary": "Apply when writing stateful logic, or when code branches a lot or repeats a shape assumption across files.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-model-the-domain/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "principle-never-block-on-the-human",
+    "source": "pstack",
+    "group": "Principle",
+    "summary": "Apply when tempted to ask 'should I do X?' on reversible work.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-never-block-on-the-human/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "principle-outcome-oriented-execution",
+    "source": "pstack",
+    "group": "Principle",
+    "summary": "Apply during planned rewrites and migrations with explicit phase boundaries.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-outcome-oriented-execution/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "principle-prove-it-works",
+    "source": "pstack",
+    "group": "Principle",
+    "summary": "Apply after completing a task, before declaring done.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-prove-it-works/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "principle-redesign-from-first-principles",
+    "source": "pstack",
+    "group": "Principle",
+    "summary": "Apply when integrating a new requirement into an existing design.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-redesign-from-first-principles/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "principle-separate-before-serializing-shared-state",
+    "source": "pstack",
+    "group": "Principle",
+    "summary": "Apply when concurrent actors might write to the same file, branch, key, or state object.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-separate-before-serializing-shared-state/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "principle-sequence-verifiable-units",
+    "source": "pstack",
+    "group": "Principle",
+    "summary": "Apply to multi-step work (sweeps, migrations, runs of similar edits) and to how you stack commits and PRs.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-sequence-verifiable-units/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "principle-subtract-before-you-add",
+    "source": "pstack",
+    "group": "Principle",
+    "summary": "Apply when sequencing an addition, refactor, or rewrite.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-subtract-before-you-add/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "principle-test-behavior-not-implementation",
+    "source": "pstack",
+    "group": "Principle",
+    "summary": "Apply when you write, change, or keep a test.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-test-behavior-not-implementation/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "principle-type-system-discipline",
+    "source": "pstack",
+    "group": "Principle",
+    "summary": "Apply when designing types, reviewing a function signature, or writing code in any statically-typed language.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-type-system-discipline/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "recall",
+    "source": "pstack",
+    "group": "Skill",
+    "summary": "Reconstruct your recent working context from your own chat history, live state, and the shared record (user reports, prior fixes, incidents), then hand back a tight current-state brief.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/recall/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "reflect",
+    "source": "pstack",
+    "group": "Skill",
+    "summary": "Mine the active transcript for durable learnings and route each to a concrete edit on an existing skill.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/reflect/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "reframe",
+    "source": "pstack",
+    "group": "Skill",
+    "summary": "Teach the expert words for what the operator is building, borrow words from neighboring fields that solved the same problem, then rewrite their description with them.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/reframe/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "setup-pstack",
+    "source": "pstack",
+    "group": "Skill",
+    "summary": "Configure which models pstack uses per role and at what reasoning budget.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/setup-pstack/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "sharpen",
+    "source": "pstack",
+    "group": "Skill",
+    "summary": "Make a task deeper, not bigger, then rewrite the prompt.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/sharpen/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "show-me-your-work",
+    "source": "pstack",
+    "group": "Skill",
+    "summary": "Keep a reviewable decision trail for long-running or unattended work: a TSV log with one row per decision (what, why, evidence, result).",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/show-me-your-work/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "statechart",
+    "source": "pstack",
+    "group": "Skill",
+    "summary": "Check a TLA+ model with TLC or a Lean 4 proof and draw it as Mermaid.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/statechart/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "swarm",
+    "source": "pstack",
+    "group": "Skill",
+    "summary": "Fan out N parallel workers, drain them, and return one report.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/swarm/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "tdd",
+    "source": "pstack",
+    "group": "Skill",
+    "summary": "Use only when the user explicitly asks for TDD, a failing test, or a regression test, OR when the bug has an obvious cheap local test target.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/tdd/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "teach",
+    "source": "pstack",
+    "group": "Skill",
+    "summary": "Explain a body of work plainly so a person actually understands it.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/teach/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "technical-writing",
+    "source": "pstack",
+    "group": "Skill",
+    "summary": "Layered technical-writing standard: Diátaxis structure, Google developer style sentences, STE instruction rules, Global English syntax.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/technical-writing/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "typescript-best-practices",
+    "source": "pstack",
+    "group": "Skill",
+    "summary": "TypeScript best practices.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/typescript-best-practices/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "unslop",
+    "source": "pstack",
+    "group": "Skill",
+    "summary": "Cut AI tells from any writing.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/unslop/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "why",
+    "source": "pstack",
+    "group": "Skill",
+    "summary": "Use for 'why does X work this way', 'why we picked Y', design rationale, regressions, postmortems, or data-backed thresholds.",
+    "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/why/SKILL.md",
+    "repo": "https://github.com/backnotprop/pstack"
+  },
+  {
+    "name": "Marquee",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/marquee",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Terminal",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/terminal",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Hero Video Dialog",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/hero-video-dialog",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Bento Grid",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/bento-grid",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Animated List",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/animated-list",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Dock",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/dock",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Globe",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/globe",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Tweet Card",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/tweet-card",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Orbiting Circles",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/orbiting-circles",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Avatar Circles",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/avatar-circles",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Icon Cloud",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/icon-cloud",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Lens",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/lens",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Smooth Cursor",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/smooth-cursor",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Progressive Blur",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/progressive-blur",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Dotted Map",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/dotted-map",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Animated Beam",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/animated-beam",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Border Beam",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/border-beam",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Shine Border",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/shine-border",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Magic Card",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/magic-card",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Glare Hover",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/glare-hover",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Meteors",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/meteors",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Confetti",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/confetti",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Particles",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/particles",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Animated Theme Toggler",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/animated-theme-toggler",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Blur Fade",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/blur-fade",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Text Animate",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/text-animate",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Typing Animation",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/typing-animation",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Line Shadow Text",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/line-shadow-text",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Aurora Text",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/aurora-text",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Video Text",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/video-text",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Number Ticker",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/number-ticker",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Animated Shiny Text",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/animated-shiny-text",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Animated Gradient Text",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/animated-gradient-text",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Text Reveal",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/text-reveal",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Dia Text Reveal",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/dia-text-reveal",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Hyper Text",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/hyper-text",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Word Rotate",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/word-rotate",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Scroll Based Velocity",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/scroll-based-velocity",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Sparkles Text",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/sparkles-text",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Morphing Text",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/morphing-text",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Spinning Text",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/spinning-text",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Text Highlighter",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/highlighter",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Text 3D Flip",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/text-3d-flip",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Safari",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/safari",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "iPhone",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/iphone",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Android",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/android",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Rainbow Button",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/rainbow-button",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Shimmer Button",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/shimmer-button",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Ripple Button",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/ripple-button",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Flickering Grid",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/flickering-grid",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Animated Grid Pattern",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/animated-grid-pattern",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Retro Grid",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/retro-grid",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Ripple",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/ripple",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Dot Pattern",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/dot-pattern",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Grid Pattern",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/grid-pattern",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Hexagon Pattern",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/hexagon-pattern",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Striped Pattern",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/striped-pattern",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Interactive Grid Pattern",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/interactive-grid-pattern",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Light Rays",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/light-rays",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Noise Texture",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/noise-texture",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Floating 3D Particles",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/floating-3d-particles",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Dither",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/dither",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Shiny Button",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/shiny-button",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "File Tree",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/file-tree",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Code Comparison",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/code-comparison",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Scroll Progress",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/scroll-progress",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Neon Gradient Card",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/neon-gradient-card",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Comic Text",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/comic-text",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Kinetic Text",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/kinetic-text",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Cool Mode",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/cool-mode",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Pixel Image",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/pixel-image",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Pulsating Button",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/pulsating-button",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Warp Background",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/warp-background",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Interactive Hover Button",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/interactive-hover-button",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Animated Circular Progress Bar",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/animated-circular-progress-bar",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Backlight",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/backlight",
+    "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Glyph Matrix",
+    "source": "Magic UI",
+    "group": "Navigation",
+    "summary": "Component documentation linked from the Pointer page.",
+    "url": "https://magicui.design/docs/components/glyph-matrix",
+    "repo": "https://github.com/magicuidesign/magicui"
+  }
+]

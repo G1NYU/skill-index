@@ -1,0 +1,47 @@
+"""Generate the standalone Pages document and browsable Markdown index."""
+import json,base64
+from pathlib import Path
+from collections import Counter
+from urllib.parse import urlparse
+root=Path(__file__).parent
+rows=json.loads((root/'catalog.json').read_text())
+assert len({(x['source'],x['group'],x['name']) for x in rows})==len(rows)
+repos={}
+lines=['# Resource index','','Generated from [catalog.json](catalog.json). See [scope and verification](README.md).','']
+for s in dict.fromkeys(x['source'] for x in rows):
+ lines+=['## '+s,'','Name | Group | Details','---|---|---']
+ for x in rows:
+  if x['source']!=s:continue
+  assert x['summary'].strip()
+  for link in [x.get('url'),x.get('repo'),*x.get('links',{}).values()]:
+   if not link:continue
+   u=urlparse(link)
+   assert u.scheme=='https' and u.hostname and not u.username
+   if u.hostname=='github.com':
+    repo='/'.join(u.path.split('/')[1:3])
+    repos.setdefault(repo,[])
+    if x['name'] not in repos[repo]:repos[repo].append(x['name'])
+  title=x['name']
+  if x.get('url'):title=f"[{title}]({x['url']})"
+  summary=x['summary'].replace('|','&#124;').replace('\n',' ')
+  if x.get('repo'):summary+=f" · [GitHub]({x['repo']})"
+  if x.get('install'):summary+=' · '+' '.join('`'+v+'`' for v in x['install'].splitlines())
+  lines.append(' | '.join((title,x['group'],summary)))
+ lines.append('')
+lines+=['## Repositories','']
+for k,v in sorted(repos.items(),key=lambda i:i[0].lower()):
+ lines.append(f'- [{k}](https://github.com/{k}) — '+', '.join(v))
+(root/'INDEX.md').write_text('\n'.join(lines)+'\n')
+page=(root/'template.html').read_text()
+assets=root/'assets'
+for name in ['manrope.woff2','inter.woff2','stack.webp']:
+ mime='font/woff2' if name.endswith('woff2') else 'image/webp'
+ assert page.count('assets/'+name)==1
+ page=page.replace('assets/'+name,'data:'+mime+';base64,'+base64.b64encode((assets/name).read_bytes()).decode())
+licenses='\n'.join(f.read_text() for f in sorted(assets.glob('*LICENSE.txt')))
+page=page.replace('</head>','<!--\n'+licenses.replace('--','- -')+'\n-->\n</head>')
+page=page.replace('/*GSAP*/',(assets/'gsap.min.js').read_text())
+page=page.replace('/*ICONS*/',(assets/'icons.json').read_text())
+assert page.count('/*DATA*/')==1
+(root/'docs/index.html').write_text(page.replace('/*DATA*/',json.dumps(rows,ensure_ascii=False).replace('<',r'\u003c')))
+print(len(rows),len(repos),Counter(x['source'] for x in rows))

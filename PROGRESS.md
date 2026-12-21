@@ -1,0 +1,21 @@
+# Progress · 21 December 2026
+
+Local main branch, initial snapshot. The source of truth is catalog.json. Run python3 build.py to generate the Markdown directory and the static Pages document.
+
+All 25 outgoing Logiaweb listing destinations returned HTTP 200. Checked the three supplied skill paths and the Pointer registry. Other navigation links were extracted, without separately testing each destination. Installation commands were not executed.
+
+Chromium checks covered 1440, 390 and 320 pixel viewports, search, filters, provider navigation, pagination, detail views, manual clipboard fallback and JSON export. The session inventory cannot establish disabled or unexposed account plugins.
+
+Pending publication approval. Create G1NYU/skill-index, push main, select /docs in Pages settings and verify the live site.
+
+## Almanac redesign
+
+Starting from 246d1ca on main, updated template.html and build.py and added local font files and licenses. The 375 records and Markdown directory are unchanged. Rebuilt docs/index.html. Checked Chromium at 13 widths from 320 to 1920 pixels, collection filtering, group and sort controls, related records and empty-state recovery. Verified offline export, pagination, detail widths, clipboard fallback and one-click copy on localhost. No deployment performed.
+
+## Studio redesign
+
+Base commit 0554f8b on main. Replaced the Almanac interface in template.html, embedded local assets with build.py and regenerated docs/index.html. Added grid/list views, browser-local bookmarks, quick copy, an Installable filter and responsive navigation. catalog.json and INDEX.md remain unchanged.
+
+Development-only installs in the scratch workspace included Apple Design, Break UI, Icon Design, Make Interfaces Feel Better, GSAP Core and GSAP Performance. The repository bundles the rendered artwork, fonts, icon paths and GSAP. No account-wide installation or deployment was performed.
+
+Verified Chromium at 16 widths from 320 to 1920 pixels. Checked the collection drawer, filters, sorting, both views, single and zero matches, saving across reload, removal, command copy on localhost, pagination, related items, provider navigation, pstack, full JSON export and 375 dialogs at 320px. Checked offline font and image loading. Remaining checks include Firefox and Safari. Publication remains pending.
