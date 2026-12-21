@@ -142,6 +142,14 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;padding:16px;border-radius:12px;
  .filter select{padding-left:9px;padding-right:21px;font-size:12px}.filter svg{display:none}.filter:after{right:9px}.view button{width:30px}.view .square{height:31px}
  .sign{width:42px;height:42px}.save{right:9px;top:9px}.foot{margin-left:56px}.tag{font-size:12px}.rows .sign,.rows .foot{display:none}.rows .card{padding:14px}.rows .copy em{-webkit-line-clamp:1}.rows .copy b{margin-right:12px}.bar .flex .crumb{display:none}dialog{padding:0 19px 22px}
 }
+[data-source="10"] svg{color:#ed906c}
+#claudeSections{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+#claudeSections button{border:1px solid var(--line);border-radius:24px;padding:9px 14px;font-size:13px;color:#c5c5ce}
+#claudeSections button[aria-pressed=true]{color:#ffac8b;border-color:#a75839;background:#ff784815}
+#claudeSections button:hover{border-color:var(--accent)}
+#claudeSections span{margin-left:7px;font-size:12px}
+#claudeSections:not([hidden])+.toolbar{margin-top:22px}
+@media(max-width:560px){#claudeSections button{padding:9px 10px;font-size:12px}#pageTitle{font-size:clamp(25px,6.8vw,36px)}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
 </head>
@@ -159,10 +167,11 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;padding:16px;border-radius:12px;
  <header class="bar"><div class="flex"><button id="openNav" class="square" data-icon="menu" aria-label="Open navigation" aria-expanded="false" aria-controls="rail"></button><span class="crumb">Workspace</span><i class="crumb" data-icon="chevron-right"></i><strong id="crumb">Library</strong></div><button id="exporter" class="btn"><i data-icon="download"></i>Export JSON</button></header>
  <section class="hero">
   <img class="art" src="assets/stack.webp" alt="">
-  <h1>Skill library</h1>
-  <p>Explore agent skills, plugins and UI components.</p>
+  <h1 id="pageTitle">Skill library</h1>
+  <p id="subtitle">Explore agent skills, plugins and UI components.</p>
   <label class="search"><i data-icon="search"></i><input id="query" type="search" aria-label="Search library" placeholder="Search skills, authors or repos"><kbd>/</kbd></label>
  </section>
+ <div id="claudeSections" aria-label="Claude sources" role="group" hidden></div>
  <div class="toolbar">
   <div class="heading"><h2 id="heading">All resources</h2><span id="total" aria-live="polite"></span></div>
   <div class="flex controls">
@@ -183,10 +192,12 @@ const data=/*DATA*/;
 const $=id=>document.getElementById(id), q=$('query'), group=$('group'), sort=$('sort'), modal=$('detail'), info=$('info');
 const escapeText=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const icons=/*ICONS*/;
+icons.claude=Array.from({length:13},(_,i)=>'<path d="M12 12V'+(i%3===0?2:3)+'" stroke-width="2.3" transform="rotate('+i*360/13+' 12 12)"/>').join('');
 const icon=name=>'<svg viewBox="0 0 24 24" aria-hidden="true">'+icons[name]+'</svg>';
 document.querySelectorAll('[data-icon]').forEach(el=>el.innerHTML=icon(el.dataset.icon));
-const collections=['All resources','ChatGPT','Plugins','Logiaweb','Magic UI','Extras','pstack','Environment','Saved','Installable'];
-const symbols=['layout-grid','bot','puzzle','globe','sparkles','boxes','layers','laptop','bookmark','terminal'];
+const collections=['All resources','ChatGPT','Plugins','Logiaweb','Magic UI','Extras','pstack','Environment','Saved','Installable','Claude'];
+const CLAUDE=collections.indexOf('Claude');
+const symbols=['layout-grid','bot','puzzle','globe','sparkles','boxes','layers','laptop','bookmark','terminal','claude'];
 const dots=['','#54c99e','#b59bfd','#78a8ff','#bb9bff','#ff9965','#ffca74','#a4a9b5'];
 const first=['mouse-pointer-2','feather','layers','shield-check','smartphone','trophy','scan-line','clapperboard','code-xml','shapes','panels-top-left','spline','pen-tool','image','palette','wand-sparkles','sparkles','aperture','audio-lines','paintbrush','monitor','film','messages-square','monitor-play','component','blend','zap','ruler','brackets'];
 const shades=['#c2a0ff','#6ddbbe','#79adff','#ff9169','#e1e4f0','#f6c962','#ff8093','#7ccefc'];
@@ -211,12 +222,25 @@ function sign(x){
  const glyph=first[n]||(i===4?'component':i===6?'layers':i===1&&x.group==='Personal'?'zap':symbols[i]);
  return '<span class="sign" style="color:'+shades[n%shades.length]+'">'+icon(glyph)+'</span>';
 }
+const claudeRows=data.filter(x=>x.claude);
+let section='';
+const sections=['','Logiaweb','Engineering','pstack','Related projects'];
+const chips=sections.map(name=>{
+ const b=document.createElement('button');
+ const n=claudeRows.filter(x=>!name||x.claude.section===name).length;
+ b.innerHTML=(name||'All')+'<span>'+n+'</span>';
+ b.onclick=()=>{section=name;setGroups('');render()};
+ $('claudeSections').append(b);
+ return b;
+});
+function command(x){return current===CLAUDE?x.claude?.command:x.install}
 function pool(i=current){
+ if(i===CLAUDE)return claudeRows.filter(x=>!section||x.claude.section===section);
  if(i===8)return data.filter(x=>saved.has(key(x)));
  if(i===9)return data.filter(x=>x.install);
  return data.filter(x=>!i||x.source===collections[i]);
 }
-const order=[0,8,9,1,2,3,4,5,6,7];
+const order=[0,8,9,1,CLAUDE,2,3,4,5,6,7];
 $('sources').innerHTML=order.map(i=>(i===1?'<h3>Collections</h3>':'')+'<button class="nav" data-source="'+i+'">'+icon(symbols[i])+collections[i]+'<span id="count'+i+'">'+pool(i).length+'</span></button>').join('');
 const buttons=[...$('sources').querySelectorAll('button')];
 function menu(on){
@@ -245,8 +269,17 @@ function setGroups(g){
 }
 function select(i,g=''){
  current=i;
+ section='';
+ const claude=i===CLAUDE;
+ $('claudeSections').hidden=!claude;
+ $('pageTitle').textContent=claude?'Claude skills':'Skill library';
+ $('subtitle').textContent=claude?'Find Claude Code skills and setup instructions from this library.':'Explore agent skills, plugins and UI components.';
+ q.placeholder=claude?'Search Claude skills':'Search skills, authors or repos';
+ if(claude!==(location.hash==='#claude')){
+  history.replaceState(null,'',claude?'#claude':location.pathname+location.search);
+ }
  buttons.forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset.source)===i));
- $('heading').textContent=collections[i];
+ $('heading').textContent=claude?'Resources':collections[i];
  $('crumb').textContent=i?collections[i]:'Library';
  setGroups(g);render();
  if(!reduced.matches)gsap.fromTo('#list',{opacity:.45,y:5},{opacity:1,y:0,duration:.2,overwrite:true});
@@ -254,20 +287,24 @@ function select(i,g=''){
 const searchable=data.map(x=>Object.values(x).map(v=>typeof v==='object'?JSON.stringify(v):v).join(' ').toLowerCase());
 function render(append=false){
  if(!append)limit=36;
+ chips.forEach((b,j)=>b.setAttribute('aria-pressed',section===sections[j]));
  const terms=q.value.toLowerCase().trim().split(/\s+/);
  const items=pool().filter(x=>(!group.value||x.group===group.value)&&terms.every(t=>searchable[data.indexOf(x)].includes(t)));
  if(sort.selectedIndex)items.sort((a,b)=>a.name.localeCompare(b.name)*(sort.selectedIndex===1?1:-1));
  $('total').textContent=items.length;
  $('list').innerHTML=items.slice(0,limit).map(x=>{
   const id=data.indexOf(x),name=escapeText(x.name),src=collections.indexOf(x.source);
-  const label=escapeText(current>0&&current<8?x.group:x.source);
+  const label=escapeText(current===CLAUDE?(x.source==='ChatGPT'?'Related project':x.source)+' · '+x.group:current>0&&current<8?x.group:x.source);
   return '<article class="card" data-id="'+id+'">'+
    '<button class="entry" aria-haspopup="dialog">'+sign(x)+'<span class="copy"><b>'+name+'</b><em>'+escapeText(x.summary)+'</em></span></button>'+
    '<button class="save" aria-label="Save '+name+'" aria-pressed="'+saved.has(key(x))+'">'+icon('bookmark')+'</button>'+
    '<div class="foot"><div class="tag"><i style="--dot:'+dots[src]+'"></i><span>'+label+'</span></div>'+
-   (x.install?'<button class="copycmd" title="Copy install command" aria-label="Copy install command for '+name+'">'+icon('copy')+'</button>':icon('chevron-right'))+'</div></article>';
+   (command(x)?'<button class="copycmd" title="Copy install command" aria-label="Copy install command for '+name+'">'+icon('copy')+'</button>':icon('chevron-right'))+'</div></article>';
  }).join('')||'<div class="empty"><p>'+(current===8&&!saved.size?'Use the bookmark icon on any resource to save it here.':'No matches. Try another search or collection.')+'</p><button class="btn" id="clear">'+(current===8&&!saved.size?'Browse resources':'Reset filters')+'</button></div>';
- if($('clear'))$('clear').onclick=()=>$('reset').click();
+ if($('clear'))$('clear').onclick=()=>{
+  if(current!==CLAUDE)return $('reset').click();
+  q.value='';sort.selectedIndex=0;select(CLAUDE);q.focus();
+ };
  $('more').hidden=items.length<=limit;
 }
 function view(rows){
@@ -301,7 +338,7 @@ $('list').onclick=async ev=>{
  if(b.classList.contains('save'))return toggleSaved(x,b);
  if(b.classList.contains('copycmd')){
   try{
-   await navigator.clipboard.writeText(x.install);
+   await navigator.clipboard.writeText(command(x));
    b.innerHTML=icon('check');toast('Install command copied');
    setTimeout(()=>b.innerHTML=icon('copy'),1500);
   }catch{
@@ -327,22 +364,26 @@ function openEntry(x){
  let body='<p>'+e(x.summary)+'</p>';
  if(x.author&&!x.pricing)body+='<p>By '+e(x.author)+'</p>';
  if(x.pricing)body+='<p>'+e([x.author,x.pricing,x.platforms].join(' · '))+'</p>';
- if(x.install)body+='<b>Install</b><pre id="cmd">'+e(x.install)+'</pre><button id="copy">Copy command</button><p><small>Review the source and install scope before running.</small></p>';
- if(x.usage)body+='<p>'+e(x.usage)+'</p>';
+ const claude=current===CLAUDE;
+ const cmd=command(x);
+ if(claude)body+='<p>'+e(x.claude.note)+'</p>';
+ const label=claude?(cmd?.startsWith('/')?'In Claude Code · run each line separately':x.source==='pstack'?'Open pstack installer in terminal':'Install from terminal'):'Install';
+ if(cmd)body+='<b>'+label+'</b><pre id="cmd">'+e(cmd)+'</pre><button id="copy">Copy command</button><p><small>Review the source and install scope before running.</small></p>';
+ if(x.usage&&!claude)body+='<p>'+e(x.usage)+'</p>';
  if(x.example)body+='<pre>'+e(x.example)+'</pre>'+Object.entries(x.props).map(([k,v])=>'<p><b>'+e(k)+'</b> '+e(v)+'</p>').join('');
  if(x.name==='pstack'&&x.source==='Extras')body+='<button id="bundle">Browse all 60 skills</button>';
  if(x.members||x.source==='ChatGPT')body+='<button id="browse">Browse '+e(x.members?x.name:x.group)+'</button>';
  if(x.related)body+='<p>Related · '+x.related.map(r=>'<button data-related="'+e(r)+'">'+e(r)+'</button>').join('')+'</p>';
  for(const [label,url] of Object.entries({'Source':x.url,'GitHub':x.repo,...x.links}))if(url)body+='<a rel="noopener noreferrer" target="_blank" href="'+e(url)+'">'+e(label)+'</a>';
- show(x.name,x.source+' / '+x.group,body);
+ show(x.name,(claude?'Claude / ':'')+x.source+' / '+x.group,body);
  info.prepend(document.createRange().createContextualFragment(sign(x)));
- if($('bundle'))$('bundle').onclick=()=>{modal.close();q.focus();q.value='';select(6)};
+ if($('bundle'))$('bundle').onclick=()=>{modal.close();q.focus();q.value='';if(claude)chips[sections.indexOf('pstack')].click();else select(6)};
  if($('browse'))$('browse').onclick=()=>{modal.close();q.focus();q.value='';select(1,x.members?x.name:x.group)};
- if($('copy'))$('copy').onclick=async ev=>{const b=ev.currentTarget;try{await navigator.clipboard.writeText(x.install);b.textContent='Copied'}catch{window.getSelection().selectAllChildren($('cmd'));b.textContent='Selected · use Ctrl/Cmd+C'}};
+ if($('copy'))$('copy').onclick=async ev=>{const b=ev.currentTarget;try{await navigator.clipboard.writeText(command(x));b.textContent='Copied'}catch{window.getSelection().selectAllChildren($('cmd'));b.textContent='Selected · use Ctrl/Cmd+C'}};
 }
 info.onclick=ev=>{const r=ev.target.dataset.related;if(r)openEntry(data.find(x=>x.source==='Logiaweb'&&x.url.endsWith('/'+r)))};
 $('closeBtn').onclick=()=>modal.close();
-$('about').onclick=()=>{menu(false);show('Coverage','21 December 2026','<p>ChatGPT lists skills visible in this session. Plugins groups 37 providers and nine additional tool interfaces. Account-wide installation and connection status could not be checked. Environment lists five local skills.</p><p><a href="https://logiaweb.net/hub/library/skills">Logiaweb</a> includes all 25 listings. <a href="https://magicui.design/docs/components/pointer">Magic UI</a> includes the Pointer guide and 77 navigation links. Extras contains three engineering tools. The pstack collection indexes 60 skills in the standalone mirror.</p><p>Overlapping sources stay separate. Commands are for review and have not been executed. Export includes the full catalog. Saved items stay in this browser when local storage is available.</p>');};
+$('about').onclick=()=>{menu(false);show('Coverage','21 December 2026','<p>ChatGPT lists skills visible in this session. Plugins groups 37 providers and nine additional tool interfaces. Account-wide installation and connection status could not be checked. Environment lists five local skills.</p><p><a href="https://logiaweb.net/hub/library/skills">Logiaweb</a> includes all 25 listings. <a href="https://magicui.design/docs/components/pointer">Magic UI</a> includes the Pointer guide and 77 navigation links. Extras contains three engineering tools. The pstack collection indexes 60 skills in the standalone mirror.</p><p>Claude groups existing entries by compatibility and includes related public projects. It does not show what is installed in Claude. Overlapping sources stay separate. Commands are for review and have not been executed. Export includes the full catalog. Saved items stay in this browser when local storage is available.</p>');};
 $('exporter').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));a.download='catalog.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)};
 $('more').onclick=()=>{const old=limit;limit+=36;render(true);document.querySelectorAll(".entry")[old]?.focus({preventScroll:true})};
 $('reset').onclick=()=>{q.value='';sort.selectedIndex=0;select(0);q.focus()};
@@ -357,6 +398,8 @@ document.onkeydown=ev=>{
   ev.preventDefault();q.focus();q.select();
  }
 };
-select(0);
+function route(){q.value='';select(location.hash==='#claude'?CLAUDE:0)}
+window.addEventListener('hashchange',route);
+route();
 if(!reduced.matches)gsap.fromTo('.art',{y:14,opacity:0},{y:0,opacity:1,duration:.48,ease:'power3.out'});
 </script></body></html>

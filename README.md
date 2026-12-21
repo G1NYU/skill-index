@@ -18,6 +18,17 @@ Extras | 3 | Ponytail, pstack and Thermo-Nuclear Code Quality Review
 
 375 records across sources. Names may recur in different collections. GitHub links are grouped by owner and repository in the Markdown directory. Related projects are references and do not establish which version is installed.
 
+## Claude collection
+
+[Open Claude skills](https://g1nyu.github.io/skill-index/#claude) or choose Claude in the sidebar. This cross-reference covers 97 existing records. It adds no new records to the 375-entry library.
+
+- Logiaweb lists 25 resources for Claude Code, including a Limora workflow that opens on its own site.
+- Engineering covers Ponytail, the pstack package and the Cursor review skill. Treat the Cursor entry as a portable candidate. It has not been tested with Claude.
+- The 60 pstack entries share the package installer. Choose the appropriate skills and dependencies when prompted.
+- Nine personal entries link to related public versions. These may differ from the personal adaptations.
+
+The optional claude object in catalog.json supplies section, note and an optional command. Terminal commands for the [Skills CLI](https://github.com/vercel-labs/skills) target Claude Code with `-a claude-code`. Run slash commands inside Claude Code. Review global flags and prerequisites first. No command runs from the page. Search, bookmarks and export use the same underlying records across collections.
+
 ## Source and safety notes
 
 Summaries and link metadata are provided for discovery. Original documentation, code, images and skill instructions remain with their owners. Refer to each upstream license before reuse. No private skill bodies, account identifiers, access tokens or account activity are included. Publication will reveal the names and purposes of available tools and skills.

@@ -19,3 +19,9 @@ Base commit 0554f8b on main. Replaced the Almanac interface in template.html, em
 Development-only installs in the scratch workspace included Apple Design, Break UI, Icon Design, Make Interfaces Feel Better, GSAP Core and GSAP Performance. The repository bundles the rendered artwork, fonts, icon paths and GSAP. No account-wide installation or deployment was performed.
 
 Verified Chromium at 16 widths from 320 to 1920 pixels. Checked the collection drawer, filters, sorting, both views, single and zero matches, saving across reload, removal, command copy on localhost, pagination, related items, provider navigation, pstack, full JSON export and 375 dialogs at 320px. Checked offline font and image loading. Remaining checks include Firefox and Safari. Publication remains pending.
+
+## Claude collection
+
+The published Studio baseline is a533fa8 on G1NYU/skill-index main, identical to local 73f3a74. Added an in-library Claude view at #claude, source filters and setup metadata for 97 existing records. The public UI/UX Pro Max reference brings the repository directory to 30. The original source groups and bookmark keys are unchanged.
+
+Rebuild with python3 build.py. Tested Chromium at 320, 390, 768 and 1440 pixels. Checked the four filter totals, 97 detail views, clipboard text for Hallmark, search reset, bookmark persistence, direct navigation, mobile menu and offline reset. Installation commands were not executed. Pending approval to publish the generated docs/index.html and source changes.

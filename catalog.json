@@ -47,7 +47,12 @@
     "summary": "Choose the smallest change that fully solves a coding task. Check existing capabilities before adding code or dependencies.",
     "repo": "https://github.com/DietrichGebert/ponytail",
     "url": "https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail/SKILL.md",
-    "install": "npx skills add DietrichGebert/ponytail"
+    "install": "npx skills add DietrichGebert/ponytail",
+    "claude": {
+      "section": "Engineering",
+      "note": "Choose Claude Code as the target agent.",
+      "command": "npx skills add DietrichGebert/ponytail -a claude-code"
+    }
   },
   {
     "name": "pstack",
@@ -60,6 +65,11 @@
     "links": {
       "Upstream package": "https://github.com/cursor/plugins/tree/main/pstack",
       "Mirror notes": "https://github.com/backnotprop/pstack/blob/main/MIRROR.md"
+    },
+    "claude": {
+      "section": "Engineering",
+      "note": "Choose the skills and dependencies you want, then select Claude Code.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
     }
   },
   {
@@ -69,7 +79,12 @@
     "summary": "Review maintainability, especially weak abstractions, sprawling files and tangled conditionals.",
     "repo": "https://github.com/cursor/plugins",
     "url": "https://github.com/cursor/plugins/blob/main/cursor-team-kit/skills/thermo-nuclear-code-quality-review/SKILL.md",
-    "install": "npx skills add cursor/plugins --skill thermo-nuclear-code-quality-review"
+    "install": "npx skills add cursor/plugins --skill thermo-nuclear-code-quality-review",
+    "claude": {
+      "section": "Engineering",
+      "note": "Cursor skill in the Agent Skills format. Claude Code is a portable installation target. This combination has not been tested.",
+      "command": "npx skills add cursor/plugins --skill thermo-nuclear-code-quality-review -a claude-code"
+    }
   },
   {
     "name": "Apple Design",
@@ -88,7 +103,12 @@
     ],
     "usage": "Run the listed command, then start a fresh agent session.",
     "repo": "https://github.com/emilkowalski/skills/tree/main/skills/apple-design",
-    "install": "npx skills add emilkowalski/skills --skill apple-design"
+    "install": "npx skills add emilkowalski/skills --skill apple-design",
+    "claude": {
+      "section": "Logiaweb",
+      "note": "Run the listed command, then start a fresh agent session.",
+      "command": "npx skills add emilkowalski/skills --skill apple-design -a claude-code"
+    }
   },
   {
     "name": "Awwwards",
@@ -107,7 +127,12 @@
     ],
     "usage": "Run the listed command, then start a fresh agent session.",
     "repo": "https://github.com/juliobsz/skills",
-    "install": "npx skills add juliobsz/skills -g"
+    "install": "npx skills add juliobsz/skills -g",
+    "claude": {
+      "section": "Logiaweb",
+      "note": "Run the listed command, then start a fresh agent session.",
+      "command": "npx skills add juliobsz/skills -g -a claude-code"
+    }
   },
   {
     "name": "Break UI",
@@ -126,7 +151,12 @@
     ],
     "usage": "Run the listed command, then start a fresh agent session.",
     "repo": "https://github.com/emilkowalski/skills/tree/main/skills/break-ui",
-    "install": "npx skills add emilkowalski/skills --skill break-ui"
+    "install": "npx skills add emilkowalski/skills --skill break-ui",
+    "claude": {
+      "section": "Logiaweb",
+      "note": "Run the listed command, then start a fresh agent session.",
+      "command": "npx skills add emilkowalski/skills --skill break-ui -a claude-code"
+    }
   },
   {
     "name": "Cinetic",
@@ -145,7 +175,12 @@
     ],
     "usage": "Run the listed command, then start a fresh agent session.",
     "repo": "https://github.com/Leonxlnx/cinetic",
-    "install": "npx skills add Leonxlnx/cinetic --skill cinetic-studio"
+    "install": "npx skills add Leonxlnx/cinetic --skill cinetic-studio",
+    "claude": {
+      "section": "Logiaweb",
+      "note": "Run the listed command, then start a fresh agent session.",
+      "command": "npx skills add Leonxlnx/cinetic --skill cinetic-studio -a claude-code"
+    }
   },
   {
     "name": "design-to-code",
@@ -164,7 +199,12 @@
     ],
     "usage": "Run the listed command, then start a fresh agent session.",
     "repo": "https://github.com/Atharvsinh-codez/skills",
-    "install": "npx skills add Atharvsinh-codez/skills"
+    "install": "npx skills add Atharvsinh-codez/skills",
+    "claude": {
+      "section": "Logiaweb",
+      "note": "Run the listed command, then start a fresh agent session.",
+      "command": "npx skills add Atharvsinh-codez/skills -a claude-code"
+    }
   },
   {
     "name": "Figma Design to Code",
@@ -183,7 +223,12 @@
     ],
     "usage": "Run the listed command, then start a fresh agent session.",
     "repo": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-design-to-code",
-    "install": "claude plugin install figma@claude-plugins-official"
+    "install": "claude plugin install figma@claude-plugins-official",
+    "claude": {
+      "section": "Logiaweb",
+      "note": "Run the listed command, then start a fresh agent session.",
+      "command": "claude plugin install figma@claude-plugins-official"
+    }
   },
   {
     "name": "Frontend Design",
@@ -202,7 +247,12 @@
     ],
     "usage": "Run the listed command, then start a fresh agent session.",
     "repo": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
-    "install": "npx skills add anthropics/skills --skill frontend-design"
+    "install": "npx skills add anthropics/skills --skill frontend-design",
+    "claude": {
+      "section": "Logiaweb",
+      "note": "Run the listed command, then start a fresh agent session.",
+      "command": "npx skills add anthropics/skills --skill frontend-design -a claude-code"
+    }
   },
   {
     "name": "GSAP",
@@ -221,7 +271,12 @@
     ],
     "usage": "Run the listed command, then start a fresh agent session.",
     "repo": "https://github.com/greensock/gsap-skills",
-    "install": "npx skills add greensock/gsap-skills"
+    "install": "npx skills add greensock/gsap-skills",
+    "claude": {
+      "section": "Logiaweb",
+      "note": "Run the listed command, then start a fresh agent session.",
+      "command": "npx skills add greensock/gsap-skills -a claude-code"
+    }
   },
   {
     "name": "Hairline Create",
@@ -240,7 +295,12 @@
     ],
     "usage": "Run the listed command, then start a fresh agent session.",
     "repo": "https://github.com/lucasmarkes/hairline/tree/main/skills/hairline-create",
-    "install": "npx skills add lucasmarkes/hairline --skill hairline-create"
+    "install": "npx skills add lucasmarkes/hairline --skill hairline-create",
+    "claude": {
+      "section": "Logiaweb",
+      "note": "Run the listed command, then start a fresh agent session.",
+      "command": "npx skills add lucasmarkes/hairline --skill hairline-create -a claude-code"
+    }
   },
   {
     "name": "Icon Design",
@@ -259,7 +319,12 @@
     ],
     "usage": "Run the listed command, then start a fresh agent session.",
     "repo": "https://github.com/Jaksenc/icon-design",
-    "install": "npx skills add Jaksenc/icon-design -g"
+    "install": "npx skills add Jaksenc/icon-design -g",
+    "claude": {
+      "section": "Logiaweb",
+      "note": "Run the listed command, then start a fresh agent session.",
+      "command": "npx skills add Jaksenc/icon-design -g -a claude-code"
+    }
   },
   {
     "name": "Impeccable",
@@ -278,7 +343,12 @@
     ],
     "usage": "Run the listed command, then start a fresh agent session. Run it from the project directory.",
     "repo": "https://github.com/pbakaus/impeccable",
-    "install": "npx impeccable install"
+    "install": "npx impeccable install",
+    "claude": {
+      "section": "Logiaweb",
+      "note": "Run the listed command, then start a fresh agent session. Run it from the project directory.",
+      "command": "npx impeccable install"
+    }
   },
   {
     "name": "Kubai Icons",
@@ -297,7 +367,12 @@
     ],
     "usage": "Run the listed command, then start a fresh agent session.",
     "repo": "https://github.com/kubai087/kubai-icons",
-    "install": "git clone https://github.com/kubai087/kubai-icons.git ~/.claude/skills/kubai-icons"
+    "install": "git clone https://github.com/kubai087/kubai-icons.git ~/.claude/skills/kubai-icons",
+    "claude": {
+      "section": "Logiaweb",
+      "note": "Run the listed command, then start a fresh agent session.",
+      "command": "git clone https://github.com/kubai087/kubai-icons.git ~/.claude/skills/kubai-icons"
+    }
   },
   {
     "name": "Limora Unslop",
@@ -316,7 +391,12 @@
     ],
     "usage": "Run the listed command, then start a fresh agent session.",
     "repo": "https://github.com/Logiaweb/limora-unslop",
-    "install": "git clone https://github.com/Logiaweb/limora-unslop ~/.claude/skills/limora-unslop\nclaude mcp add --transport http limora https://limora.ai/mcp"
+    "install": "git clone https://github.com/Logiaweb/limora-unslop ~/.claude/skills/limora-unslop\nclaude mcp add --transport http limora https://limora.ai/mcp",
+    "claude": {
+      "section": "Logiaweb",
+      "note": "Run the listed command, then start a fresh agent session.",
+      "command": "git clone https://github.com/Logiaweb/limora-unslop ~/.claude/skills/limora-unslop\nclaude mcp add --transport http limora https://limora.ai/mcp"
+    }
   },
   {
     "name": "Make Interfaces Feel Better",
@@ -335,7 +415,12 @@
     ],
     "usage": "Run the listed command, then start a fresh agent session.",
     "repo": "https://github.com/jakubkrehel/make-interfaces-feel-better",
-    "install": "npx skills add jakubkrehel/make-interfaces-feel-better"
+    "install": "npx skills add jakubkrehel/make-interfaces-feel-better",
+    "claude": {
+      "section": "Logiaweb",
+      "note": "Run the listed command, then start a fresh agent session.",
+      "command": "npx skills add jakubkrehel/make-interfaces-feel-better -a claude-code"
+    }
   },
   {
     "name": "Motion Design Skill",
@@ -354,7 +439,12 @@
     ],
     "usage": "Run the listed command, then start a fresh agent session.",
     "repo": "https://github.com/LottieFiles/motion-design-skill",
-    "install": "npx skills add LottieFiles/motion-design-skill"
+    "install": "npx skills add LottieFiles/motion-design-skill",
+    "claude": {
+      "section": "Logiaweb",
+      "note": "Run the listed command, then start a fresh agent session.",
+      "command": "npx skills add LottieFiles/motion-design-skill -a claude-code"
+    }
   },
   {
     "name": "Oil UI",
@@ -373,7 +463,12 @@
     ],
     "usage": "Run the listed command, then start a fresh agent session.",
     "repo": "https://github.com/oil-oil/oil-ui",
-    "install": "npx skills add oil-oil/oil-ui --skill oil-ui"
+    "install": "npx skills add oil-oil/oil-ui --skill oil-ui",
+    "claude": {
+      "section": "Logiaweb",
+      "note": "Run the listed command, then start a fresh agent session.",
+      "command": "npx skills add oil-oil/oil-ui --skill oil-ui -a claude-code"
+    }
   },
   {
     "name": "Playwright CLI",
@@ -392,7 +487,12 @@
     ],
     "usage": "Run the listed command, then start a fresh agent session. Run it from the project directory.",
     "repo": "https://github.com/microsoft/playwright-cli",
-    "install": "npm install -g @playwright/cli@latest && playwright-cli install --skills"
+    "install": "npm install -g @playwright/cli@latest && playwright-cli install --skills",
+    "claude": {
+      "section": "Logiaweb",
+      "note": "Run the listed command, then start a fresh agent session. Run it from the project directory.",
+      "command": "npm install -g @playwright/cli@latest && playwright-cli install --skills"
+    }
   },
   {
     "name": "Remotion",
@@ -411,7 +511,12 @@
     ],
     "usage": "Run the listed command, then start a fresh agent session.",
     "repo": "https://github.com/remotion-dev/skills",
-    "install": "npx skills add remotion-dev/skills"
+    "install": "npx skills add remotion-dev/skills",
+    "claude": {
+      "section": "Logiaweb",
+      "note": "Run the listed command, then start a fresh agent session.",
+      "command": "npx skills add remotion-dev/skills -a claude-code"
+    }
   },
   {
     "name": "Run the Council",
@@ -430,7 +535,12 @@
     ],
     "usage": "Run the listed command, then start a fresh agent session.",
     "repo": "https://github.com/aiwithremy/claude-skills-llm-council",
-    "install": "npx skills add aiwithremy/claude-skills-llm-council"
+    "install": "npx skills add aiwithremy/claude-skills-llm-council",
+    "claude": {
+      "section": "Logiaweb",
+      "note": "Run the listed command, then start a fresh agent session.",
+      "command": "npx skills add aiwithremy/claude-skills-llm-council -a claude-code"
+    }
   },
   {
     "name": "Scroll animation hero clip",
@@ -450,6 +560,10 @@
     "usage": "Open the linked Limora skill.",
     "links": {
       "Run with Vinci": "https://limora.ai/app/community?skill=v17dwtjxj29jkq2pdq1fpp05698jmzf5"
+    },
+    "claude": {
+      "section": "Logiaweb",
+      "note": "Open the linked Limora skill."
     }
   },
   {
@@ -469,7 +583,12 @@
     ],
     "usage": "Run the listed command, then start a fresh agent session.",
     "repo": "https://github.com/shadcn-ui/ui/tree/main/skills/shadcn",
-    "install": "npx skills add shadcn/ui"
+    "install": "npx skills add shadcn/ui",
+    "claude": {
+      "section": "Logiaweb",
+      "note": "Run the listed command, then start a fresh agent session.",
+      "command": "npx skills add shadcn/ui -a claude-code"
+    }
   },
   {
     "name": "Stageshow",
@@ -488,7 +607,12 @@
     ],
     "usage": "Run the listed command, then start a fresh agent session.",
     "repo": "https://github.com/benjitaylor/skills",
-    "install": "npx skills add benjitaylor/skills --skill stageshow"
+    "install": "npx skills add benjitaylor/skills --skill stageshow",
+    "claude": {
+      "section": "Logiaweb",
+      "note": "Run the listed command, then start a fresh agent session.",
+      "command": "npx skills add benjitaylor/skills --skill stageshow -a claude-code"
+    }
   },
   {
     "name": "Taste",
@@ -507,7 +631,12 @@
     ],
     "usage": "Run the listed command, then start a fresh agent session.",
     "repo": "https://github.com/Leonxlnx/taste-skill",
-    "install": "npx skills add Leonxlnx/taste-skill"
+    "install": "npx skills add Leonxlnx/taste-skill",
+    "claude": {
+      "section": "Logiaweb",
+      "note": "Run the listed command, then start a fresh agent session.",
+      "command": "npx skills add Leonxlnx/taste-skill -a claude-code"
+    }
   },
   {
     "name": "unslop",
@@ -526,7 +655,12 @@
     ],
     "usage": "Run the listed command, then start a fresh agent session.",
     "repo": "https://github.com/heydamir/unslop",
-    "install": "claude plugin install unslop --marketplace heydamir/unslop"
+    "install": "claude plugin install unslop --marketplace heydamir/unslop",
+    "claude": {
+      "section": "Logiaweb",
+      "note": "Run the listed command, then start a fresh agent session.",
+      "command": "claude plugin install unslop --marketplace heydamir/unslop"
+    }
   },
   {
     "name": "Web Design Guidelines",
@@ -545,7 +679,12 @@
     ],
     "usage": "Run the listed command, then start a fresh agent session.",
     "repo": "https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines",
-    "install": "npx skills add vercel-labs/agent-skills --skill web-design-guidelines"
+    "install": "npx skills add vercel-labs/agent-skills --skill web-design-guidelines",
+    "claude": {
+      "section": "Logiaweb",
+      "note": "Run the listed command, then start a fresh agent session.",
+      "command": "npx skills add vercel-labs/agent-skills --skill web-design-guidelines -a claude-code"
+    }
   },
   {
     "name": "svg-3d-design",
@@ -1424,6 +1563,11 @@
     "summary": "Turns vibecoded, AI-looking UI into a designed interface with its own character.",
     "links": {
       "Related project": "https://github.com/heydamir/unslop"
+    },
+    "claude": {
+      "section": "Related projects",
+      "note": "This is the public project’s Claude version. Your personal ChatGPT adaptation may differ.",
+      "command": "claude plugin install unslop --marketplace heydamir/unslop"
     }
   },
   {
@@ -1433,13 +1577,26 @@
     "summary": "Design, critique, audit, and polish interfaces using Impeccable’s visitor modes.",
     "links": {
       "Related project": "https://github.com/pbakaus/impeccable"
+    },
+    "claude": {
+      "section": "Related projects",
+      "note": "This is the public project’s Claude version. Your personal ChatGPT adaptation may differ.",
+      "command": "npx impeccable install"
     }
   },
   {
     "name": "ui-ux-pro-max",
     "source": "ChatGPT",
     "group": "Personal",
-    "summary": "UI/UX design intelligence for web, mobile, and desktop."
+    "summary": "UI/UX design intelligence for web, mobile, and desktop.",
+    "links": {
+      "Related project": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+    },
+    "claude": {
+      "section": "Related projects",
+      "note": "This is the public project’s Claude version. Your personal ChatGPT adaptation may differ.",
+      "command": "/plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill\n/plugin install ui-ux-pro-max@ui-ux-pro-max-skill"
+    }
   },
   {
     "name": "design-taste-frontend",
@@ -1448,6 +1605,11 @@
     "summary": "Design, redesign, or critique a company website, storefront, product launch, or landing page using the Taste design workflow.",
     "links": {
       "Related project": "https://github.com/Leonxlnx/taste-skill"
+    },
+    "claude": {
+      "section": "Related projects",
+      "note": "This is the public project’s Claude version. Your personal ChatGPT adaptation may differ.",
+      "command": "npx skills add Leonxlnx/taste-skill -a claude-code"
     }
   },
   {
@@ -1457,6 +1619,11 @@
     "summary": "Build and review web and native interfaces with Emil Kowalski’s guidance.",
     "links": {
       "Related project": "https://github.com/emilkowalski/skills"
+    },
+    "claude": {
+      "section": "Related projects",
+      "note": "This is the public project’s Claude version. Your personal ChatGPT adaptation may differ.",
+      "command": "npx skills add emilkowalski/skills -a claude-code"
     }
   },
   {
@@ -1466,6 +1633,11 @@
     "summary": "Design engineering principles for making interfaces feel polished.",
     "links": {
       "Related project": "https://github.com/jakubkrehel/make-interfaces-feel-better"
+    },
+    "claude": {
+      "section": "Related projects",
+      "note": "This is the public project’s Claude version. Your personal ChatGPT adaptation may differ.",
+      "command": "npx skills add jakubkrehel/make-interfaces-feel-better -a claude-code"
     }
   },
   {
@@ -1475,6 +1647,11 @@
     "summary": "Design, implement, critique and visually verify web, desktop and iOS interfaces.",
     "links": {
       "Related project": "https://github.com/uizze/uizze"
+    },
+    "claude": {
+      "section": "Related projects",
+      "note": "This is the public project’s Claude version. Your personal ChatGPT adaptation may differ.",
+      "command": "npx skills add uizze/uizze -a claude-code"
     }
   },
   {
@@ -1484,6 +1661,11 @@
     "summary": "Design new web pages, sites, and components using 50 visual themes or a custom direction.",
     "links": {
       "Related project": "https://github.com/Nutlope/hallmark"
+    },
+    "claude": {
+      "section": "Related projects",
+      "note": "This is the public project’s Claude version. Your personal ChatGPT adaptation may differ.",
+      "command": "npx skills add Nutlope/hallmark -a claude-code"
     }
   },
   {
@@ -1517,6 +1699,11 @@
     "summary": "Review UI code for Web Interface Guidelines compliance.",
     "links": {
       "Related project": "https://github.com/vercel-labs/agent-skills"
+    },
+    "claude": {
+      "section": "Related projects",
+      "note": "This is the public project’s Claude version. Your personal ChatGPT adaptation may differ.",
+      "command": "npx skills add vercel-labs/agent-skills --skill web-design-guidelines -a claude-code"
     }
   },
   {
@@ -2046,7 +2233,12 @@
     "group": "Skill",
     "summary": "Sketch types, signatures, and module structure before code, then stay in the loop while implementation fills in.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/architect/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "arena",
@@ -2054,7 +2246,12 @@
     "group": "Skill",
     "summary": "Spawn N parallel candidates at the same task, pick a base, graft the strongest parts of the losers into it.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/arena/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "automate-me",
@@ -2062,7 +2259,12 @@
     "group": "Skill",
     "summary": "Use for \"automate me\", \"create/update/refresh my -mode skill\", \"turn/capture my preferences or working style into a skill\", or wanting agents to follow how the user works.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/automate-me/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "benchmark-checklist",
@@ -2070,7 +2272,12 @@
     "group": "Skill",
     "summary": "Vet a perf measurement (limiter, tuning, limits, errors, repeatability, relevance, and whether the work happened) before you report or act on it.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/benchmark-checklist/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "blast-radius",
@@ -2078,7 +2285,12 @@
     "group": "Skill",
     "summary": "Find what a change could break somewhere else before it ships, beyond the diff, and prove the one fact it's safe because of by running real code instead of writing it up.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/blast-radius/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "bro",
@@ -2086,7 +2298,12 @@
     "group": "Skill",
     "summary": "Restate the last message in plain human language, with no jargon.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/bro/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "correct",
@@ -2094,7 +2311,12 @@
     "group": "Skill",
     "summary": "Find the mistakes agents keep repeating in this repo and make each one impossible.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/correct/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "create-formal-verification-skill",
@@ -2102,7 +2324,12 @@
     "group": "Skill",
     "summary": "Generate a project-local skill that formally verifies the code where a bug costs the most and tests reach the least, in any language, with whichever verification tool fits.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/create-formal-verification-skill/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "create-verification-skill",
@@ -2110,7 +2337,12 @@
     "group": "Skill",
     "summary": "Generate a project-local verification skill that drives your app the way a user does — any language, framework, or platform.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/create-verification-skill/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "figure-it-out",
@@ -2118,7 +2350,12 @@
     "group": "Skill",
     "summary": "Design an auditable playbook when no narrower one fits: a large migration, an ambitious multi-part change, or work a human reviews after stepping away.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/figure-it-out/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "how",
@@ -2126,7 +2363,12 @@
     "group": "Skill",
     "summary": "Use for \"how does X work\", code walkthroughs before changing something, and placement / ownership / layering questions (\"where should this live\", \"which package owns this\", \"is this the right layer\").",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/how/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "in-your-own-words",
@@ -2134,7 +2376,12 @@
     "group": "Skill",
     "summary": "Restate in your own words what you think the user's goals are and what problem they're trying to solve.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/in-your-own-words/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "interrogate",
@@ -2142,7 +2389,12 @@
     "group": "Skill",
     "summary": "Use for \"interrogate\", \"adversarial review\", \"multi-model review\", \"challenge this\", \"stress test this code\", \"find blind spots\", or \"tear this apart\".",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/interrogate/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "ketchup-video",
@@ -2150,7 +2402,12 @@
     "group": "Skill",
     "summary": "Catch the user up like /ketchup, with a short subtitled video of slides for what happened and the waiting calls as text under it.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/ketchup-video/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "ketchup",
@@ -2158,7 +2415,12 @@
     "group": "Skill",
     "summary": "Catch the user up on what changed in this chat since their last message, in plain words and small visuals.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/ketchup/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "maintain-formal-verification-skill",
@@ -2166,7 +2428,12 @@
     "group": "Skill",
     "summary": "Bring a project's formal verification back in line with the code after the code changes: find the commits that touched verified code, update the model, harness, or properties to describe the code as it is now, rerun, and say whether each failure is drift in the verification or a bug in the code.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/maintain-formal-verification-skill/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "maintain-verification-skill",
@@ -2174,7 +2441,12 @@
     "group": "Skill",
     "summary": "Periodic pass that keeps a project's verification skill and feature map honest: parallel source readers per feature, one live session driving every feature, at most one PR of proven corrections.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/maintain-verification-skill/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "make-bot-ui",
@@ -2182,7 +2454,12 @@
     "group": "Skill",
     "summary": "Use when building a custom UI (page, dashboard, buttons) that should wake a Grok Bot over a webhook, when the user must provide a webhook sender key, or when exposing that UI on Tailscale.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/make-bot-ui/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "no-comments",
@@ -2190,7 +2467,12 @@
     "group": "Skill",
     "summary": "Spawn Comment Sicko, fix accepted findings, and offer encodings for claimed constraints.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/no-comments/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "no-prose",
@@ -2198,7 +2480,12 @@
     "group": "Skill",
     "summary": "Audit unstructured agent-facing prose, replace enforceable rules with code, types, lints, and tests, and prune remaining text by blinded ablation.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/no-prose/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "poteto-help",
@@ -2206,7 +2493,12 @@
     "group": "Skill",
     "summary": "Guides users through pstack setup, /poteto-mode, and picking the skill, playbook, or principle for a task.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/poteto-help/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "poteto-mode",
@@ -2214,7 +2506,12 @@
     "group": "Skill",
     "summary": "poteto's agent style for concise, detailed responses, deliberate subagents, unslopped prose, simple code, and verified work.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/poteto-mode/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "principle-attack-the-premise",
@@ -2222,7 +2519,12 @@
     "group": "Principle",
     "summary": "Apply when two or more fixes that share one premise have failed the same gate.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-attack-the-premise/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "principle-boundary-discipline",
@@ -2230,7 +2532,12 @@
     "group": "Principle",
     "summary": "Apply when wiring validation, error handling, or framework adapters.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-boundary-discipline/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "principle-build-the-lever",
@@ -2238,7 +2545,12 @@
     "group": "Principle",
     "summary": "Apply to any non-trivial work, not just bulk work: edits, migrations, analyses, checks.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-build-the-lever/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "principle-encode-lessons-in-structure",
@@ -2246,7 +2558,12 @@
     "group": "Principle",
     "summary": "Apply when you catch yourself writing the same instruction a second time, or notice a recurring correction.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-encode-lessons-in-structure/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "principle-exhaust-the-design-space",
@@ -2254,7 +2571,12 @@
     "group": "Principle",
     "summary": "Apply when facing a novel UI interaction or architectural decision with no precedent in the codebase.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-exhaust-the-design-space/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "principle-experience-first",
@@ -2262,7 +2584,12 @@
     "group": "Principle",
     "summary": "Apply when product, UX, or feature-scope tradeoffs come up.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-experience-first/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "principle-explain-the-number",
@@ -2270,7 +2597,12 @@
     "group": "Principle",
     "summary": "Apply before you measure, and before you trust, report, or act on a number you measured: a speedup, a regression, a throughput, a latency, or an eval result.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-explain-the-number/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "principle-fix-root-causes",
@@ -2278,7 +2610,12 @@
     "group": "Principle",
     "summary": "Apply when debugging.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-fix-root-causes/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "principle-foundational-thinking",
@@ -2286,7 +2623,12 @@
     "group": "Principle",
     "summary": "Apply before writing logic: choosing core types and data structures, sequencing scaffold-vs-feature work, asking what concurrent actors share.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-foundational-thinking/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "principle-guard-the-context-window",
@@ -2294,7 +2636,12 @@
     "group": "Principle",
     "summary": "Apply when context is filling up: large outputs, long files, repeated reads, fan-out planning.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-guard-the-context-window/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "principle-laziness-protocol",
@@ -2302,7 +2649,12 @@
     "group": "Principle",
     "summary": "Apply when refactoring, evaluating diff size, or tempted to add abstractions, layers, or signal threading.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-laziness-protocol/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "principle-make-operations-idempotent",
@@ -2310,7 +2662,12 @@
     "group": "Principle",
     "summary": "Apply when designing commands, lifecycle steps, or processing loops that run amid crashes, restarts, and retries.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-make-operations-idempotent/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "principle-migrate-callers-then-delete-legacy-apis",
@@ -2318,7 +2675,12 @@
     "group": "Principle",
     "summary": "Apply when introducing a new internal API while old callers still exist.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "principle-minimize-reader-load",
@@ -2326,7 +2688,12 @@
     "group": "Principle",
     "summary": "Apply when reviewing or shaping code that's hard to trace.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-minimize-reader-load/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "principle-model-the-domain",
@@ -2334,7 +2701,12 @@
     "group": "Principle",
     "summary": "Apply when writing stateful logic, or when code branches a lot or repeats a shape assumption across files.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-model-the-domain/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "principle-never-block-on-the-human",
@@ -2342,7 +2714,12 @@
     "group": "Principle",
     "summary": "Apply when tempted to ask 'should I do X?' on reversible work.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-never-block-on-the-human/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "principle-outcome-oriented-execution",
@@ -2350,7 +2727,12 @@
     "group": "Principle",
     "summary": "Apply during planned rewrites and migrations with explicit phase boundaries.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-outcome-oriented-execution/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "principle-prove-it-works",
@@ -2358,7 +2740,12 @@
     "group": "Principle",
     "summary": "Apply after completing a task, before declaring done.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-prove-it-works/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "principle-redesign-from-first-principles",
@@ -2366,7 +2753,12 @@
     "group": "Principle",
     "summary": "Apply when integrating a new requirement into an existing design.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-redesign-from-first-principles/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "principle-separate-before-serializing-shared-state",
@@ -2374,7 +2766,12 @@
     "group": "Principle",
     "summary": "Apply when concurrent actors might write to the same file, branch, key, or state object.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-separate-before-serializing-shared-state/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "principle-sequence-verifiable-units",
@@ -2382,7 +2779,12 @@
     "group": "Principle",
     "summary": "Apply to multi-step work (sweeps, migrations, runs of similar edits) and to how you stack commits and PRs.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-sequence-verifiable-units/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "principle-subtract-before-you-add",
@@ -2390,7 +2792,12 @@
     "group": "Principle",
     "summary": "Apply when sequencing an addition, refactor, or rewrite.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-subtract-before-you-add/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "principle-test-behavior-not-implementation",
@@ -2398,7 +2805,12 @@
     "group": "Principle",
     "summary": "Apply when you write, change, or keep a test.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-test-behavior-not-implementation/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "principle-type-system-discipline",
@@ -2406,7 +2818,12 @@
     "group": "Principle",
     "summary": "Apply when designing types, reviewing a function signature, or writing code in any statically-typed language.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/principle-type-system-discipline/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "recall",
@@ -2414,7 +2831,12 @@
     "group": "Skill",
     "summary": "Reconstruct your recent working context from your own chat history, live state, and the shared record (user reports, prior fixes, incidents), then hand back a tight current-state brief.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/recall/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "reflect",
@@ -2422,7 +2844,12 @@
     "group": "Skill",
     "summary": "Mine the active transcript for durable learnings and route each to a concrete edit on an existing skill.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/reflect/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "reframe",
@@ -2430,7 +2857,12 @@
     "group": "Skill",
     "summary": "Teach the expert words for what the operator is building, borrow words from neighboring fields that solved the same problem, then rewrite their description with them.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/reframe/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "setup-pstack",
@@ -2438,7 +2870,12 @@
     "group": "Skill",
     "summary": "Configure which models pstack uses per role and at what reasoning budget.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/setup-pstack/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "sharpen",
@@ -2446,7 +2883,12 @@
     "group": "Skill",
     "summary": "Make a task deeper, not bigger, then rewrite the prompt.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/sharpen/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "show-me-your-work",
@@ -2454,7 +2896,12 @@
     "group": "Skill",
     "summary": "Keep a reviewable decision trail for long-running or unattended work: a TSV log with one row per decision (what, why, evidence, result).",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/show-me-your-work/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "statechart",
@@ -2462,7 +2909,12 @@
     "group": "Skill",
     "summary": "Check a TLA+ model with TLC or a Lean 4 proof and draw it as Mermaid.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/statechart/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "swarm",
@@ -2470,7 +2922,12 @@
     "group": "Skill",
     "summary": "Fan out N parallel workers, drain them, and return one report.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/swarm/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "tdd",
@@ -2478,7 +2935,12 @@
     "group": "Skill",
     "summary": "Use only when the user explicitly asks for TDD, a failing test, or a regression test, OR when the bug has an obvious cheap local test target.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/tdd/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "teach",
@@ -2486,7 +2948,12 @@
     "group": "Skill",
     "summary": "Explain a body of work plainly so a person actually understands it.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/teach/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "technical-writing",
@@ -2494,7 +2961,12 @@
     "group": "Skill",
     "summary": "Layered technical-writing standard: Diátaxis structure, Google developer style sentences, STE instruction rules, Global English syntax.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/technical-writing/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "typescript-best-practices",
@@ -2502,7 +2974,12 @@
     "group": "Skill",
     "summary": "TypeScript best practices.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/typescript-best-practices/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "unslop",
@@ -2510,7 +2987,12 @@
     "group": "Skill",
     "summary": "Cut AI tells from any writing.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/unslop/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "why",
@@ -2518,7 +3000,12 @@
     "group": "Skill",
     "summary": "Use for 'why does X work this way', 'why we picked Y', design rationale, regressions, postmortems, or data-backed thresholds.",
     "url": "https://github.com/backnotprop/pstack/blob/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343/skills/why/SKILL.md",
-    "repo": "https://github.com/backnotprop/pstack"
+    "repo": "https://github.com/backnotprop/pstack",
+    "claude": {
+      "section": "pstack",
+      "note": "Select this skill and its dependencies in the pstack installer. Check the repository’s dependency table before installing a single skill.",
+      "command": "npx skills add backnotprop/pstack -a claude-code"
+    }
   },
   {
     "name": "Marquee",
