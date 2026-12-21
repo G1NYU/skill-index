@@ -25,3 +25,9 @@ Verified Chromium at 16 widths from 320 to 1920 pixels. Checked the collection d
 The published Studio baseline is a533fa8 on G1NYU/skill-index main, identical to local 73f3a74. Added an in-library Claude view at #claude, source filters and setup metadata for 97 existing records. The public UI/UX Pro Max reference brings the repository directory to 30. The original source groups and bookmark keys are unchanged.
 
 Rebuild with python3 build.py. Tested Chromium at 320, 390, 768 and 1440 pixels. Checked the four filter totals, 97 detail views, clipboard text for Hallmark, search reset, bookmark persistence, direct navigation, mobile menu and offline reset. Installation commands were not executed. Pending approval to publish the generated docs/index.html and source changes.
+
+## Liquid Glass collection
+
+G1NYU/skill-index main baseline e14c04f (local 06ab075). Added 23 entries from bilalgursen/liquid-glass in one collection at #liquid-glass. Source files are pinned to eb79ea775ff7f099145a2731c4468dc756337fbf. Matched all 21 component pages against the source tree and registry files, checked the full registry and located the agent skill. Existing 375 records unchanged.
+
+Ran python build.py and Chromium checks at 320, 390, 768 and 1440 pixels. Verified 23 detail dialogs, filters, search reset, copy, navigation, persistence and JSON export. No install commands executed. Awaiting approval to deploy the six-file change through Pages.

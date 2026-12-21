@@ -15,12 +15,17 @@ Environment | 5 | Local skills, excluding duplicate personal skill mounts
 [Magic UI](https://magicui.design/docs/components/pointer) | 78 | Pointer installation, usage, props, example variants and documentation links. The 77 other component links are navigation references only.
 Extras | 3 | Ponytail, pstack and Thermo-Nuclear Code Quality Review
 [pstack](https://github.com/backnotprop/pstack/tree/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343) | 60 | Top-level skill files from the standalone mirror. Nested fixtures excluded. See the mirror README for dependencies.
+[Liquid Glass](https://liquidglass.onemorethink.dev/docs/dialog) | 23 | 21 documented React components, the full kit and one agent skill from [bilalgursen/liquid-glass](https://github.com/bilalgursen/liquid-glass).
 
-375 records across sources. Names may recur in different collections. GitHub links are grouped by owner and repository in the Markdown directory. Related projects are references and do not establish which version is installed.
+398 records across sources. Names may recur in different collections. GitHub links are grouped by owner and repository in the Markdown directory. Related projects are references and do not establish which version is installed.
+
+## Liquid Glass
+
+[Open Liquid Glass](https://g1nyu.github.io/skill-index/#liquid-glass) or use the sidebar. Each component links to the demo, Markdown, registry JSON and the source file at the indexed revision. Registry URLs follow the live site. The kit and agent skill have separate commands. No Liquid Glass dependency is installed in Skill Index.
 
 ## Claude collection
 
-[Open Claude skills](https://g1nyu.github.io/skill-index/#claude) or choose Claude in the sidebar. This cross-reference covers 97 existing records. It adds no new records to the 375-entry library.
+[Open Claude skills](https://g1nyu.github.io/skill-index/#claude) or choose Claude in the sidebar. This cross-reference covers 97 existing records. It adds no new records to the 398-entry library.
 
 - Logiaweb lists 25 resources for Claude Code, including a Limora workflow that opens on its own site.
 - Engineering covers Ponytail, the pstack package and the Cursor review skill. Treat the Cursor entry as a portable candidate. It has not been tested with Claude.

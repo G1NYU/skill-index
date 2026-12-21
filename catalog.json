@@ -3622,5 +3622,397 @@
     "summary": "Component documentation linked from the Pointer page.",
     "url": "https://magicui.design/docs/components/glyph-matrix",
     "repo": "https://github.com/magicuidesign/magicui"
+  },
+  {
+    "name": "Liquid Glass UI",
+    "source": "Liquid Glass",
+    "group": "Toolkit",
+    "icon": "package",
+    "summary": "Install the complete Liquid Glass UI collection for React from the shadcn registry.",
+    "author": "bilalgursen",
+    "url": "https://liquidglass.onemorethink.dev/docs/installation",
+    "repo": "https://github.com/bilalgursen/liquid-glass",
+    "install": "npx shadcn@4.24.1 add https://liquidglass.onemorethink.dev/r/liquid-glass.json",
+    "links": {
+      "Registry": "https://liquidglass.onemorethink.dev/r/liquid-glass.json",
+      "Markdown": "https://liquidglass.onemorethink.dev/docs/installation.md",
+      "Introduction": "https://liquidglass.onemorethink.dev/docs/introduction",
+      "Layout guide": "https://liquidglass.onemorethink.dev/docs/layout",
+      "Full docs": "https://liquidglass.onemorethink.dev/llms-full.txt"
+    },
+    "usage": "Requires React 19, Tailwind CSS v4 and an @/ alias for your source directory. Registry dependencies include @ui-sdk/core@0.1.0-beta.13, @ui-sdk/react@0.1.0-beta.13."
+  },
+  {
+    "name": "Liquid Glass agent skill",
+    "source": "Liquid Glass",
+    "group": "Agent skill",
+    "icon": "bot",
+    "summary": "Help a coding agent pick and configure the library’s React components.",
+    "author": "bilalgursen",
+    "url": "https://liquidglass.onemorethink.dev/docs/ai",
+    "repo": "https://github.com/bilalgursen/liquid-glass",
+    "install": "npx skills add bilalgursen/liquid-glass",
+    "links": {
+      "SKILL.md": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/skills/liquid-glass/SKILL.md",
+      "Docs index": "https://liquidglass.onemorethink.dev/llms.txt"
+    },
+    "usage": "Run in your terminal and select the target agent. The component kit is a separate install."
+  },
+  {
+    "name": "GlassButton",
+    "source": "Liquid Glass",
+    "group": "Actions",
+    "icon": "mouse-pointer-2",
+    "summary": "Press a clear or tinted button and watch the surface respond to the pointer.",
+    "author": "bilalgursen",
+    "url": "https://liquidglass.onemorethink.dev/docs/button",
+    "repo": "https://github.com/bilalgursen/liquid-glass",
+    "install": "npx shadcn@4.24.1 add https://liquidglass.onemorethink.dev/r/button.json",
+    "links": {
+      "Component source": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/glass-button.tsx",
+      "Registry": "https://liquidglass.onemorethink.dev/r/button.json",
+      "Markdown": "https://liquidglass.onemorethink.dev/docs/button.md"
+    },
+    "usage": "Requires React 19, Tailwind CSS v4 and an @/ alias for your source directory. Registry dependencies include @ui-sdk/core@0.1.0-beta.13, @ui-sdk/react@0.1.0-beta.13."
+  },
+  {
+    "name": "GlassActionButton",
+    "source": "Liquid Glass",
+    "group": "Actions",
+    "icon": "zap",
+    "summary": "Show progress and completion in the same button that starts an asynchronous task.",
+    "author": "bilalgursen",
+    "url": "https://liquidglass.onemorethink.dev/docs/action-button",
+    "repo": "https://github.com/bilalgursen/liquid-glass",
+    "install": "npx shadcn@4.24.1 add https://liquidglass.onemorethink.dev/r/action-button.json",
+    "links": {
+      "Component source": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/glass-action-button.tsx",
+      "Registry": "https://liquidglass.onemorethink.dev/r/action-button.json",
+      "Markdown": "https://liquidglass.onemorethink.dev/docs/action-button.md"
+    },
+    "usage": "Requires React 19, Tailwind CSS v4 and an @/ alias for your source directory."
+  },
+  {
+    "name": "GlassTabs",
+    "source": "Liquid Glass",
+    "group": "Navigation",
+    "icon": "panels-top-left",
+    "summary": "Move a refracting selection indicator between segments.",
+    "author": "bilalgursen",
+    "url": "https://liquidglass.onemorethink.dev/docs/tabs",
+    "repo": "https://github.com/bilalgursen/liquid-glass",
+    "install": "npx shadcn@4.24.1 add https://liquidglass.onemorethink.dev/r/tabs.json",
+    "links": {
+      "Component source": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/glass-tabs.tsx",
+      "Registry": "https://liquidglass.onemorethink.dev/r/tabs.json",
+      "Markdown": "https://liquidglass.onemorethink.dev/docs/tabs.md"
+    },
+    "usage": "Requires React 19, Tailwind CSS v4 and an @/ alias for your source directory. Registry dependencies include @ui-sdk/core@0.1.0-beta.13, @ui-sdk/react@0.1.0-beta.13."
+  },
+  {
+    "name": "GlassBadge",
+    "source": "Liquid Glass",
+    "group": "Feedback",
+    "icon": "aperture",
+    "summary": "Display a short status label with a lens effect over the text.",
+    "author": "bilalgursen",
+    "url": "https://liquidglass.onemorethink.dev/docs/badge",
+    "repo": "https://github.com/bilalgursen/liquid-glass",
+    "install": "npx shadcn@4.24.1 add https://liquidglass.onemorethink.dev/r/badge.json",
+    "links": {
+      "Component source": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/glass-badge.tsx",
+      "Registry": "https://liquidglass.onemorethink.dev/r/badge.json",
+      "Markdown": "https://liquidglass.onemorethink.dev/docs/badge.md"
+    },
+    "usage": "Requires React 19, Tailwind CSS v4 and an @/ alias for your source directory."
+  },
+  {
+    "name": "GlassSlideToConfirm",
+    "source": "Liquid Glass",
+    "group": "Actions",
+    "icon": "arrow-right",
+    "summary": "Require a deliberate drag to confirm an action.",
+    "author": "bilalgursen",
+    "url": "https://liquidglass.onemorethink.dev/docs/slide-to-confirm",
+    "repo": "https://github.com/bilalgursen/liquid-glass",
+    "install": "npx shadcn@4.24.1 add https://liquidglass.onemorethink.dev/r/slide-to-confirm.json",
+    "links": {
+      "Component source": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/glass-slide-to-confirm.tsx",
+      "Registry": "https://liquidglass.onemorethink.dev/r/slide-to-confirm.json",
+      "Markdown": "https://liquidglass.onemorethink.dev/docs/slide-to-confirm.md"
+    },
+    "usage": "Requires React 19, Tailwind CSS v4 and an @/ alias for your source directory."
+  },
+  {
+    "name": "GlassCard",
+    "source": "Liquid Glass",
+    "group": "Surfaces",
+    "icon": "layers",
+    "summary": "Place content on a frosted panel that samples the background.",
+    "author": "bilalgursen",
+    "url": "https://liquidglass.onemorethink.dev/docs/card",
+    "repo": "https://github.com/bilalgursen/liquid-glass",
+    "install": "npx shadcn@4.24.1 add https://liquidglass.onemorethink.dev/r/card.json",
+    "links": {
+      "Component source": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/glass-card.tsx",
+      "Registry": "https://liquidglass.onemorethink.dev/r/card.json",
+      "Markdown": "https://liquidglass.onemorethink.dev/docs/card.md"
+    },
+    "usage": "Requires React 19, Tailwind CSS v4 and an @/ alias for your source directory."
+  },
+  {
+    "name": "RangeSlider",
+    "source": "Liquid Glass",
+    "group": "Inputs",
+    "icon": "settings-2",
+    "summary": "Adjust a numeric value with a draggable glass thumb.",
+    "author": "bilalgursen",
+    "url": "https://liquidglass.onemorethink.dev/docs/slider",
+    "repo": "https://github.com/bilalgursen/liquid-glass",
+    "install": "npx shadcn@4.24.1 add https://liquidglass.onemorethink.dev/r/slider.json",
+    "links": {
+      "Component source": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/controls/RangeSlider.tsx",
+      "Registry": "https://liquidglass.onemorethink.dev/r/slider.json",
+      "Markdown": "https://liquidglass.onemorethink.dev/docs/slider.md"
+    },
+    "usage": "Requires React 19, Tailwind CSS v4 and an @/ alias for your source directory. Registry dependencies include @ui-sdk/core@0.1.0-beta.13, @ui-sdk/react@0.1.0-beta.13."
+  },
+  {
+    "name": "Switch",
+    "source": "Liquid Glass",
+    "group": "Inputs",
+    "icon": "blend",
+    "summary": "Toggle a setting with a moving, magnifying knob.",
+    "author": "bilalgursen",
+    "url": "https://liquidglass.onemorethink.dev/docs/switch",
+    "repo": "https://github.com/bilalgursen/liquid-glass",
+    "install": "npx shadcn@4.24.1 add https://liquidglass.onemorethink.dev/r/switch.json",
+    "links": {
+      "Component source": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/controls/Switch.tsx",
+      "Registry": "https://liquidglass.onemorethink.dev/r/switch.json",
+      "Markdown": "https://liquidglass.onemorethink.dev/docs/switch.md"
+    },
+    "usage": "Requires React 19, Tailwind CSS v4 and an @/ alias for your source directory. Registry dependencies include @ui-sdk/core@0.1.0-beta.13, @ui-sdk/react@0.1.0-beta.13."
+  },
+  {
+    "name": "Checkbox",
+    "source": "Liquid Glass",
+    "group": "Inputs",
+    "icon": "check",
+    "summary": "Mark selected options with a transparent lens over the checkmark.",
+    "author": "bilalgursen",
+    "url": "https://liquidglass.onemorethink.dev/docs/checkbox",
+    "repo": "https://github.com/bilalgursen/liquid-glass",
+    "install": "npx shadcn@4.24.1 add https://liquidglass.onemorethink.dev/r/checkbox.json",
+    "links": {
+      "Component source": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/controls/Checkbox.tsx",
+      "Registry": "https://liquidglass.onemorethink.dev/r/checkbox.json",
+      "Markdown": "https://liquidglass.onemorethink.dev/docs/checkbox.md"
+    },
+    "usage": "Requires React 19, Tailwind CSS v4 and an @/ alias for your source directory. Registry dependencies include @ui-sdk/core@0.1.0-beta.13, @ui-sdk/react@0.1.0-beta.13."
+  },
+  {
+    "name": "GlassSelect",
+    "source": "Liquid Glass",
+    "group": "Inputs",
+    "icon": "chevron-down",
+    "summary": "Pick a value from a list that expands out of its trigger.",
+    "author": "bilalgursen",
+    "url": "https://liquidglass.onemorethink.dev/docs/select",
+    "repo": "https://github.com/bilalgursen/liquid-glass",
+    "install": "npx shadcn@4.24.1 add https://liquidglass.onemorethink.dev/r/select.json",
+    "links": {
+      "Component source": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/glass-select.tsx",
+      "Registry": "https://liquidglass.onemorethink.dev/r/select.json",
+      "Markdown": "https://liquidglass.onemorethink.dev/docs/select.md"
+    },
+    "usage": "Requires React 19, Tailwind CSS v4 and an @/ alias for your source directory. Registry dependencies include @ui-sdk/core@0.1.0-beta.13, @ui-sdk/react@0.1.0-beta.13."
+  },
+  {
+    "name": "GlassButtonGroup",
+    "source": "Liquid Glass",
+    "group": "Actions",
+    "icon": "component",
+    "summary": "Arrange related actions in a single connected control.",
+    "author": "bilalgursen",
+    "url": "https://liquidglass.onemorethink.dev/docs/button-group",
+    "repo": "https://github.com/bilalgursen/liquid-glass",
+    "install": "npx shadcn@4.24.1 add https://liquidglass.onemorethink.dev/r/button-group.json",
+    "links": {
+      "Component source": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/glass-button-group.tsx",
+      "Registry": "https://liquidglass.onemorethink.dev/r/button-group.json",
+      "Markdown": "https://liquidglass.onemorethink.dev/docs/button-group.md"
+    },
+    "usage": "Requires React 19, Tailwind CSS v4 and an @/ alias for your source directory. Registry dependencies include @ui-sdk/core@0.1.0-beta.13, @ui-sdk/react@0.1.0-beta.13."
+  },
+  {
+    "name": "GlassDropdownMenu",
+    "source": "Liquid Glass",
+    "group": "Navigation",
+    "icon": "list",
+    "summary": "Open a list of actions from a dropdown trigger.",
+    "author": "bilalgursen",
+    "url": "https://liquidglass.onemorethink.dev/docs/dropdown-menu",
+    "repo": "https://github.com/bilalgursen/liquid-glass",
+    "install": "npx shadcn@4.24.1 add https://liquidglass.onemorethink.dev/r/dropdown-menu.json",
+    "links": {
+      "Component source": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/glass-dropdown-menu.tsx",
+      "Registry": "https://liquidglass.onemorethink.dev/r/dropdown-menu.json",
+      "Markdown": "https://liquidglass.onemorethink.dev/docs/dropdown-menu.md"
+    },
+    "usage": "Requires React 19, Tailwind CSS v4 and an @/ alias for your source directory. Registry dependencies include @ui-sdk/core@0.1.0-beta.13, @ui-sdk/react@0.1.0-beta.13."
+  },
+  {
+    "name": "GlassPopover",
+    "source": "Liquid Glass",
+    "group": "Surfaces",
+    "icon": "messages-square",
+    "summary": "Reveal supporting content beside the control that opened it.",
+    "author": "bilalgursen",
+    "url": "https://liquidglass.onemorethink.dev/docs/popover",
+    "repo": "https://github.com/bilalgursen/liquid-glass",
+    "install": "npx shadcn@4.24.1 add https://liquidglass.onemorethink.dev/r/popover.json",
+    "links": {
+      "Component source": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/glass-popover.tsx",
+      "Registry": "https://liquidglass.onemorethink.dev/r/popover.json",
+      "Markdown": "https://liquidglass.onemorethink.dev/docs/popover.md"
+    },
+    "usage": "Requires React 19, Tailwind CSS v4 and an @/ alias for your source directory. Registry dependencies include @ui-sdk/core@0.1.0-beta.13, @ui-sdk/react@0.1.0-beta.13."
+  },
+  {
+    "name": "GlassMenu",
+    "source": "Liquid Glass",
+    "group": "Navigation",
+    "icon": "menu",
+    "summary": "Expand a trigger into a floating action menu with a continuous transition.",
+    "author": "bilalgursen",
+    "url": "https://liquidglass.onemorethink.dev/docs/menu",
+    "repo": "https://github.com/bilalgursen/liquid-glass",
+    "install": "npx shadcn@4.24.1 add https://liquidglass.onemorethink.dev/r/menu.json",
+    "links": {
+      "Component source": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/glass-menu.tsx",
+      "Registry": "https://liquidglass.onemorethink.dev/r/menu.json",
+      "Markdown": "https://liquidglass.onemorethink.dev/docs/menu.md"
+    },
+    "usage": "Requires React 19, Tailwind CSS v4 and an @/ alias for your source directory. Registry dependencies include @ui-sdk/core@0.1.0-beta.13, @ui-sdk/react@0.1.0-beta.13."
+  },
+  {
+    "name": "GlassSearch",
+    "source": "Liquid Glass",
+    "group": "Inputs",
+    "icon": "search",
+    "summary": "Search across multiple layers of content from one field.",
+    "author": "bilalgursen",
+    "url": "https://liquidglass.onemorethink.dev/docs/search",
+    "repo": "https://github.com/bilalgursen/liquid-glass",
+    "install": "npx shadcn@4.24.1 add https://liquidglass.onemorethink.dev/r/search.json",
+    "links": {
+      "Component source": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/glass-search.tsx",
+      "Registry": "https://liquidglass.onemorethink.dev/r/search.json",
+      "Markdown": "https://liquidglass.onemorethink.dev/docs/search.md"
+    },
+    "usage": "Requires React 19, Tailwind CSS v4 and an @/ alias for your source directory. Registry dependencies include @ui-sdk/core@0.1.0-beta.13, @ui-sdk/react@0.1.0-beta.13."
+  },
+  {
+    "name": "GlassInput",
+    "source": "Liquid Glass",
+    "group": "Inputs",
+    "icon": "brackets",
+    "summary": "Collect text in a frosted field with a built-in clear action.",
+    "author": "bilalgursen",
+    "url": "https://liquidglass.onemorethink.dev/docs/input",
+    "repo": "https://github.com/bilalgursen/liquid-glass",
+    "install": "npx shadcn@4.24.1 add https://liquidglass.onemorethink.dev/r/input.json",
+    "links": {
+      "Component source": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/glass-input.tsx",
+      "Registry": "https://liquidglass.onemorethink.dev/r/input.json",
+      "Markdown": "https://liquidglass.onemorethink.dev/docs/input.md"
+    },
+    "usage": "Requires React 19, Tailwind CSS v4 and an @/ alias for your source directory. Registry dependencies include @ui-sdk/core@0.1.0-beta.13, @ui-sdk/react@0.1.0-beta.13."
+  },
+  {
+    "name": "GlassDialog",
+    "source": "Liquid Glass",
+    "group": "Surfaces",
+    "icon": "panels-top-left",
+    "summary": "Present a modal or alert with focus management, dismissal and confirmation actions.",
+    "author": "bilalgursen",
+    "url": "https://liquidglass.onemorethink.dev/docs/dialog",
+    "repo": "https://github.com/bilalgursen/liquid-glass",
+    "install": "npx shadcn@4.24.1 add https://liquidglass.onemorethink.dev/r/dialog.json",
+    "links": {
+      "Component source": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/glass-dialog.tsx",
+      "Registry": "https://liquidglass.onemorethink.dev/r/dialog.json",
+      "Markdown": "https://liquidglass.onemorethink.dev/docs/dialog.md"
+    },
+    "usage": "Requires React 19, Tailwind CSS v4 and an @/ alias for your source directory. Registry dependencies include @ui-sdk/core@0.1.0-beta.13, @ui-sdk/react@0.1.0-beta.13."
+  },
+  {
+    "name": "GlassAccordion",
+    "source": "Liquid Glass",
+    "group": "Navigation",
+    "icon": "chevron-down",
+    "summary": "Expand individual rows to show their content in place.",
+    "author": "bilalgursen",
+    "url": "https://liquidglass.onemorethink.dev/docs/accordion",
+    "repo": "https://github.com/bilalgursen/liquid-glass",
+    "install": "npx shadcn@4.24.1 add https://liquidglass.onemorethink.dev/r/accordion.json",
+    "links": {
+      "Component source": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/glass-accordion.tsx",
+      "Registry": "https://liquidglass.onemorethink.dev/r/accordion.json",
+      "Markdown": "https://liquidglass.onemorethink.dev/docs/accordion.md"
+    },
+    "usage": "Requires React 19, Tailwind CSS v4 and an @/ alias for your source directory. Registry dependencies include @ui-sdk/core@0.1.0-beta.13, @ui-sdk/react@0.1.0-beta.13."
+  },
+  {
+    "name": "GlassToaster",
+    "source": "Liquid Glass",
+    "group": "Feedback",
+    "icon": "messages-square",
+    "summary": "Show short-lived notifications over the current screen.",
+    "author": "bilalgursen",
+    "url": "https://liquidglass.onemorethink.dev/docs/toast",
+    "repo": "https://github.com/bilalgursen/liquid-glass",
+    "install": "npx shadcn@4.24.1 add https://liquidglass.onemorethink.dev/r/toast.json",
+    "links": {
+      "Component source": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/glass-toast.tsx",
+      "Registry": "https://liquidglass.onemorethink.dev/r/toast.json",
+      "Markdown": "https://liquidglass.onemorethink.dev/docs/toast.md"
+    },
+    "usage": "Requires React 19, Tailwind CSS v4 and an @/ alias for your source directory. Registry dependencies include @ui-sdk/core@0.1.0-beta.13, @ui-sdk/react@0.1.0-beta.13."
+  },
+  {
+    "name": "GlassDateReel",
+    "source": "Liquid Glass",
+    "group": "Inputs",
+    "icon": "settings-2",
+    "summary": "Choose dates and times with scrolling wheels.",
+    "author": "bilalgursen",
+    "url": "https://liquidglass.onemorethink.dev/docs/date-reel",
+    "repo": "https://github.com/bilalgursen/liquid-glass",
+    "install": "npx shadcn@4.24.1 add https://liquidglass.onemorethink.dev/r/date-reel.json",
+    "links": {
+      "Component source": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/glass-date-reel.tsx",
+      "Registry": "https://liquidglass.onemorethink.dev/r/date-reel.json",
+      "Markdown": "https://liquidglass.onemorethink.dev/docs/date-reel.md"
+    },
+    "usage": "Requires React 19, Tailwind CSS v4 and an @/ alias for your source directory. Registry dependencies include @ui-sdk/core@0.1.0-beta.13, @ui-sdk/react@0.1.0-beta.13."
+  },
+  {
+    "name": "sweepPage",
+    "source": "Liquid Glass",
+    "group": "Feedback",
+    "icon": "wand-sparkles",
+    "summary": "Transition between page states with a wave of color.",
+    "author": "bilalgursen",
+    "url": "https://liquidglass.onemorethink.dev/docs/sweep",
+    "repo": "https://github.com/bilalgursen/liquid-glass",
+    "install": "npx shadcn@4.24.1 add https://liquidglass.onemorethink.dev/r/sweep.json",
+    "links": {
+      "Component source": "https://github.com/bilalgursen/liquid-glass/blob/eb79ea775ff7f099145a2731c4468dc756337fbf/src/components/liquid-glass/glass-sweep.ts",
+      "Registry": "https://liquidglass.onemorethink.dev/r/sweep.json",
+      "Markdown": "https://liquidglass.onemorethink.dev/docs/sweep.md"
+    },
+    "usage": "Requires React 19, Tailwind CSS v4 and an @/ alias for your source directory."
   }
 ]
