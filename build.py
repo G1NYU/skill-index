@@ -5,6 +5,25 @@ from collections import Counter
 from urllib.parse import urlparse
 root=Path(__file__).parent
 rows=json.loads((root/'catalog.json').read_text())
+migration=json.loads((root/'migration.json').read_text())
+assert migration['schema_version']==1
+assert len({x['name'] for x in migration['entries']})==len(migration['entries'])
+for x in migration['entries']:
+ assert all(x[k].strip() for k in ('name','kind','status','source','restore'))
+ u=urlparse(x['source'])
+ assert u.scheme=='https' and u.hostname and not u.username
+def mdcell(v):return str(v).replace('|','&#124;').replace('\n','<br>')
+mlines=['# Restore your tool stack','',f"Snapshot: **{migration['snapshot_date']}**",'',migration['purpose'],'','[Download the structured migration manifest](migration.json) · [Browse the full catalog](INDEX.md)','','## Restore in this order','']
+mlines += [f"{i}. {rule}" for i,rule in enumerate(migration['restore_order'],1)]
+for status in dict.fromkeys(x['status'] for x in migration['entries']):
+ mlines+=['','## '+status,'','Resource | Kind | Restore method | Notes','---|---|---|---']
+ for x in migration['entries']:
+  if x['status']!=status:continue
+  name=f"[{x['name']}]({x['source']})"
+  if x.get('revision'):name+=f" · `{x['revision'][:12]}`"
+  mlines.append(' | '.join(map(mdcell,(name,x['kind'],x['restore'],x.get('notes','')))))
+(root/'MIGRATION.md').write_text('\n'.join(mlines)+'\n')
+
 assert len({(x['source'],x['group'],x['name']) for x in rows})==len(rows)
 repos={}
 lines=['# Resource index','','Generated from [catalog.json](catalog.json). See [scope and verification](README.md).','']
@@ -42,6 +61,7 @@ licenses='\n'.join(f.read_text() for f in sorted(assets.glob('*LICENSE.txt')))
 page=page.replace('</head>','<!--\n'+licenses.replace('--','- -')+'\n-->\n</head>')
 page=page.replace('/*GSAP*/',(assets/'gsap.min.js').read_text())
 page=page.replace('/*ICONS*/',(assets/'icons.json').read_text())
-assert page.count('/*DATA*/')==1
+assert page.count('/*DATA*/')==1 and page.count('/*MIGRATION*/')==1
+page=page.replace('/*MIGRATION*/',json.dumps(migration,ensure_ascii=False).replace('<',r'\u003c'))
 (root/'docs/index.html').write_text(page.replace('/*DATA*/',json.dumps(rows,ensure_ascii=False).replace('<',r'\u003c')))
 print(len(rows),len(repos),Counter(x['source'] for x in rows))

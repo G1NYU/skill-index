@@ -1,0 +1,451 @@
+{
+  "schema_version": 1,
+  "snapshot_date": "2026-12-26",
+  "purpose": "Public recovery manifest for the TSUGI-oriented skill stack. It distinguishes verified restoration, connected plugins, blocked and optional items; it is not an executable installer or a live account inventory.",
+  "restore_order": [
+    "Keep a private export of custom skills, plus exact public source revisions; never publish credentials or private skill bodies.",
+    "Reconnect the verified official plugins in the destination workspace after reviewing permissions.",
+    "Restore the personal skills from the private export or review the pinned source paths; validate compatibility.",
+    "Use the optional recommendations only for the project task that needs them. Never run catalog commands as a batch or bypass safety/approval requirements.",
+    "Confirm installation by checking Skills/Plugins and actual available capabilities. Recheck public releases and tool availability."
+  ],
+  "entries": [
+    {
+      "name": "ponytail",
+      "kind": "Personal skill",
+      "status": "Restored",
+      "source": "https://github.com/DietrichGebert/ponytail/tree/c01848810e995f356b91dfcf5d1d24fa8c5dda67/skills/ponytail",
+      "restore": "Restore the saved skill ZIP privately into ChatGPT Skills, or review and import this pinned upstream path.",
+      "notes": "Public upstream equivalent, not the former private adaptation. Some unsupported frontmatter was normalized. No external hooks or setup scripts were enabled.",
+      "revision": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+      "source_path": "skills/ponytail"
+    },
+    {
+      "name": "thermo-nuclear-code-quality-review",
+      "kind": "Personal skill",
+      "status": "Restored",
+      "source": "https://github.com/cursor/plugins/tree/3f7f415a493a0d5d42c8a178469f0146e8e7f6a1/cursor-team-kit/skills/thermo-nuclear-code-quality-review",
+      "restore": "Restore the saved skill ZIP privately into ChatGPT Skills, or review and import this pinned upstream path.",
+      "notes": "Public upstream equivalent, not the former private adaptation. Some unsupported frontmatter was normalized. No external hooks or setup scripts were enabled.",
+      "revision": "3f7f415a493a0d5d42c8a178469f0146e8e7f6a1",
+      "source_path": "cursor-team-kit/skills/thermo-nuclear-code-quality-review"
+    },
+    {
+      "name": "unslop",
+      "kind": "Personal skill",
+      "status": "Restored",
+      "source": "https://github.com/heydamir/unslop/tree/7b01aa91a3f0074dadc00d6d4b3d098ab12dcbfd/skills/unslop",
+      "restore": "Restore the saved skill ZIP privately into ChatGPT Skills, or review and import this pinned upstream path.",
+      "notes": "Public upstream equivalent, not the former private adaptation. Some unsupported frontmatter was normalized. No external hooks or setup scripts were enabled.",
+      "revision": "7b01aa91a3f0074dadc00d6d4b3d098ab12dcbfd",
+      "source_path": "skills/unslop"
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "kind": "Personal skill",
+      "status": "Restored",
+      "source": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/05005b894a4aea3a95158811623df70d3e7ce00d/.claude/skills/ui-ux-pro-max",
+      "restore": "Restore the saved skill ZIP privately into ChatGPT Skills, or review and import this pinned upstream path.",
+      "notes": "Public upstream equivalent, not the former private adaptation. Some unsupported frontmatter was normalized. No external hooks or setup scripts were enabled.",
+      "revision": "05005b894a4aea3a95158811623df70d3e7ce00d",
+      "source_path": ".claude/skills/ui-ux-pro-max"
+    },
+    {
+      "name": "emil-design-eng",
+      "kind": "Personal skill",
+      "status": "Restored",
+      "source": "https://github.com/emilkowalski/skills/tree/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/emil-design-eng",
+      "restore": "Restore the saved skill ZIP privately into ChatGPT Skills, or review and import this pinned upstream path.",
+      "notes": "Public upstream equivalent, not the former private adaptation. Some unsupported frontmatter was normalized. No external hooks or setup scripts were enabled.",
+      "revision": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "source_path": "skills/emil-design-eng"
+    },
+    {
+      "name": "make-interfaces-feel-better",
+      "kind": "Personal skill",
+      "status": "Restored",
+      "source": "https://github.com/jakubkrehel/make-interfaces-feel-better/tree/9aa32c09fcc396e1bbcab01ab43eb25a7434f12d/skills/make-interfaces-feel-better",
+      "restore": "Restore the saved skill ZIP privately into ChatGPT Skills, or review and import this pinned upstream path.",
+      "notes": "Public upstream equivalent, not the former private adaptation. Some unsupported frontmatter was normalized. No external hooks or setup scripts were enabled.",
+      "revision": "9aa32c09fcc396e1bbcab01ab43eb25a7434f12d",
+      "source_path": "skills/make-interfaces-feel-better"
+    },
+    {
+      "name": "uizze-ui",
+      "kind": "Personal skill",
+      "status": "Restored",
+      "source": "https://github.com/uizze/uizze/tree/9295123326b889c968b5bea4913b99aef78cdc19/skills/uizze-ui",
+      "restore": "Restore the saved skill ZIP privately into ChatGPT Skills, or review and import this pinned upstream path.",
+      "notes": "Public upstream equivalent, not the former private adaptation. Some unsupported frontmatter was normalized. No external hooks or setup scripts were enabled.",
+      "revision": "9295123326b889c968b5bea4913b99aef78cdc19",
+      "source_path": "skills/uizze-ui"
+    },
+    {
+      "name": "web-design-guidelines",
+      "kind": "Personal skill",
+      "status": "Restored",
+      "source": "https://github.com/vercel-labs/agent-skills/tree/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/web-design-guidelines",
+      "restore": "Restore the saved skill ZIP privately into ChatGPT Skills, or review and import this pinned upstream path.",
+      "notes": "Public upstream equivalent, not the former private adaptation. Some unsupported frontmatter was normalized. No external hooks or setup scripts were enabled.",
+      "revision": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "source_path": "skills/web-design-guidelines"
+    },
+    {
+      "name": "liquid-glass",
+      "kind": "Personal skill",
+      "status": "Restored",
+      "source": "https://github.com/bilalgursen/liquid-glass/tree/2107a389cc0afecacc98e94c3ebb935123eea4d9/skills/liquid-glass",
+      "restore": "Restore the saved skill ZIP privately into ChatGPT Skills, or review and import this pinned upstream path.",
+      "notes": "Public upstream equivalent, not the former private adaptation. Some unsupported frontmatter was normalized. No external hooks or setup scripts were enabled.",
+      "revision": "2107a389cc0afecacc98e94c3ebb935123eea4d9",
+      "source_path": "skills/liquid-glass"
+    },
+    {
+      "name": "poteto-mode",
+      "kind": "Personal skill",
+      "status": "Restored",
+      "source": "https://github.com/cursor/plugins/tree/3f7f415a493a0d5d42c8a178469f0146e8e7f6a1/pstack",
+      "restore": "Restore the portable adaptation from a private skill export. The linked upstream documents are reference material.",
+      "notes": "Portable adaptation of all 24 principles and core playbooks; not the complete Cursor plugin; no vendor model routing or executable hooks.",
+      "revision": "3f7f415a493a0d5d42c8a178469f0146e8e7f6a1",
+      "source_path": "pstack/skills/poteto-mode"
+    },
+    {
+      "name": "text-animations",
+      "kind": "Personal skill",
+      "status": "Restored",
+      "source": "https://kenisbuilding.com/resources#text-animations-md",
+      "restore": "Open Ken’s resource and use Copy skill. Save or import the skill file privately.",
+      "notes": "Author invites personal copying; original private ken-prefixed adaptations were not recovered. Public index does not republish the skill body."
+    },
+    {
+      "name": "ux-principles",
+      "kind": "Personal skill",
+      "status": "Restored",
+      "source": "https://kenisbuilding.com/resources#ux-principles-md",
+      "restore": "Open Ken’s resource and use Copy skill. Save or import the skill file privately.",
+      "notes": "Author invites personal copying; original private ken-prefixed adaptations were not recovered. Public index does not republish the skill body."
+    },
+    {
+      "name": "GitHub",
+      "kind": "ChatGPT plugin",
+      "status": "Connected",
+      "source": "https://chatgpt.com/plugins/plugin_connector_1p_1a69035c238881919c4190932b2df699",
+      "restore": "Open the official listing in the target workspace, connect it and approve the permissions you actually need.",
+      "notes": "Official plugin availability and version can vary. Connection must be confirmed again in a new workspace."
+    },
+    {
+      "name": "Context7",
+      "kind": "ChatGPT plugin",
+      "status": "Connected",
+      "source": "https://chatgpt.com/plugins/plugin_asdk_app_69ef18c674308191a2f952431f91ea61",
+      "restore": "Open the official listing in the target workspace, connect it and approve the permissions you actually need.",
+      "notes": "Official plugin availability and version can vary. Connection must be confirmed again in a new workspace."
+    },
+    {
+      "name": "TinyFish",
+      "kind": "ChatGPT plugin",
+      "status": "Connected",
+      "source": "https://chatgpt.com/plugins/plugin_asdk_app_695325bae7348191b58ae9349a963d22",
+      "restore": "Open the official listing in the target workspace, connect it and approve the permissions you actually need.",
+      "notes": "Official plugin availability and version can vary. Connection must be confirmed again in a new workspace."
+    },
+    {
+      "name": "OpenArt",
+      "kind": "ChatGPT plugin",
+      "status": "Connected",
+      "source": "https://chatgpt.com/plugins/plugin_asdk_app_6a42dbbe74c081918a592a0aad65ca26",
+      "restore": "Open the official listing in the target workspace, connect it and approve the permissions you actually need.",
+      "notes": "Official plugin availability and version can vary. Connection must be confirmed again in a new workspace."
+    },
+    {
+      "name": "Impeccable",
+      "kind": "ChatGPT plugin",
+      "status": "Connected",
+      "source": "https://chatgpt.com/plugins/plugins_6a5028ae047081918e3dfde753112690",
+      "restore": "Open the official listing in the target workspace, connect it and approve the permissions you actually need.",
+      "notes": "Official plugin availability and version can vary. Connection must be confirmed again in a new workspace."
+    },
+    {
+      "name": "finish-roadmap",
+      "kind": "Private adaptation",
+      "status": "Original missing",
+      "source": "https://github.com/G1NYU/skill-index/blob/main/catalog.json",
+      "restore": "Restore from the original private skill backup. If unavailable, reconstruct with the maintainer’s approval from documented project requirements.",
+      "notes": "Only the original name and summary were published."
+    },
+    {
+      "name": "maintain-ui-cohesion",
+      "kind": "Private adaptation",
+      "status": "Original missing",
+      "source": "https://github.com/G1NYU/skill-index/blob/main/catalog.json",
+      "restore": "Restore from the original private skill backup. If unavailable, reconstruct with the maintainer’s approval from documented project requirements.",
+      "notes": "Only the original name and summary were published."
+    },
+    {
+      "name": "implement-from-github-references",
+      "kind": "Private adaptation",
+      "status": "Original missing",
+      "source": "https://github.com/G1NYU/skill-index/blob/main/catalog.json",
+      "restore": "Restore from the original private skill backup. If unavailable, reconstruct with the maintainer’s approval from documented project requirements.",
+      "notes": "Only the original name and summary were published."
+    },
+    {
+      "name": "resolve-project-issues",
+      "kind": "Private adaptation",
+      "status": "Original missing",
+      "source": "https://github.com/G1NYU/skill-index/blob/main/catalog.json",
+      "restore": "Restore from the original private skill backup. If unavailable, reconstruct with the maintainer’s approval from documented project requirements.",
+      "notes": "Only the original name and summary were published."
+    },
+    {
+      "name": "ken-design-toolkit",
+      "kind": "Private adaptation",
+      "status": "Original missing",
+      "source": "https://github.com/G1NYU/skill-index/blob/main/catalog.json",
+      "restore": "Restore from the original private skill backup. If unavailable, reconstruct with the maintainer’s approval from documented project requirements.",
+      "notes": "Only the original name and summary were published."
+    },
+    {
+      "name": "ken-authorized-site-reference",
+      "kind": "Private adaptation",
+      "status": "Original missing",
+      "source": "https://github.com/G1NYU/skill-index/blob/main/catalog.json",
+      "restore": "Restore from the original private skill backup. If unavailable, reconstruct with the maintainer’s approval from documented project requirements.",
+      "notes": "Only the original name and summary were published."
+    },
+    {
+      "name": "ken-text-animations",
+      "kind": "Private adaptation",
+      "status": "Upstream equivalent",
+      "source": "https://kenisbuilding.com/resources",
+      "restore": "Use the restored text-animations skill or recover the original private export if exact behavior matters.",
+      "notes": "The exact original personal adaptation is not present in the index."
+    },
+    {
+      "name": "ken-ux-principles",
+      "kind": "Private adaptation",
+      "status": "Upstream equivalent",
+      "source": "https://kenisbuilding.com/resources",
+      "restore": "Use the restored ux-principles skill or recover the original private export if exact behavior matters.",
+      "notes": "The exact original personal adaptation is not present in the index."
+    },
+    {
+      "name": "Hallmark",
+      "kind": "Personal skill",
+      "status": "Blocked",
+      "source": "https://github.com/Nutlope/hallmark",
+      "restore": "Check for an independently reviewed official ChatGPT listing in the target workspace.",
+      "notes": "Raw skill import failed the workspace safety check. No official ChatGPT listing verified; do not bypass the block."
+    },
+    {
+      "name": "Impeccable raw skill",
+      "kind": "Personal skill",
+      "status": "Blocked",
+      "source": "https://github.com/pbakaus/impeccable",
+      "restore": "Use the official reviewed Impeccable ChatGPT plugin when available.",
+      "notes": "Raw upstream import failed the safety check; official plugin connection succeeded separately."
+    },
+    {
+      "name": "Taste",
+      "kind": "Personal skill",
+      "status": "Needs compatibility review",
+      "source": "https://github.com/Leonxlnx/taste-skill",
+      "restore": "Inspect the supported package and its hook/configuration requirements before a separate install.",
+      "notes": "Upstream has automatic hook configuration and a large asset package; not restored."
+    },
+    {
+      "name": "pstack full plugin",
+      "kind": "Codex plugin",
+      "status": "Needs compatibility review",
+      "source": "https://github.com/cursor/plugins/tree/main/pstack",
+      "restore": "Use portable Poteto mode here. For another supported harness, review the official setup and authorization requirements.",
+      "notes": "Full Cursor-specific automation and model routing were not installed."
+    },
+    {
+      "name": "design-styles",
+      "kind": "Optional resource",
+      "status": "Recommended / not installed",
+      "source": "https://kenisbuilding.com/resources#design-styles-md",
+      "restore": "Review the official source; connect or install only when needed.",
+      "notes": "Optional reference; not installed. Use for explicit redesigns or new website concepts, not a blanket TSUGI redesign."
+    },
+    {
+      "name": "unslop-writing",
+      "kind": "Optional resource",
+      "status": "Recommended / not installed",
+      "source": "https://kenisbuilding.com/resources#unslop-writing-md",
+      "restore": "Review the official source; connect or install only when needed.",
+      "notes": "Optional; not installed. The upstream includes an optional document metadata-cleaning script; never run it automatically or alter attribution without permission."
+    },
+    {
+      "name": "Agentation",
+      "kind": "Optional resource",
+      "status": "Recommended / not installed",
+      "source": "https://www.agentation.com/install",
+      "restore": "npm install agentation -D",
+      "notes": "Optional dev-only toolbar. PolyForm Shield license is restricted; review the license before use or redistribution. Do not bundle in TSUGI’s shipped app."
+    },
+    {
+      "name": "DialKit",
+      "kind": "Optional resource",
+      "status": "Recommended / not installed",
+      "source": "https://www.dialkit.dev/agent",
+      "restore": "npm install dialkit",
+      "notes": "Optional MIT-licensed dev experiment; do not change production dependencies just to restore skills."
+    },
+    {
+      "name": "Awesome Design MD",
+      "kind": "Optional resource",
+      "status": "Recommended / not installed",
+      "source": "https://github.com/VoltAgent/awesome-design-md",
+      "restore": "Review the official source; connect or install only when needed.",
+      "notes": "Reference collection rather than an agent skill. Preserve third-party asset and branding rights."
+    },
+    {
+      "name": "60fps",
+      "kind": "Optional resource",
+      "status": "Recommended / not installed",
+      "source": "https://60fps.design",
+      "restore": "Review the official source; connect or install only when needed.",
+      "notes": "Inspiration only. Use original TSUGI components and artwork."
+    },
+    {
+      "name": "Microsoft WinDbg skill",
+      "kind": "Optional resource",
+      "status": "Recommended / not installed",
+      "source": "https://github.com/microsoft/win-dev-skills",
+      "restore": "codex plugin marketplace add microsoft/win-dev-skills\ncodex plugin add windbg@win-dev-skills",
+      "notes": "Recommended for native mpv or Rust shell failures. Local Windows Codex environment required; not proof of actual Windows behavior from cloud Linux."
+    },
+    {
+      "name": "Microsoft WinApp CLI skill",
+      "kind": "Optional resource",
+      "status": "Recommended / not installed",
+      "source": "https://github.com/microsoft/win-dev-skills",
+      "restore": "codex plugin marketplace add microsoft/win-dev-skills\ncodex plugin add winappcli@win-dev-skills",
+      "notes": "Optional public-preview tooling. Preserve the existing TSUGI installer, update identity and CI; no MSIX migration or signing change without an explicit decision."
+    },
+    {
+      "name": "Chrome DevTools MCP for WebView2",
+      "kind": "Optional resource",
+      "status": "Recommended / not installed",
+      "source": "https://learn.microsoft.com/en-us/microsoft-edge/web-ai/devtools-mcp-server",
+      "restore": "codex mcp add chrome-devtools -- npx -y chrome-devtools-mcp@latest --no-usage-statistics --no-performance-crux",
+      "notes": "Recommended local Codex capability; review and pin the package version before installation. Follow Microsoft’s WebView2 attach instructions with a disposable dev profile; never expose remote debugging on the production or personal profile. Does not inspect native mpv."
+    },
+    {
+      "name": "Trail of Bits Rust Review",
+      "kind": "Optional resource",
+      "status": "Recommended / not installed",
+      "source": "https://github.com/trailofbits/skills/tree/main/plugins/rust-review",
+      "restore": "codex plugin marketplace add trailofbits/skills\ncodex plugin add rust-review@trailofbits",
+      "notes": "Recommended reference for Rust/mpv and WebView2 IPC. Some upstream workflows depend on specific agent integrations; verify the installed harness before relying on them."
+    },
+    {
+      "name": "Vercel React Best Practices",
+      "kind": "Optional resource",
+      "status": "Recommended / not installed",
+      "source": "https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices",
+      "restore": "npx skills add vercel-labs/agent-skills --skill react-best-practices",
+      "notes": "Recommended for TSUGI’s renderer; use applicable React rules only, not Next.js/server-rendering advice that does not match the desktop architecture."
+    },
+    {
+      "name": "Knip MCP",
+      "kind": "Optional resource",
+      "status": "Recommended / not installed",
+      "source": "https://knip.dev/reference/integrations",
+      "restore": "npx @knip/mcp",
+      "notes": "Optional dev-only MCP; configure dynamic imports and bridge entry points so valid renderer code is not marked unused. Never auto-fix without review."
+    },
+    {
+      "name": "Codex Security",
+      "kind": "Optional resource",
+      "status": "Recommended / not installed",
+      "source": "https://github.com/openai/codex-security/blob/main/docs/agent-workflows.md",
+      "restore": "Review the official source; connect or install only when needed.",
+      "notes": "Official optional Codex plugin when available in the active workspace. Verify plan/access and repository scope; security findings need actual validation."
+    },
+    {
+      "name": "cargo-deny",
+      "kind": "Optional resource",
+      "status": "Recommended / not installed",
+      "source": "https://github.com/EmbarkStudios/cargo-deny",
+      "restore": "cargo install --locked cargo-deny",
+      "notes": "Optional CLI; configure deny.toml for TSUGI’s actual license policy and supported Windows build targets before running cargo deny check. Do not update dependencies blindly."
+    },
+    {
+      "name": "Superpowers",
+      "kind": "Optional resource",
+      "status": "Recommended / not installed",
+      "source": "https://chatgpt.com/plugins/plugins~Plugin_60aea7460bd4819199fd97a9553a5e12",
+      "restore": "Review the official source; connect or install only when needed.",
+      "notes": "Recommended optional plugin. Use for complex features, not as mandatory process overhead on every tiny Ponytail fix. Recheck availability in the destination workspace."
+    },
+    {
+      "name": "Mobbin",
+      "kind": "Optional resource",
+      "status": "Recommended / not installed",
+      "source": "https://chatgpt.com/plugins/plugin_asdk_app_69fdb9081018819193707354f21b366e",
+      "restore": "Review the official source; connect or install only when needed.",
+      "notes": "Optional discovery and inspiration; requires a paid Mobbin plan. No production copying of third-party brand/assets."
+    },
+    {
+      "name": "Semgrep",
+      "kind": "Optional resource",
+      "status": "Recommended / not installed",
+      "source": "https://chatgpt.com/plugins/plugin_asdk_app_6aee327d76f481918497c9cc2e76986b",
+      "restore": "Review the official source; connect or install only when needed.",
+      "notes": "Optional for release reviews; organization/MCP access and repo onboarding required. Review credit use and code-sharing scope before enabling."
+    },
+    {
+      "name": "Figma",
+      "kind": "Optional resource",
+      "status": "Recommended / not installed",
+      "source": "https://chatgpt.com/plugins/plugin_connector_68df038e0ba48191908c8434991bbac2",
+      "restore": "Review the official source; connect or install only when needed.",
+      "notes": "Optional, not a replacement for actual TSUGI renderer testing. MCP access limits depend on plan."
+    },
+    {
+      "name": "PostHog",
+      "kind": "Optional resource",
+      "status": "Recommended / not installed",
+      "source": "https://chatgpt.com/plugins/plugin_asdk_app_699caef2d680819188727b0ddbb349dd",
+      "restore": "Review the official source; connect or install only when needed.",
+      "notes": "Defer until deliberately designing consent and telemetry. Exclude media titles/URLs, history and credentials; disable unnecessary replay/autocapture and do not assume it captures native Rust crashes."
+    },
+    {
+      "name": "Playwright Test & Codegen",
+      "kind": "Optional resource",
+      "status": "Recommended / not installed",
+      "source": "https://playwright.dev/docs/codegen-intro",
+      "restore": "Use the official documentation; enable only in the environment where needed.",
+      "notes": "Use TSUGI’s existing Playwright setup; run npx playwright test or npx playwright codegen <local-test-url> from the project. Do not initialize a second test suite. Browser tests cannot prove native WebView2/mpv behavior."
+    },
+    {
+      "name": "Playwright CLI skill",
+      "kind": "Personal skill",
+      "status": "Restored",
+      "source": "https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/playwright",
+      "restore": "Restore the private skill ZIP or pinned upstream path; provision browser runtime separately.",
+      "notes": "Restore the pinned skill ZIP; use the bundled wrapper on an authorized browser target when Node/npm and browser binaries are available. Prefer task-scoped profiles; do not copy credentials or signed-in profiles. Hosted browser access remains independent.",
+      "revision": "49f948faa9258a0c61caceaf225e179651397431"
+    },
+    {
+      "name": "Playwright MCP",
+      "kind": "Optional resource",
+      "status": "Recommended / not installed",
+      "source": "https://github.com/microsoft/playwright-mcp",
+      "restore": "Use the official documentation; enable only in the environment where needed.",
+      "notes": "Optional alternative to the CLI. Review and pin the package version before enabling. For local Codex only, the upstream setup pattern is codex mcp add playwright -- npx -y @playwright/mcp@latest --isolated. Keep browser profiles, secrets and executable code private; no automatic enablement."
+    },
+    {
+      "name": "Playwright Trace Viewer",
+      "kind": "Optional resource",
+      "status": "Recommended / not installed",
+      "source": "https://playwright.dev/docs/trace-viewer",
+      "restore": "Use the official documentation; enable only in the environment where needed.",
+      "notes": "Use npx playwright show-trace trace.zip on an authorized local trace. Traces may contain URLs, DOM, requests and private data; do not publish or send to an external decoder without reviewing them."
+    }
+  ]
+}

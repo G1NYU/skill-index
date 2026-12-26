@@ -1672,25 +1672,41 @@
     "name": "ken-design-toolkit",
     "source": "ChatGPT",
     "group": "Personal",
-    "summary": "Route UI, typography, motion, 3D, visualization, audio, performance and reference-led design work to the best tools in Ken Is Building's resource collection."
+    "summary": "Route UI, typography, motion, 3D, visualization, audio, performance and reference-led design work to the best tools in Ken Is Building's resource collection.",
+    "links": {
+      "Ken resources": "https://kenisbuilding.com/resources"
+    },
+    "usage": "Original private adaptation is not included in the public source; restore from a private export or recreate with permission."
   },
   {
     "name": "ken-text-animations",
     "source": "ChatGPT",
     "group": "Personal",
-    "summary": "Design and verify expressive headline, badge, counter and typography animations such as split-flap, mask reveal, odometer, variable weight and animated highlights."
+    "summary": "Design and verify expressive headline, badge, counter and typography animations such as split-flap, mask reveal, odometer, variable weight and animated highlights.",
+    "links": {
+      "Ken resources": "https://kenisbuilding.com/resources"
+    },
+    "usage": "Original private adaptation unavailable; author’s text-animations skill restored as a public-source personal equivalent."
   },
   {
     "name": "ken-ux-principles",
     "source": "ChatGPT",
     "group": "Personal",
-    "summary": "Critique and refine interactive interfaces including forms, settings, loading states, navigation, lists, menus, carousels, touch, animation and feedback."
+    "summary": "Critique and refine interactive interfaces including forms, settings, loading states, navigation, lists, menus, carousels, touch, animation and feedback.",
+    "links": {
+      "Ken resources": "https://kenisbuilding.com/resources"
+    },
+    "usage": "Original private adaptation unavailable; author’s ux-principles skill restored as a public-source personal equivalent."
   },
   {
     "name": "ken-authorized-site-reference",
     "source": "ChatGPT",
     "group": "Personal",
-    "summary": "Capture and analyze approved or public website layout and interaction references and reconstruct authorized user-owned experiences in the target project's design system."
+    "summary": "Capture and analyze approved or public website layout and interaction references and reconstruct authorized user-owned experiences in the target project's design system.",
+    "links": {
+      "Ken resources": "https://kenisbuilding.com/resources"
+    },
+    "usage": "Original private adaptation is not included in the public source; restore from a private export or recreate with permission."
   },
   {
     "name": "web-design-guidelines",
@@ -4014,5 +4030,254 @@
       "Markdown": "https://liquidglass.onemorethink.dev/docs/sweep.md"
     },
     "usage": "Requires React 19, Tailwind CSS v4 and an @/ alias for your source directory."
+  },
+  {
+    "name": "text-animations",
+    "source": "Ken",
+    "group": "Skills",
+    "summary": "18 practical text-motion recipes with specific timings, easings and reduced-motion behavior.",
+    "url": "https://kenisbuilding.com/resources#text-animations-md",
+    "usage": "Verified personal install from the author’s Copy skill button. Best for intentional headline, counter and title motion. Preserve TSUGI’s established motion preferences."
+  },
+  {
+    "name": "ux-principles",
+    "source": "Ken",
+    "group": "Skills",
+    "summary": "58 interaction and animation principles for grouping, settings, menus, forms, lists, scrolling and feedback.",
+    "url": "https://kenisbuilding.com/resources#ux-principles-md",
+    "usage": "Verified personal install from the author’s Copy skill button. Choose the few applicable principles; do not override existing product conventions."
+  },
+  {
+    "name": "design-styles",
+    "source": "Ken",
+    "group": "Skills",
+    "summary": "Visual style recipes for concept work and new marketing surfaces.",
+    "url": "https://kenisbuilding.com/resources#design-styles-md",
+    "usage": "Optional reference; not installed. Use for explicit redesigns or new website concepts, not a blanket TSUGI redesign."
+  },
+  {
+    "name": "unslop-writing",
+    "source": "Ken",
+    "group": "Skills",
+    "summary": "Writing critique and revision patterns for product copy and docs.",
+    "url": "https://kenisbuilding.com/resources#unslop-writing-md",
+    "usage": "Optional; not installed. The upstream includes an optional document metadata-cleaning script; never run it automatically or alter attribution without permission."
+  },
+  {
+    "name": "Agentation",
+    "source": "Ken",
+    "group": "Dev tools",
+    "summary": "Capture precise visual feedback at the rendered React interface by clicking and annotating.",
+    "url": "https://www.agentation.com/install",
+    "repo": "https://github.com/benjitaylor/agentation",
+    "install": "npm install agentation -D",
+    "usage": "Optional dev-only toolbar. PolyForm Shield license is restricted; review the license before use or redistribution. Do not bundle in TSUGI’s shipped app.",
+    "links": {
+      "License": "https://github.com/benjitaylor/agentation/blob/main/LICENSE"
+    }
+  },
+  {
+    "name": "DialKit",
+    "source": "Ken",
+    "group": "Dev tools",
+    "summary": "Interactive controls for tuning motion, easing, spacing and visual thresholds in a React development surface.",
+    "url": "https://www.dialkit.dev/agent",
+    "repo": "https://github.com/joshpuckett/dialkit",
+    "install": "npm install dialkit",
+    "usage": "Optional MIT-licensed dev experiment; do not change production dependencies just to restore skills."
+  },
+  {
+    "name": "Awesome Design MD",
+    "source": "Ken",
+    "group": "References",
+    "summary": "Curated design-system references for understanding patterns and vocabulary.",
+    "url": "https://github.com/VoltAgent/awesome-design-md",
+    "repo": "https://github.com/VoltAgent/awesome-design-md",
+    "usage": "Reference collection rather than an agent skill. Preserve third-party asset and branding rights."
+  },
+  {
+    "name": "60fps",
+    "source": "Ken",
+    "group": "References",
+    "summary": "Interaction and motion examples for studying timing, feedback and transitions.",
+    "url": "https://60fps.design",
+    "usage": "Inspiration only. Use original TSUGI components and artwork."
+  },
+  {
+    "name": "Microsoft WinDbg skill",
+    "source": "TSUGI stack",
+    "group": "Native Windows",
+    "summary": "Native Windows crash dumps, hangs, stack traces and evidence-led memory diagnosis.",
+    "url": "https://github.com/microsoft/win-dev-skills",
+    "repo": "https://github.com/microsoft/win-dev-skills",
+    "install": "codex plugin marketplace add microsoft/win-dev-skills\ncodex plugin add windbg@win-dev-skills",
+    "usage": "Recommended for native mpv or Rust shell failures. Local Windows Codex environment required; not proof of actual Windows behavior from cloud Linux."
+  },
+  {
+    "name": "Microsoft WinApp CLI skill",
+    "source": "TSUGI stack",
+    "group": "Native Windows",
+    "summary": "Windows packaging, SDK, signing and native UI automation guidance for Windows desktop apps.",
+    "url": "https://github.com/microsoft/win-dev-skills",
+    "repo": "https://github.com/microsoft/winappcli",
+    "install": "codex plugin marketplace add microsoft/win-dev-skills\ncodex plugin add winappcli@win-dev-skills",
+    "usage": "Optional public-preview tooling. Preserve the existing TSUGI installer, update identity and CI; no MSIX migration or signing change without an explicit decision."
+  },
+  {
+    "name": "Chrome DevTools MCP for WebView2",
+    "source": "TSUGI stack",
+    "group": "Native Windows",
+    "summary": "Inspect renderer DOM, console, network and performance on a dedicated TSUGI WebView2 development instance.",
+    "url": "https://learn.microsoft.com/en-us/microsoft-edge/web-ai/devtools-mcp-server",
+    "repo": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "install": "codex mcp add chrome-devtools -- npx -y chrome-devtools-mcp@latest --no-usage-statistics --no-performance-crux",
+    "usage": "Recommended local Codex capability; review and pin the package version before installation. Follow Microsoft’s WebView2 attach instructions with a disposable dev profile; never expose remote debugging on the production or personal profile. Does not inspect native mpv.",
+    "links": {
+      "MCP configuration": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/docs/client-configurations.md"
+    }
+  },
+  {
+    "name": "Trail of Bits Rust Review",
+    "source": "TSUGI stack",
+    "group": "Engineering",
+    "summary": "Security review guidance for unsafe Rust, FFI, async/concurrency and memory boundaries.",
+    "url": "https://github.com/trailofbits/skills/tree/main/plugins/rust-review",
+    "repo": "https://github.com/trailofbits/skills",
+    "install": "codex plugin marketplace add trailofbits/skills\ncodex plugin add rust-review@trailofbits",
+    "usage": "Recommended reference for Rust/mpv and WebView2 IPC. Some upstream workflows depend on specific agent integrations; verify the installed harness before relying on them."
+  },
+  {
+    "name": "Vercel React Best Practices",
+    "source": "TSUGI stack",
+    "group": "Engineering",
+    "summary": "Rendering, loading and component performance rules for React and TypeScript.",
+    "url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices",
+    "repo": "https://github.com/vercel-labs/agent-skills",
+    "install": "npx skills add vercel-labs/agent-skills --skill react-best-practices",
+    "usage": "Recommended for TSUGI’s renderer; use applicable React rules only, not Next.js/server-rendering advice that does not match the desktop architecture."
+  },
+  {
+    "name": "Knip MCP",
+    "source": "TSUGI stack",
+    "group": "Engineering",
+    "summary": "Read-only first analysis of unused TypeScript exports, files and dependencies.",
+    "url": "https://knip.dev/reference/integrations",
+    "repo": "https://github.com/webpro-nl/knip",
+    "install": "npx @knip/mcp",
+    "usage": "Optional dev-only MCP; configure dynamic imports and bridge entry points so valid renderer code is not marked unused. Never auto-fix without review."
+  },
+  {
+    "name": "Codex Security",
+    "source": "TSUGI stack",
+    "group": "Engineering",
+    "summary": "Security review and threat modeling for imported skills, renderer-to-native messages, provider URLs and authentication boundaries.",
+    "url": "https://github.com/openai/codex-security/blob/main/docs/agent-workflows.md",
+    "repo": "https://github.com/openai/codex-security",
+    "usage": "Official optional Codex plugin when available in the active workspace. Verify plan/access and repository scope; security findings need actual validation."
+  },
+  {
+    "name": "cargo-deny",
+    "source": "TSUGI stack",
+    "group": "Engineering",
+    "summary": "Rust dependency checks for security advisories, licenses, allowed sources and duplicate dependencies.",
+    "url": "https://github.com/EmbarkStudios/cargo-deny",
+    "repo": "https://github.com/EmbarkStudios/cargo-deny",
+    "install": "cargo install --locked cargo-deny",
+    "usage": "Optional CLI; configure deny.toml for TSUGI’s actual license policy and supported Windows build targets before running cargo deny check. Do not update dependencies blindly."
+  },
+  {
+    "name": "Superpowers",
+    "source": "TSUGI stack",
+    "group": "ChatGPT plugins",
+    "summary": "Structured debugging, test-first engineering and verification for difficult behavior changes.",
+    "url": "https://chatgpt.com/plugins/plugins~Plugin_60aea7460bd4819199fd97a9553a5e12",
+    "repo": "https://github.com/obra/superpowers",
+    "usage": "Recommended optional plugin. Use for complex features, not as mandatory process overhead on every tiny Ponytail fix. Recheck availability in the destination workspace."
+  },
+  {
+    "name": "Mobbin",
+    "source": "TSUGI stack",
+    "group": "ChatGPT plugins",
+    "summary": "Find real shipped library browsing, settings, filtering and player UI patterns.",
+    "url": "https://chatgpt.com/plugins/plugin_asdk_app_69fdb9081018819193707354f21b366e",
+    "usage": "Optional discovery and inspiration; requires a paid Mobbin plan. No production copying of third-party brand/assets.",
+    "links": {
+      "MCP access and pricing": "https://mobbin.com/compare/mobbin-mcp-vs-pasting-screenshots"
+    }
+  },
+  {
+    "name": "Semgrep",
+    "source": "TSUGI stack",
+    "group": "ChatGPT plugins",
+    "summary": "Security triage of Rust and TypeScript APIs, dependencies and unsafe boundaries.",
+    "url": "https://chatgpt.com/plugins/plugin_asdk_app_6aee327d76f481918497c9cc2e76986b",
+    "usage": "Optional for release reviews; organization/MCP access and repo onboarding required. Review credit use and code-sharing scope before enabling.",
+    "links": {
+      "Language support": "https://docs.semgrep.dev/semgrep-ce-languages",
+      "Pricing": "https://semgrep.dev/pricing/"
+    }
+  },
+  {
+    "name": "Figma",
+    "source": "TSUGI stack",
+    "group": "ChatGPT plugins",
+    "summary": "Shared design tokens, components and interactive prototypes when code-first design needs a durable handoff.",
+    "url": "https://chatgpt.com/plugins/plugin_connector_68df038e0ba48191908c8434991bbac2",
+    "usage": "Optional, not a replacement for actual TSUGI renderer testing. MCP access limits depend on plan.",
+    "links": {
+      "Access and rate limits": "https://developers.figma.com/docs/figma-mcp-server/rate-limits-access/"
+    }
+  },
+  {
+    "name": "PostHog",
+    "source": "TSUGI stack",
+    "group": "ChatGPT plugins",
+    "summary": "Optional privacy-conscious product error monitoring when the project chooses an opt-in telemetry plan.",
+    "url": "https://chatgpt.com/plugins/plugin_asdk_app_699caef2d680819188727b0ddbb349dd",
+    "usage": "Defer until deliberately designing consent and telemetry. Exclude media titles/URLs, history and credentials; disable unnecessary replay/autocapture and do not assume it captures native Rust crashes.",
+    "links": {
+      "Pricing": "https://posthog.com/pricing",
+      "EU hosting": "https://posthog.com/blog/posthog-cloud-eu"
+    }
+  },
+  {
+    "source": "TSUGI stack",
+    "name": "Playwright Test & Codegen",
+    "group": "Renderer and browser QA",
+    "summary": "Record and refactor real renderer flows into repeatable end-to-end tests, with accessible locators and meaningful assertions.",
+    "url": "https://playwright.dev/docs/codegen-intro",
+    "repo": "https://github.com/microsoft/playwright",
+    "usage": "Use TSUGI’s existing Playwright setup; run npx playwright test or npx playwright codegen <local-test-url> from the project. Do not initialize a second test suite. Browser tests cannot prove native WebView2/mpv behavior.",
+    "links": {
+      "Test CLI": "https://playwright.dev/docs/test-cli"
+    }
+  },
+  {
+    "source": "TSUGI stack",
+    "name": "Playwright CLI skill",
+    "group": "Agent skills",
+    "summary": "Official OpenAI CLI-first real-browser automation skill for navigation, screenshots, snapshots and debugging.",
+    "url": "https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/playwright",
+    "repo": "https://github.com/microsoft/playwright-cli",
+    "usage": "Restore the pinned skill ZIP; use the bundled wrapper on an authorized browser target when Node/npm and browser binaries are available. Prefer task-scoped profiles; do not copy credentials or signed-in profiles. Hosted browser access remains independent.",
+    "links": {
+      "CLI": "https://github.com/microsoft/playwright-cli"
+    }
+  },
+  {
+    "source": "TSUGI stack",
+    "name": "Playwright MCP",
+    "group": "Agent browser tools",
+    "summary": "Official structured browser controls for local coding agents that support MCP.",
+    "url": "https://github.com/microsoft/playwright-mcp",
+    "usage": "Optional alternative to the CLI. Review and pin the package version before enabling. For local Codex only, the upstream setup pattern is codex mcp add playwright -- npx -y @playwright/mcp@latest --isolated. Keep browser profiles, secrets and executable code private; no automatic enablement."
+  },
+  {
+    "source": "TSUGI stack",
+    "name": "Playwright Trace Viewer",
+    "group": "Renderer and browser QA",
+    "summary": "Inspect action timelines, DOM snapshots and errors locally to reproduce failing browser tests.",
+    "url": "https://playwright.dev/docs/trace-viewer",
+    "usage": "Use npx playwright show-trace trace.zip on an authorized local trace. Traces may contain URLs, DOM, requests and private data; do not publish or send to an external decoder without reviewing them."
   }
 ]

@@ -440,22 +440,61 @@ Name | Group | Details
 [GlassDateReel](https://liquidglass.onemorethink.dev/docs/date-reel) | Inputs | Choose dates and times with scrolling wheels. · [GitHub](https://github.com/bilalgursen/liquid-glass) · `npx shadcn@4.24.1 add https://liquidglass.onemorethink.dev/r/date-reel.json`
 [sweepPage](https://liquidglass.onemorethink.dev/docs/sweep) | Feedback | Transition between page states with a wave of color. · [GitHub](https://github.com/bilalgursen/liquid-glass) · `npx shadcn@4.24.1 add https://liquidglass.onemorethink.dev/r/sweep.json`
 
+## Ken
+
+Name | Group | Details
+---|---|---
+[text-animations](https://kenisbuilding.com/resources#text-animations-md) | Skills | 18 practical text-motion recipes with specific timings, easings and reduced-motion behavior.
+[ux-principles](https://kenisbuilding.com/resources#ux-principles-md) | Skills | 58 interaction and animation principles for grouping, settings, menus, forms, lists, scrolling and feedback.
+[design-styles](https://kenisbuilding.com/resources#design-styles-md) | Skills | Visual style recipes for concept work and new marketing surfaces.
+[unslop-writing](https://kenisbuilding.com/resources#unslop-writing-md) | Skills | Writing critique and revision patterns for product copy and docs.
+[Agentation](https://www.agentation.com/install) | Dev tools | Capture precise visual feedback at the rendered React interface by clicking and annotating. · [GitHub](https://github.com/benjitaylor/agentation) · `npm install agentation -D`
+[DialKit](https://www.dialkit.dev/agent) | Dev tools | Interactive controls for tuning motion, easing, spacing and visual thresholds in a React development surface. · [GitHub](https://github.com/joshpuckett/dialkit) · `npm install dialkit`
+[Awesome Design MD](https://github.com/VoltAgent/awesome-design-md) | References | Curated design-system references for understanding patterns and vocabulary. · [GitHub](https://github.com/VoltAgent/awesome-design-md)
+[60fps](https://60fps.design) | References | Interaction and motion examples for studying timing, feedback and transitions.
+
+## TSUGI stack
+
+Name | Group | Details
+---|---|---
+[Microsoft WinDbg skill](https://github.com/microsoft/win-dev-skills) | Native Windows | Native Windows crash dumps, hangs, stack traces and evidence-led memory diagnosis. · [GitHub](https://github.com/microsoft/win-dev-skills) · `codex plugin marketplace add microsoft/win-dev-skills` `codex plugin add windbg@win-dev-skills`
+[Microsoft WinApp CLI skill](https://github.com/microsoft/win-dev-skills) | Native Windows | Windows packaging, SDK, signing and native UI automation guidance for Windows desktop apps. · [GitHub](https://github.com/microsoft/winappcli) · `codex plugin marketplace add microsoft/win-dev-skills` `codex plugin add winappcli@win-dev-skills`
+[Chrome DevTools MCP for WebView2](https://learn.microsoft.com/en-us/microsoft-edge/web-ai/devtools-mcp-server) | Native Windows | Inspect renderer DOM, console, network and performance on a dedicated TSUGI WebView2 development instance. · [GitHub](https://github.com/ChromeDevTools/chrome-devtools-mcp) · `codex mcp add chrome-devtools -- npx -y chrome-devtools-mcp@latest --no-usage-statistics --no-performance-crux`
+[Trail of Bits Rust Review](https://github.com/trailofbits/skills/tree/main/plugins/rust-review) | Engineering | Security review guidance for unsafe Rust, FFI, async/concurrency and memory boundaries. · [GitHub](https://github.com/trailofbits/skills) · `codex plugin marketplace add trailofbits/skills` `codex plugin add rust-review@trailofbits`
+[Vercel React Best Practices](https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices) | Engineering | Rendering, loading and component performance rules for React and TypeScript. · [GitHub](https://github.com/vercel-labs/agent-skills) · `npx skills add vercel-labs/agent-skills --skill react-best-practices`
+[Knip MCP](https://knip.dev/reference/integrations) | Engineering | Read-only first analysis of unused TypeScript exports, files and dependencies. · [GitHub](https://github.com/webpro-nl/knip) · `npx @knip/mcp`
+[Codex Security](https://github.com/openai/codex-security/blob/main/docs/agent-workflows.md) | Engineering | Security review and threat modeling for imported skills, renderer-to-native messages, provider URLs and authentication boundaries. · [GitHub](https://github.com/openai/codex-security)
+[cargo-deny](https://github.com/EmbarkStudios/cargo-deny) | Engineering | Rust dependency checks for security advisories, licenses, allowed sources and duplicate dependencies. · [GitHub](https://github.com/EmbarkStudios/cargo-deny) · `cargo install --locked cargo-deny`
+[Superpowers](https://chatgpt.com/plugins/plugins~Plugin_60aea7460bd4819199fd97a9553a5e12) | ChatGPT plugins | Structured debugging, test-first engineering and verification for difficult behavior changes. · [GitHub](https://github.com/obra/superpowers)
+[Mobbin](https://chatgpt.com/plugins/plugin_asdk_app_69fdb9081018819193707354f21b366e) | ChatGPT plugins | Find real shipped library browsing, settings, filtering and player UI patterns.
+[Semgrep](https://chatgpt.com/plugins/plugin_asdk_app_6aee327d76f481918497c9cc2e76986b) | ChatGPT plugins | Security triage of Rust and TypeScript APIs, dependencies and unsafe boundaries.
+[Figma](https://chatgpt.com/plugins/plugin_connector_68df038e0ba48191908c8434991bbac2) | ChatGPT plugins | Shared design tokens, components and interactive prototypes when code-first design needs a durable handoff.
+[PostHog](https://chatgpt.com/plugins/plugin_asdk_app_699caef2d680819188727b0ddbb349dd) | ChatGPT plugins | Optional privacy-conscious product error monitoring when the project chooses an opt-in telemetry plan.
+[Playwright Test & Codegen](https://playwright.dev/docs/codegen-intro) | Renderer and browser QA | Record and refactor real renderer flows into repeatable end-to-end tests, with accessible locators and meaningful assertions. · [GitHub](https://github.com/microsoft/playwright)
+[Playwright CLI skill](https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/playwright) | Agent skills | Official OpenAI CLI-first real-browser automation skill for navigation, screenshots, snapshots and debugging. · [GitHub](https://github.com/microsoft/playwright-cli)
+[Playwright MCP](https://github.com/microsoft/playwright-mcp) | Agent browser tools | Official structured browser controls for local coding agents that support MCP.
+[Playwright Trace Viewer](https://playwright.dev/docs/trace-viewer) | Renderer and browser QA | Inspect action timelines, DOM snapshots and errors locally to reproduce failing browser tests.
+
 ## Repositories
 
 - [aiwithremy/claude-skills-llm-council](https://github.com/aiwithremy/claude-skills-llm-council) — Run the Council
 - [anthropics/skills](https://github.com/anthropics/skills) — Frontend Design
 - [Atharvsinh-codez/skills](https://github.com/Atharvsinh-codez/skills) — design-to-code
 - [backnotprop/pstack](https://github.com/backnotprop/pstack) — pstack, architect, arena, automate-me, benchmark-checklist, blast-radius, bro, correct, create-formal-verification-skill, create-verification-skill, figure-it-out, how, in-your-own-words, interrogate, ketchup-video, ketchup, maintain-formal-verification-skill, maintain-verification-skill, make-bot-ui, no-comments, no-prose, poteto-help, poteto-mode, principle-attack-the-premise, principle-boundary-discipline, principle-build-the-lever, principle-encode-lessons-in-structure, principle-exhaust-the-design-space, principle-experience-first, principle-explain-the-number, principle-fix-root-causes, principle-foundational-thinking, principle-guard-the-context-window, principle-laziness-protocol, principle-make-operations-idempotent, principle-migrate-callers-then-delete-legacy-apis, principle-minimize-reader-load, principle-model-the-domain, principle-never-block-on-the-human, principle-outcome-oriented-execution, principle-prove-it-works, principle-redesign-from-first-principles, principle-separate-before-serializing-shared-state, principle-sequence-verifiable-units, principle-subtract-before-you-add, principle-test-behavior-not-implementation, principle-type-system-discipline, recall, reflect, reframe, setup-pstack, sharpen, show-me-your-work, statechart, swarm, tdd, teach, technical-writing, typescript-best-practices, unslop, why
+- [benjitaylor/agentation](https://github.com/benjitaylor/agentation) — Agentation
 - [benjitaylor/skills](https://github.com/benjitaylor/skills) — Stageshow
 - [bilalgursen/liquid-glass](https://github.com/bilalgursen/liquid-glass) — Liquid Glass UI, Liquid Glass agent skill, GlassButton, GlassActionButton, GlassTabs, GlassBadge, GlassSlideToConfirm, GlassCard, RangeSlider, Switch, Checkbox, GlassSelect, GlassButtonGroup, GlassDropdownMenu, GlassPopover, GlassMenu, GlassSearch, GlassInput, GlassDialog, GlassAccordion, GlassToaster, GlassDateReel, sweepPage
+- [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) — Chrome DevTools MCP for WebView2
 - [cursor/plugins](https://github.com/cursor/plugins) — pstack, Thermo-Nuclear Code Quality Review
 - [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — Ponytail
+- [EmbarkStudios/cargo-deny](https://github.com/EmbarkStudios/cargo-deny) — cargo-deny
 - [emilkowalski/skills](https://github.com/emilkowalski/skills) — Apple Design, Break UI, emil-ui-craft
 - [figma/mcp-server-guide](https://github.com/figma/mcp-server-guide) — Figma Design to Code
 - [greensock/gsap-skills](https://github.com/greensock/gsap-skills) — GSAP
 - [heydamir/unslop](https://github.com/heydamir/unslop) — unslop
 - [Jaksenc/icon-design](https://github.com/Jaksenc/icon-design) — Icon Design
 - [jakubkrehel/make-interfaces-feel-better](https://github.com/jakubkrehel/make-interfaces-feel-better) — Make Interfaces Feel Better, make-interfaces-feel-better
+- [joshpuckett/dialkit](https://github.com/joshpuckett/dialkit) — DialKit
 - [juliobsz/skills](https://github.com/juliobsz/skills) — Awwwards
 - [kubai087/kubai-icons](https://github.com/kubai087/kubai-icons) — Kubai Icons
 - [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) — Cinetic
@@ -464,12 +503,22 @@ Name | Group | Details
 - [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill) — Motion Design Skill
 - [lucasmarkes/hairline](https://github.com/lucasmarkes/hairline) — Hairline Create
 - [magicuidesign/magicui](https://github.com/magicuidesign/magicui) — Pointer, Marquee, Terminal, Hero Video Dialog, Bento Grid, Animated List, Dock, Globe, Tweet Card, Orbiting Circles, Avatar Circles, Icon Cloud, Lens, Smooth Cursor, Progressive Blur, Dotted Map, Animated Beam, Border Beam, Shine Border, Magic Card, Glare Hover, Meteors, Confetti, Particles, Animated Theme Toggler, Blur Fade, Text Animate, Typing Animation, Line Shadow Text, Aurora Text, Video Text, Number Ticker, Animated Shiny Text, Animated Gradient Text, Text Reveal, Dia Text Reveal, Hyper Text, Word Rotate, Scroll Based Velocity, Sparkles Text, Morphing Text, Spinning Text, Text Highlighter, Text 3D Flip, Safari, iPhone, Android, Rainbow Button, Shimmer Button, Ripple Button, Flickering Grid, Animated Grid Pattern, Retro Grid, Ripple, Dot Pattern, Grid Pattern, Hexagon Pattern, Striped Pattern, Interactive Grid Pattern, Light Rays, Noise Texture, Floating 3D Particles, Dither, Shiny Button, File Tree, Code Comparison, Scroll Progress, Neon Gradient Card, Comic Text, Kinetic Text, Cool Mode, Pixel Image, Pulsating Button, Warp Background, Interactive Hover Button, Animated Circular Progress Bar, Backlight, Glyph Matrix
-- [microsoft/playwright-cli](https://github.com/microsoft/playwright-cli) — Playwright CLI
+- [microsoft/playwright](https://github.com/microsoft/playwright) — Playwright Test & Codegen
+- [microsoft/playwright-cli](https://github.com/microsoft/playwright-cli) — Playwright CLI, Playwright CLI skill
+- [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) — Playwright MCP
+- [microsoft/win-dev-skills](https://github.com/microsoft/win-dev-skills) — Microsoft WinDbg skill, Microsoft WinApp CLI skill
+- [microsoft/winappcli](https://github.com/microsoft/winappcli) — Microsoft WinApp CLI skill
 - [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) — ui-ux-pro-max
 - [Nutlope/hallmark](https://github.com/Nutlope/hallmark) — hallmark
+- [obra/superpowers](https://github.com/obra/superpowers) — Superpowers
 - [oil-oil/oil-ui](https://github.com/oil-oil/oil-ui) — Oil UI
+- [openai/codex-security](https://github.com/openai/codex-security) — Codex Security
+- [openai/skills](https://github.com/openai/skills) — Playwright CLI skill
 - [pbakaus/impeccable](https://github.com/pbakaus/impeccable) — Impeccable, impeccable-design
 - [remotion-dev/skills](https://github.com/remotion-dev/skills) — Remotion
 - [shadcn-ui/ui](https://github.com/shadcn-ui/ui) — shadcn
+- [trailofbits/skills](https://github.com/trailofbits/skills) — Trail of Bits Rust Review
 - [uizze/uizze](https://github.com/uizze/uizze) — uizze
-- [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) — Web Design Guidelines, web-design-guidelines
+- [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) — Web Design Guidelines, web-design-guidelines, Vercel React Best Practices
+- [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) — Awesome Design MD
+- [webpro-nl/knip](https://github.com/webpro-nl/knip) — Knip MCP
