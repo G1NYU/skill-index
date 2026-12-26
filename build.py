@@ -66,13 +66,12 @@ for k,v in sorted(repos.items(),key=lambda i:i[0].lower()):
 (root/'INDEX.md').write_text('\n'.join(lines)+'\n')
 page=(root/'template.html').read_text()
 assets=root/'assets'
-for name in ['manrope.woff2','inter.woff2','stack.webp']:
- mime='font/woff2' if name.endswith('woff2') else 'image/webp'
+for name in ['manrope.woff2','inter.woff2']:
+ mime='font/woff2'
  assert page.count('assets/'+name)==1
  page=page.replace('assets/'+name,'data:'+mime+';base64,'+base64.b64encode((assets/name).read_bytes()).decode())
 licenses='\n'.join(f.read_text() for f in sorted(assets.glob('*LICENSE.txt')))
 page=page.replace('</head>','<!--\n'+licenses.replace('--','- -')+'\n-->\n</head>')
-page=page.replace('/*GSAP*/',(assets/'gsap.min.js').read_text())
 page=page.replace('/*ICONS*/',(assets/'icons.json').read_text())
 assert page.count('/*DATA*/')==1 and page.count('/*MIGRATION*/')==1
 page=page.replace('/*MIGRATION*/',json.dumps(migration,ensure_ascii=False).replace('<',r'\u003c'))

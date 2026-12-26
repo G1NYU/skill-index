@@ -70,13 +70,13 @@ Use **Settings → Pages → Deploy from a branch → main → /docs**. Only the
 
 ## Interface and assets
 
-Switch between grid and list layouts using the controls next to the sort menu. The Installable collection lists records that have commands. The bookmark button saves a record in browser storage when available, with an in-memory fallback. Saved items do not sync across browsers. Export JSON always includes the original full catalog without bookmark state. Use Ctrl+K, Cmd+K or / for search and Escape to dismiss details or the mobile navigation.
+The compact list is the default browsing view; switch to a grid using the controls next to the sort menu. The Installable collection lists records that have commands. The bookmark button saves a record in browser storage when available, with an in-memory fallback. Saved items do not sync across browsers. Export JSON always includes the original full catalog without bookmark state. Use Ctrl+K, Cmd+K or / for search and Escape to dismiss details or the mobile navigation.
 
 The standalone build embeds the following files from assets/.
 
 - Inter and Manrope Latin variable fonts from Fontsource under the SIL Open Font License.
 - Lucide Static 1.94.0 SVG paths in icons.json with the Lucide license.
-- [GSAP 3.15.1](https://gsap.com/standard-license/) for artwork, selection and dialog transitions. Reduced motion skips those transitions.
-- An original Blender illustration in stack.webp. To regenerate it, run `blender -b -P render.py` from assets/ with Blender 4.3.2 and use `convert stack.png -quality 94 stack.webp` with ImageMagick. Rendering is optional.
+
+The previous illustration and GSAP library remain in the repository as archived assets, but are no longer embedded or executed. The interface uses restrained CSS state transitions that respect reduced-motion preferences.
 
 Google Fonts and external CDNs are not contacted. The earlier Almanac font files in fonts/ are unused by this edition.
