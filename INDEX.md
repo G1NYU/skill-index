@@ -474,9 +474,15 @@ Name | Group | Details
 [Playwright CLI skill](https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/playwright) | Agent skills | Official OpenAI CLI-first real-browser automation skill for navigation, screenshots, snapshots and debugging. · [GitHub](https://github.com/microsoft/playwright-cli)
 [Playwright MCP](https://github.com/microsoft/playwright-mcp) | Agent browser tools | Official structured browser controls for local coding agents that support MCP.
 [Playwright Trace Viewer](https://playwright.dev/docs/trace-viewer) | Renderer and browser QA | Inspect action timelines, DOM snapshots and errors locally to reproduce failing browser tests.
+[21st](https://github.com/21st-dev/skill/tree/f52b22843b9554c2629f29b1effee5f635ebe8db/skills/21st) | Agent skills | Find real UI references and React components, compare options and review design quality with the official 21st.dev workflow. · [GitHub](https://github.com/21st-dev/skill)
+[21st.dev](https://21st.dev/) | Design reference tools | Public component catalog, UI inspiration, design review, and optional authenticated 21st CLI/MCP. · [GitHub](https://github.com/21st-dev/magic-mcp)
+[TSUGI visual QA runner](https://github.com/G1NYU/TSUGI/blob/683df7321b19089687b728770d0f39e09cfc6f68/docs/tsugi-visual-qa-loop.md) | Renderer and browser QA | Run repeatable targeted Playwright checks, collect renderer screenshots and fix UI inconsistencies with evidence. · [GitHub](https://github.com/G1NYU/TSUGI)
+[Impeccable (official plugin)](https://chatgpt.com/plugins/plugins_6a5028ae047081918e3dfde753112690) | ChatGPT plugins | Connected official design plugin; use it for targeted visual audits, alignment, typography, restraint and iterative polish. · [GitHub](https://github.com/pbakaus/impeccable)
 
 ## Repositories
 
+- [21st-dev/magic-mcp](https://github.com/21st-dev/magic-mcp) — 21st.dev
+- [21st-dev/skill](https://github.com/21st-dev/skill) — 21st
 - [aiwithremy/claude-skills-llm-council](https://github.com/aiwithremy/claude-skills-llm-council) — Run the Council
 - [anthropics/skills](https://github.com/anthropics/skills) — Frontend Design
 - [Atharvsinh-codez/skills](https://github.com/Atharvsinh-codez/skills) — design-to-code
@@ -490,6 +496,7 @@ Name | Group | Details
 - [EmbarkStudios/cargo-deny](https://github.com/EmbarkStudios/cargo-deny) — cargo-deny
 - [emilkowalski/skills](https://github.com/emilkowalski/skills) — Apple Design, Break UI, emil-ui-craft
 - [figma/mcp-server-guide](https://github.com/figma/mcp-server-guide) — Figma Design to Code
+- [G1NYU/TSUGI](https://github.com/G1NYU/TSUGI) — TSUGI visual QA runner
 - [greensock/gsap-skills](https://github.com/greensock/gsap-skills) — GSAP
 - [heydamir/unslop](https://github.com/heydamir/unslop) — unslop
 - [Jaksenc/icon-design](https://github.com/Jaksenc/icon-design) — Icon Design
@@ -514,7 +521,7 @@ Name | Group | Details
 - [oil-oil/oil-ui](https://github.com/oil-oil/oil-ui) — Oil UI
 - [openai/codex-security](https://github.com/openai/codex-security) — Codex Security
 - [openai/skills](https://github.com/openai/skills) — Playwright CLI skill
-- [pbakaus/impeccable](https://github.com/pbakaus/impeccable) — Impeccable, impeccable-design
+- [pbakaus/impeccable](https://github.com/pbakaus/impeccable) — Impeccable, impeccable-design, Impeccable (official plugin)
 - [remotion-dev/skills](https://github.com/remotion-dev/skills) — Remotion
 - [shadcn-ui/ui](https://github.com/shadcn-ui/ui) — shadcn
 - [trailofbits/skills](https://github.com/trailofbits/skills) — Trail of Bits Rust Review

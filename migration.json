@@ -446,6 +446,298 @@
       "source": "https://playwright.dev/docs/trace-viewer",
       "restore": "Use the official documentation; enable only in the environment where needed.",
       "notes": "Use npx playwright show-trace trace.zip on an authorized local trace. Traces may contain URLs, DOM, requests and private data; do not publish or send to an external decoder without reviewing them."
+    },
+    {
+      "name": "21st",
+      "kind": "Personal skill",
+      "status": "Restored",
+      "source": "https://github.com/21st-dev/skill/tree/f52b22843b9554c2629f29b1effee5f635ebe8db/skills/21st",
+      "restore": "Import the reviewed core skill privately; inspect pinned upstream and preserve privacy safeguards.",
+      "notes": "Official core skill adapted for local/private design references and explicit authorization. Does not connect the account or include optional publish/design-sync/video packs.",
+      "revision": "f52b22843b9554c2629f29b1effee5f635ebe8db",
+      "source_path": "skills/21st"
+    },
+    {
+      "name": "21st.dev",
+      "kind": "Reference library / optional CLI and MCP",
+      "status": "Setup required",
+      "source": "https://mcp.21st.dev/docs/connect",
+      "restore": "Use the public catalog; for a compatible local Codex client, follow official 21st plugin or CLI setup and sign in.",
+      "notes": "Public browsing works; no verified ChatGPT marketplace listing or authenticated local 21st CLI/MCP. The core personal skill is restored separately. Do not share source, private screenshots or API keys."
+    },
+    {
+      "name": "TSUGI visual QA runner",
+      "kind": "Project tool",
+      "status": "In use",
+      "source": "https://github.com/G1NYU/TSUGI/blob/683df7321b19089687b728770d0f39e09cfc6f68/docs/tsugi-visual-qa-loop.md",
+      "restore": "Use the TSUGI repository’s visual QA guide and runner on the current source checkout.",
+      "notes": "Implemented in source; focused Chromium checks passed. Native Windows acceptance is separate."
     }
-  ]
+  ],
+  "workflow": {
+    "name": "Ginyu’s Workflow",
+    "description": "The practical TSUGI toolkit, from design references to implementation, renderer QA and code review. Statuses reflect the restoration snapshot, not an automatic installation. On-demand tools and setup requirements are grouped separately.",
+    "entries": [
+      {
+        "name": "Impeccable",
+        "record": [
+          "TSUGI stack",
+          "ChatGPT plugins",
+          "Impeccable (official plugin)"
+        ],
+        "stage": "01 Design & reference",
+        "task": "Audit the actual screen, set a clear visual direction, then polish with restraint."
+      },
+      {
+        "name": "21st",
+        "record": [
+          "TSUGI stack",
+          "Agent skills",
+          "21st"
+        ],
+        "stage": "01 Design & reference",
+        "task": "Find real interface patterns and component references; adapt to TSUGI rather than paste blindly."
+      },
+      {
+        "name": "ui-ux-pro-max",
+        "record": [
+          "ChatGPT",
+          "Personal",
+          "ui-ux-pro-max"
+        ],
+        "stage": "01 Design & reference",
+        "task": "Choose layout, typography, color and accessible UI patterns from an existing design system."
+      },
+      {
+        "name": "uizze-ui",
+        "record": [
+          "ChatGPT",
+          "Personal",
+          "uizze"
+        ],
+        "stage": "01 Design & reference",
+        "task": "Research real app examples, interaction patterns, fonts and icons."
+      },
+      {
+        "name": "ux-principles",
+        "record": [
+          "Ken",
+          "Skills",
+          "ux-principles"
+        ],
+        "stage": "01 Design & reference",
+        "task": "Review affordances, motion, feedback and hierarchy using concrete UX principles."
+      },
+      {
+        "name": "ponytail",
+        "record": [
+          "Extras",
+          "Engineering",
+          "Ponytail"
+        ],
+        "stage": "02 Build & simplify",
+        "task": "Make the smallest complete change; avoid architecture and dependency churn."
+      },
+      {
+        "name": "poteto-mode",
+        "record": [
+          "pstack",
+          "Skill",
+          "poteto-mode"
+        ],
+        "stage": "02 Build & simplify",
+        "task": "Plan from the actual data model, reproduce bugs, implement and verify."
+      },
+      {
+        "name": "Context7",
+        "record": [
+          "Plugins",
+          "Tool interface",
+          "Context7"
+        ],
+        "stage": "02 Build & simplify",
+        "task": "Read current library and framework documentation before changing integrations."
+      },
+      {
+        "name": "liquid-glass",
+        "record": [
+          "Liquid Glass",
+          "Agent skill",
+          "Liquid Glass agent skill"
+        ],
+        "stage": "02 Build & simplify",
+        "task": "Use the real glass UI implementation when TSUGI needs refraction; retain its existing visual language."
+      },
+      {
+        "name": "Playwright CLI skill",
+        "record": [
+          "TSUGI stack",
+          "Agent skills",
+          "Playwright CLI skill"
+        ],
+        "stage": "03 Visual QA & polish",
+        "task": "Drive the real renderer and take repeatable captures; inspect layouts at desktop and compact sizes."
+      },
+      {
+        "name": "TSUGI visual QA runner",
+        "record": [
+          "TSUGI stack",
+          "Renderer and browser QA",
+          "TSUGI visual QA runner"
+        ],
+        "stage": "03 Visual QA & polish",
+        "task": "Run focused UI checks and capture screenshots through TSUGI’s project-owned harness."
+      },
+      {
+        "name": "unslop",
+        "record": [
+          "ChatGPT",
+          "Personal",
+          "unslop"
+        ],
+        "stage": "03 Visual QA & polish",
+        "task": "Remove generic or distracting AI UI details without replacing TSUGI’s identity."
+      },
+      {
+        "name": "emil-design-eng",
+        "record": [
+          "ChatGPT",
+          "Personal",
+          "emil-ui-craft"
+        ],
+        "stage": "03 Visual QA & polish",
+        "task": "Refine micro-interactions, animation, transitions and component behavior."
+      },
+      {
+        "name": "make-interfaces-feel-better",
+        "record": [
+          "ChatGPT",
+          "Personal",
+          "make-interfaces-feel-better"
+        ],
+        "stage": "03 Visual QA & polish",
+        "task": "Polish small spacing, typography, surface and feedback defects."
+      },
+      {
+        "name": "text-animations",
+        "record": [
+          "Ken",
+          "Skills",
+          "text-animations"
+        ],
+        "stage": "03 Visual QA & polish",
+        "task": "Use meaningful and restrained text motion when the interface calls for it."
+      },
+      {
+        "name": "web-design-guidelines",
+        "record": [
+          "ChatGPT",
+          "Personal",
+          "web-design-guidelines"
+        ],
+        "stage": "04 Review & ship",
+        "task": "Review keyboard access, contrast, responsive behavior and UI code against interface guidelines."
+      },
+      {
+        "name": "thermo-nuclear-code-quality-review",
+        "record": [
+          "Extras",
+          "Engineering",
+          "Thermo-Nuclear Code Quality Review"
+        ],
+        "stage": "04 Review & ship",
+        "task": "Catch oversized files, tangled logic and fragile abstractions before shipping."
+      },
+      {
+        "name": "GitHub",
+        "record": [
+          "Plugins",
+          "Tool interface",
+          "GitHub"
+        ],
+        "stage": "04 Review & ship",
+        "task": "Inspect changes and CI, keep source history and verified release artifacts aligned."
+      },
+      {
+        "name": "TinyFish",
+        "record": [
+          "Plugins",
+          "Skill provider",
+          "tinyfish"
+        ],
+        "stage": "05 On demand & setup",
+        "task": "Use for authorized website QA and research outside the local renderer."
+      },
+      {
+        "name": "OpenArt",
+        "record": [
+          "Plugins",
+          "Skill provider",
+          "openart"
+        ],
+        "stage": "05 On demand & setup",
+        "task": "Use when original artwork or visual media is needed, not as a substitute for real UI testing."
+      },
+      {
+        "name": "21st.dev",
+        "record": [
+          "TSUGI stack",
+          "Design reference tools",
+          "21st.dev"
+        ],
+        "stage": "05 On demand & setup",
+        "task": "Browse the public reference library; connect authenticated component search/CLI/MCP only when needed."
+      },
+      {
+        "name": "Playwright Test & Codegen",
+        "record": [
+          "TSUGI stack",
+          "Renderer and browser QA",
+          "Playwright Test & Codegen"
+        ],
+        "stage": "05 On demand & setup",
+        "task": "Optional local browser test setup and recorded flow drafting, separate from the installed skill."
+      },
+      {
+        "name": "Playwright MCP",
+        "record": [
+          "TSUGI stack",
+          "Agent browser tools",
+          "Playwright MCP"
+        ],
+        "stage": "05 On demand & setup",
+        "task": "Optional structured browser control for a compatible local agent."
+      },
+      {
+        "name": "Playwright Trace Viewer",
+        "record": [
+          "TSUGI stack",
+          "Renderer and browser QA",
+          "Playwright Trace Viewer"
+        ],
+        "stage": "05 On demand & setup",
+        "task": "Optional local trace inspection for failing browser tests."
+      },
+      {
+        "name": "Microsoft WinDbg skill",
+        "record": [
+          "TSUGI stack",
+          "Native Windows",
+          "Microsoft WinDbg skill"
+        ],
+        "stage": "05 On demand & setup",
+        "task": "Recommended for genuine native Windows crash and debugging work, not renderer screenshot checks."
+      },
+      {
+        "name": "Chrome DevTools MCP for WebView2",
+        "record": [
+          "TSUGI stack",
+          "Native Windows",
+          "Chrome DevTools MCP for WebView2"
+        ],
+        "stage": "05 On demand & setup",
+        "task": "Recommended for WebView2-specific inspection on an authorized local Windows setup."
+      }
+    ]
+  }
 }

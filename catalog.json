@@ -4279,5 +4279,52 @@
     "summary": "Inspect action timelines, DOM snapshots and errors locally to reproduce failing browser tests.",
     "url": "https://playwright.dev/docs/trace-viewer",
     "usage": "Use npx playwright show-trace trace.zip on an authorized local trace. Traces may contain URLs, DOM, requests and private data; do not publish or send to an external decoder without reviewing them."
+  },
+  {
+    "name": "21st",
+    "source": "TSUGI stack",
+    "group": "Agent skills",
+    "summary": "Find real UI references and React components, compare options and review design quality with the official 21st.dev workflow.",
+    "url": "https://github.com/21st-dev/skill/tree/f52b22843b9554c2629f29b1effee5f635ebe8db/skills/21st",
+    "repo": "https://github.com/21st-dev/skill",
+    "usage": "The reviewed core skill is restored privately; it neither connects an account nor grants permission to share code. Public references are usable without MCP.",
+    "links": {
+      "21st.dev": "https://21st.dev/",
+      "Setup documentation": "https://mcp.21st.dev/docs/connect"
+    }
+  },
+  {
+    "name": "21st.dev",
+    "source": "TSUGI stack",
+    "group": "Design reference tools",
+    "summary": "Public component catalog, UI inspiration, design review, and optional authenticated 21st CLI/MCP.",
+    "url": "https://21st.dev/",
+    "repo": "https://github.com/21st-dev/magic-mcp",
+    "usage": "Official local Codex setup: codex plugin marketplace add 21st-dev/magic-mcp, then choose 21st in /plugins; sign in on first use. Alternatively review the official CLI setup. Do not install the plugin and standalone skills twice in the same agent. The ChatGPT connector is not listed here; the service is not connected. No credentials in this catalog.",
+    "links": {
+      "Official connection guide": "https://mcp.21st.dev/docs/connect",
+      "Support": "https://21st.dev/mcp/support"
+    }
+  },
+  {
+    "name": "TSUGI visual QA runner",
+    "source": "TSUGI stack",
+    "group": "Renderer and browser QA",
+    "summary": "Run repeatable targeted Playwright checks, collect renderer screenshots and fix UI inconsistencies with evidence.",
+    "url": "https://github.com/G1NYU/TSUGI/blob/683df7321b19089687b728770d0f39e09cfc6f68/docs/tsugi-visual-qa-loop.md",
+    "repo": "https://github.com/G1NYU/TSUGI",
+    "usage": "Build the actual standalone renderer first; run node tools/visual-qa/run.mjs in the current TSUGI source branch. This is a project tool, not a ChatGPT plugin. The screenshot and assertion checks do not replace native Windows/WebView2 verification.",
+    "links": {
+      "Verified source branch": "https://github.com/G1NYU/TSUGI/tree/fix/music-visual-cohesion"
+    }
+  },
+  {
+    "name": "Impeccable (official plugin)",
+    "source": "TSUGI stack",
+    "group": "ChatGPT plugins",
+    "summary": "Connected official design plugin; use it for targeted visual audits, alignment, typography, restraint and iterative polish.",
+    "url": "https://chatgpt.com/plugins/plugins_6a5028ae047081918e3dfde753112690",
+    "repo": "https://github.com/pbakaus/impeccable",
+    "usage": "Connect the official plugin in the target workspace. This is distinct from the blocked raw skill import."
   }
 ]

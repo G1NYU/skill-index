@@ -31,6 +31,7 @@ Resource | Kind | Restore method | Notes
 [text-animations](https://kenisbuilding.com/resources#text-animations-md) | Personal skill | Open Ken’s resource and use Copy skill. Save or import the skill file privately. | Author invites personal copying; original private ken-prefixed adaptations were not recovered. Public index does not republish the skill body.
 [ux-principles](https://kenisbuilding.com/resources#ux-principles-md) | Personal skill | Open Ken’s resource and use Copy skill. Save or import the skill file privately. | Author invites personal copying; original private ken-prefixed adaptations were not recovered. Public index does not republish the skill body.
 [Playwright CLI skill](https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/playwright) · `49f948faa925` | Personal skill | Restore the private skill ZIP or pinned upstream path; provision browser runtime separately. | Restore the pinned skill ZIP; use the bundled wrapper on an authorized browser target when Node/npm and browser binaries are available. Prefer task-scoped profiles; do not copy credentials or signed-in profiles. Hosted browser access remains independent.
+[21st](https://github.com/21st-dev/skill/tree/f52b22843b9554c2629f29b1effee5f635ebe8db/skills/21st) · `f52b22843b95` | Personal skill | Import the reviewed core skill privately; inspect pinned upstream and preserve privacy safeguards. | Official core skill adapted for local/private design references and explicit authorization. Does not connect the account or include optional publish/design-sync/video packs.
 
 ## Connected
 
@@ -100,3 +101,73 @@ Resource | Kind | Restore method | Notes
 [Playwright Test & Codegen](https://playwright.dev/docs/codegen-intro) | Optional resource | Use the official documentation; enable only in the environment where needed. | Use TSUGI’s existing Playwright setup; run npx playwright test or npx playwright codegen <local-test-url> from the project. Do not initialize a second test suite. Browser tests cannot prove native WebView2/mpv behavior.
 [Playwright MCP](https://github.com/microsoft/playwright-mcp) | Optional resource | Use the official documentation; enable only in the environment where needed. | Optional alternative to the CLI. Review and pin the package version before enabling. For local Codex only, the upstream setup pattern is codex mcp add playwright -- npx -y @playwright/mcp@latest --isolated. Keep browser profiles, secrets and executable code private; no automatic enablement.
 [Playwright Trace Viewer](https://playwright.dev/docs/trace-viewer) | Optional resource | Use the official documentation; enable only in the environment where needed. | Use npx playwright show-trace trace.zip on an authorized local trace. Traces may contain URLs, DOM, requests and private data; do not publish or send to an external decoder without reviewing them.
+
+## Setup required
+
+Resource | Kind | Restore method | Notes
+---|---|---|---
+[21st.dev](https://mcp.21st.dev/docs/connect) | Reference library / optional CLI and MCP | Use the public catalog; for a compatible local Codex client, follow official 21st plugin or CLI setup and sign in. | Public browsing works; no verified ChatGPT marketplace listing or authenticated local 21st CLI/MCP. The core personal skill is restored separately. Do not share source, private screenshots or API keys.
+
+## In use
+
+Resource | Kind | Restore method | Notes
+---|---|---|---
+[TSUGI visual QA runner](https://github.com/G1NYU/TSUGI/blob/683df7321b19089687b728770d0f39e09cfc6f68/docs/tsugi-visual-qa-loop.md) | Project tool | Use the TSUGI repository’s visual QA guide and runner on the current source checkout. | Implemented in source; focused Chromium checks passed. Native Windows acceptance is separate.
+
+## Ginyu’s Workflow
+
+The practical TSUGI toolkit, from design references to implementation, renderer QA and code review. Statuses reflect the restoration snapshot, not an automatic installation. On-demand tools and setup requirements are grouped separately.
+
+[Open the one-click collection](https://g1nyu.github.io/skill-index/#ginyus-workflow)
+
+
+### 01 Design & reference
+
+Tool | Status | What to use it for
+---|---|---
+[Impeccable](https://chatgpt.com/plugins/plugins_6a5028ae047081918e3dfde753112690) | Connected | Audit the actual screen, set a clear visual direction, then polish with restraint.
+[21st](https://github.com/21st-dev/skill/tree/f52b22843b9554c2629f29b1effee5f635ebe8db/skills/21st) | Restored | Find real interface patterns and component references; adapt to TSUGI rather than paste blindly.
+[ui-ux-pro-max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/05005b894a4aea3a95158811623df70d3e7ce00d/.claude/skills/ui-ux-pro-max) | Restored | Choose layout, typography, color and accessible UI patterns from an existing design system.
+[uizze-ui](https://github.com/uizze/uizze/tree/9295123326b889c968b5bea4913b99aef78cdc19/skills/uizze-ui) | Restored | Research real app examples, interaction patterns, fonts and icons.
+[ux-principles](https://kenisbuilding.com/resources#ux-principles-md) | Restored | Review affordances, motion, feedback and hierarchy using concrete UX principles.
+
+### 02 Build & simplify
+
+Tool | Status | What to use it for
+---|---|---
+[ponytail](https://github.com/DietrichGebert/ponytail/tree/c01848810e995f356b91dfcf5d1d24fa8c5dda67/skills/ponytail) | Restored | Make the smallest complete change; avoid architecture and dependency churn.
+[poteto-mode](https://github.com/cursor/plugins/tree/3f7f415a493a0d5d42c8a178469f0146e8e7f6a1/pstack) | Restored | Plan from the actual data model, reproduce bugs, implement and verify.
+[Context7](https://chatgpt.com/plugins/plugin_asdk_app_69ef18c674308191a2f952431f91ea61) | Connected | Read current library and framework documentation before changing integrations.
+[liquid-glass](https://github.com/bilalgursen/liquid-glass/tree/2107a389cc0afecacc98e94c3ebb935123eea4d9/skills/liquid-glass) | Restored | Use the real glass UI implementation when TSUGI needs refraction; retain its existing visual language.
+
+### 03 Visual QA & polish
+
+Tool | Status | What to use it for
+---|---|---
+[Playwright CLI skill](https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/playwright) | Restored | Drive the real renderer and take repeatable captures; inspect layouts at desktop and compact sizes.
+[TSUGI visual QA runner](https://github.com/G1NYU/TSUGI/blob/683df7321b19089687b728770d0f39e09cfc6f68/docs/tsugi-visual-qa-loop.md) | In use | Run focused UI checks and capture screenshots through TSUGI’s project-owned harness.
+[unslop](https://github.com/heydamir/unslop/tree/7b01aa91a3f0074dadc00d6d4b3d098ab12dcbfd/skills/unslop) | Restored | Remove generic or distracting AI UI details without replacing TSUGI’s identity.
+[emil-design-eng](https://github.com/emilkowalski/skills/tree/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/emil-design-eng) | Restored | Refine micro-interactions, animation, transitions and component behavior.
+[make-interfaces-feel-better](https://github.com/jakubkrehel/make-interfaces-feel-better/tree/9aa32c09fcc396e1bbcab01ab43eb25a7434f12d/skills/make-interfaces-feel-better) | Restored | Polish small spacing, typography, surface and feedback defects.
+[text-animations](https://kenisbuilding.com/resources#text-animations-md) | Restored | Use meaningful and restrained text motion when the interface calls for it.
+
+### 04 Review & ship
+
+Tool | Status | What to use it for
+---|---|---
+[web-design-guidelines](https://github.com/vercel-labs/agent-skills/tree/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/web-design-guidelines) | Restored | Review keyboard access, contrast, responsive behavior and UI code against interface guidelines.
+[thermo-nuclear-code-quality-review](https://github.com/cursor/plugins/tree/3f7f415a493a0d5d42c8a178469f0146e8e7f6a1/cursor-team-kit/skills/thermo-nuclear-code-quality-review) | Restored | Catch oversized files, tangled logic and fragile abstractions before shipping.
+[GitHub](https://chatgpt.com/plugins/plugin_connector_1p_1a69035c238881919c4190932b2df699) | Connected | Inspect changes and CI, keep source history and verified release artifacts aligned.
+
+### 05 On demand & setup
+
+Tool | Status | What to use it for
+---|---|---
+[TinyFish](https://chatgpt.com/plugins/plugin_asdk_app_695325bae7348191b58ae9349a963d22) | Connected | Use for authorized website QA and research outside the local renderer.
+[OpenArt](https://chatgpt.com/plugins/plugin_asdk_app_6a42dbbe74c081918a592a0aad65ca26) | Connected | Use when original artwork or visual media is needed, not as a substitute for real UI testing.
+[21st.dev](https://mcp.21st.dev/docs/connect) | Setup required | Browse the public reference library; connect authenticated component search/CLI/MCP only when needed.
+[Playwright Test & Codegen](https://playwright.dev/docs/codegen-intro) | Recommended / not installed | Optional local browser test setup and recorded flow drafting, separate from the installed skill.
+[Playwright MCP](https://github.com/microsoft/playwright-mcp) | Recommended / not installed | Optional structured browser control for a compatible local agent.
+[Playwright Trace Viewer](https://playwright.dev/docs/trace-viewer) | Recommended / not installed | Optional local trace inspection for failing browser tests.
+[Microsoft WinDbg skill](https://github.com/microsoft/win-dev-skills) | Recommended / not installed | Recommended for genuine native Windows crash and debugging work, not renderer screenshot checks.
+[Chrome DevTools MCP for WebView2](https://learn.microsoft.com/en-us/microsoft-edge/web-ai/devtools-mcp-server) | Recommended / not installed | Recommended for WebView2-specific inspection on an authorized local Windows setup.

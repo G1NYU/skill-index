@@ -1,6 +1,6 @@
 # Skill Index
 
-[Browse the catalog](INDEX.md) · [Repository directory](INDEX.md#repositories) · [Structured data](catalog.json) · [Restore your tool stack](MIGRATION.md) · [Migration JSON](migration.json)
+[Browse the catalog](INDEX.md) · [Repository directory](INDEX.md#repositories) · [Structured data](catalog.json) · [Restore your tool stack](MIGRATION.md) · [Migration JSON](migration.json) · [Ginyu’s Workflow](https://g1nyu.github.io/skill-index/#ginyus-workflow)
 
 Open **docs/index.html** directly in a browser. Press `/` to search. Choose a collection or group, open a record for details, or export the full JSON snapshot. The site works offline except for outbound links. All runtime assets are embedded. The page has no tracking, external scripts or credentials.
 
@@ -17,9 +17,15 @@ Extras | 3 | Ponytail, pstack and Thermo-Nuclear Code Quality Review
 [pstack](https://github.com/backnotprop/pstack/tree/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343) | 60 | Top-level skill files from the standalone mirror. Nested fixtures excluded. See the mirror README for dependencies.
 [Liquid Glass](https://liquidglass.onemorethink.dev/docs/dialog) | 23 | 21 documented React components, the full kit and one agent skill from [bilalgursen/liquid-glass](https://github.com/bilalgursen/liquid-glass).
 [Ken](https://g1nyu.github.io/skill-index/#ken) | 8 | Four first-party copy-to-file skills and four curated tools/references.
-[TSUGI stack](https://g1nyu.github.io/skill-index/#tsugi-stack) | 17 | Windows-native, renderer QA, security, engineering and optional ChatGPT plugin recommendations.
+[TSUGI stack](https://g1nyu.github.io/skill-index/#tsugi-stack) | 21 | Windows-native, renderer QA, design references, security, engineering and optional ChatGPT plugin recommendations.
 
-423 records across sources. Names may recur in different collections. GitHub links are grouped by owner and repository in the Markdown directory. Related projects are references and do not establish which version is installed.
+427 records across sources. Names may recur in different collections. GitHub links are grouped by owner and repository in the Markdown directory. Related projects are references and do not establish which version is installed.
+
+## Ginyu’s Workflow
+
+[Open Ginyu’s Workflow](https://g1nyu.github.io/skill-index/#ginyus-workflow) using its prominent shortcut. This cross-reference groups 26 existing catalog records into design and reference, implementation, visual QA, review, and on-demand setup. Each card shows its snapshot status and practical TSUGI use; its details link to the verified migration source. It does not duplicate records or install anything. The 14 restored personal skills, five connected plugins and the project visual QA runner are represented, with optional tooling set apart.
+
+21st.dev is indexed as both the official core reference skill and the external catalog/CLI/MCP service. The reviewed core personal skill was restored; authenticated CLI/MCP is not connected. Public references are accessible independently. Use the [official connection guide](https://mcp.21st.dev/docs/connect) in a compatible coding client if needed; do not install both overlapping skill and plugin copies, share code unnecessarily, or store API keys in the index.
 
 ## Liquid Glass
 
@@ -54,7 +60,7 @@ Commands reflect the listings or supplied installation instructions. Inspect ups
 
 ## Maintaining the site
 
-Edit catalog.json for resources and migration.json for the restoration snapshot. Each catalog record requires name, source, group and summary. Optional fields include repo, url, links, install, usage, example, props, author, pricing, platforms, related and members. Keep source, group and name unique together. For new source collections also update the filter list in template.html.
+Edit catalog.json for resources and migration.json for the restoration snapshot and Ginyu’s Workflow cross-reference. Each catalog record requires name, source, group and summary. Optional fields include repo, url, links, install, usage, example, props, author, pricing, platforms, related and members. Keep source, group and name unique together. For new source collections also update the filter list in template.html.
 
 Run `python3 build.py` with Python 3.10+ to validate the key structure and HTTPS links, then regenerate INDEX.md, MIGRATION.md and docs/index.html. Review the diff, test search and details at desktop and mobile widths, and commit both generated files. The generator does not fetch new data.
 

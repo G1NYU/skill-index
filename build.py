@@ -13,6 +13,12 @@ for x in migration['entries']:
  u=urlparse(x['source'])
  assert u.scheme=='https' and u.hostname and not u.username
 def mdcell(v):return str(v).replace('|','&#124;').replace('\n','<br>')
+workflow=migration['workflow']
+keys={(x['source'],x['group'],x['name']) for x in rows}
+byname={x['name']:x for x in migration['entries']}
+assert len({tuple(x['record']) for x in workflow['entries']})==len(workflow['entries'])
+assert all(tuple(x['record']) in keys and x['name'] in byname and x['stage'] and x['task'] for x in workflow['entries'])
+assert {x['name'] for x in migration['entries'] if x['status'] in {'Restored','Connected','In use'}} <= {x['name'] for x in workflow['entries']}
 mlines=['# Restore your tool stack','',f"Snapshot: **{migration['snapshot_date']}**",'',migration['purpose'],'','[Download the structured migration manifest](migration.json) · [Browse the full catalog](INDEX.md)','','## Restore in this order','']
 mlines += [f"{i}. {rule}" for i,rule in enumerate(migration['restore_order'],1)]
 for status in dict.fromkeys(x['status'] for x in migration['entries']):
@@ -22,6 +28,13 @@ for status in dict.fromkeys(x['status'] for x in migration['entries']):
   name=f"[{x['name']}]({x['source']})"
   if x.get('revision'):name+=f" · `{x['revision'][:12]}`"
   mlines.append(' | '.join(map(mdcell,(name,x['kind'],x['restore'],x.get('notes','')))))
+mlines+=['','## Ginyu’s Workflow','',workflow['description'],'','[Open the one-click collection](https://g1nyu.github.io/skill-index/#ginyus-workflow)','']
+for stage in dict.fromkeys(x['stage'] for x in workflow['entries']):
+ mlines+=['','### '+stage,'','Tool | Status | What to use it for','---|---|---']
+ for x in workflow['entries']:
+  if x['stage']!=stage:continue
+  e=byname[x['name']]
+  mlines.append(' | '.join(map(mdcell,(f"[{x['name']}]({e['source']})",e['status'],x['task']))))
 (root/'MIGRATION.md').write_text('\n'.join(mlines)+'\n')
 
 assert len({(x['source'],x['group'],x['name']) for x in rows})==len(rows)
