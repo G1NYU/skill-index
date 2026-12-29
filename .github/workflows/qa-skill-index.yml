@@ -1,0 +1,26 @@
+name: Skill Index browser QA
+on:
+  push:
+    branches: [research/qa-skill-index-redesign]
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 build.py
+      - run: npm install --no-save --ignore-scripts playwright@1.58.2
+      - run: npx playwright install --with-deps chromium
+      - run: |
+          python3 -m http.server 8765 -d docs > /tmp/skill-index-http.log 2>&1 &
+          node qa-skill-index.mjs
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: skill-index-rendered
+          path: |
+            qa-evidence/
+            docs/index.html
+            INDEX.md
+            MIGRATION.md
