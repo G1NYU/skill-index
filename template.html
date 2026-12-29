@@ -50,7 +50,7 @@ h1{font:790 clamp(42px,4.5vw,74px)/1.07 Manrope,sans-serif;letter-spacing:-.04em
 #workflowShortcut>svg:first-child{width:28px;height:28px}#workflowShortcut>svg:last-child{width:18px;height:18px;align-self:center}
 #workflowShortcut span{display:block;line-height:1.3}
 #workflowShortcut small{font-size:12px;font-weight:500;color:#3e4c27;display:block;margin-top:3px}
-.search{grid-column:1/-1;width:100%;display:flex;align-items:center;gap:12px;background:var(--panel);border:1px solid #aeb5a2;min-height:52px;padding:0 15px;border-radius:5px;color:var(--sub)}
+.search{grid-column:1/-1;width:100%;min-width:0;display:flex;align-items:center;gap:12px;background:var(--panel);border:1px solid #aeb5a2;min-height:52px;padding:0 15px;border-radius:5px;color:var(--sub)}
 .search svg{width:20px;height:20px}
 .search:focus-within{border-color:#536a17;outline:1px solid #536a17;outline-offset:1px}
 input{flex:1;outline:none!important;color:var(--ink);height:50px;caret-color:#536a17;font-size:15px}
@@ -141,9 +141,9 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;padding:16px;border:1px solid va
  .bar{height:64px}.bar .flex{gap:6px}#openNav svg{width:22px;height:22px}.nav{min-height:44px}
 }
 @media(max-width:700px){
- .hero{padding-top:26px;grid-template-columns:1fr;gap:0}
+ .hero{padding-top:26px;grid-template-columns:minmax(0,1fr);gap:0}
  h1{font-size:44px}.hero p{margin:8px 0 17px;font-size:14px}
- #workflowShortcut{grid-column:1;grid-row:auto;justify-self:stretch;margin-bottom:19px;height:58px;min-height:58px;grid-template-columns:23px 1fr 18px;align-items:center;padding:10px 14px}
+ #workflowShortcut{grid-column:1;grid-row:auto;justify-self:stretch;margin-bottom:19px;height:58px;min-height:58px;grid-template-columns:23px minmax(0,1fr) 18px;align-items:center;padding:10px 14px}
  .toolbar{align-items:flex-start;flex-direction:column;gap:12px;margin-top:21px;min-height:0;padding-bottom:13px}
  .controls{width:100%}.filter{flex:1;max-width:none;min-width:0}
  .rows .card{grid-template-columns:minmax(0,1fr) 124px;gap:12px}
