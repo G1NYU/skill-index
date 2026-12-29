@@ -1,0 +1,6 @@
+# Skill Index interface
+A developer reference library, not a showcase dashboard. The source of truth is the committed JSON catalogue and migration manifest. Its readers search, compare, save and inspect commands without installing anything.
+
+The new design uses an ink-and-paper reference directory: deep forest-ink navigation, warm paper reading surface, a precise acid-chartreuse active state and workflow shortcut. It intentionally makes the actual resource names and their group labels the visual focus. Contemporary Manrope headings and Inter metadata use the existing self-hosted fonts; Lucide symbols are used consistently and not as decoration. The default catalogue remains a dense ruled list with a grid alternative. Curated collections, source filters and restore setup retain their existing meanings, and links/statuses remain factual. No third-party runtime scripts or font requests.
+
+Interaction: restrained color feedback, visible keyboard focus, native dialog isolation, direct search with / or Ctrl/Cmd+K, responsive drawer with an inert background. No moving list items or animated filter changes. Reduced motion removes transitions. On small screens every row remains a usable title/description with separate bookmark and copy controls.
