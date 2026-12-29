@@ -92,6 +92,19 @@ Name | Group | Details
 [Ponytail](https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail/SKILL.md) | Engineering | Choose the smallest change that fully solves a coding task. Check existing capabilities before adding code or dependencies. · [GitHub](https://github.com/DietrichGebert/ponytail) · `npx skills add DietrichGebert/ponytail`
 [pstack](https://github.com/cursor/plugins/blob/main/pstack/skills/poteto-mode/SKILL.md) | Engineering | A standalone mirror of Cursor’s engineering toolkit. Start with poteto-mode for the full workflow or inspect individual skills and their dependencies. · [GitHub](https://github.com/backnotprop/pstack) · `npx skills add backnotprop/pstack`
 [Thermo-Nuclear Code Quality Review](https://github.com/cursor/plugins/blob/main/cursor-team-kit/skills/thermo-nuclear-code-quality-review/SKILL.md) | Engineering | Review maintainability, especially weak abstractions, sprawling files and tangled conditionals. · [GitHub](https://github.com/cursor/plugins) · `npx skills add cursor/plugins --skill thermo-nuclear-code-quality-review`
+[Dimensional Drawing](https://github.com/enesozturk/dimensional-drawing) | Agent skills | Generate measured Apple-style technical drawings of UI components, including spacing, radii, layers and viewport placement. · [GitHub](https://github.com/enesozturk/dimensional-drawing)
+[Canvas UI](https://github.com/DavidHDev/canvas-ui) | UI libraries | Framework-agnostic canvas components and WebGL/WebGPU effects for live HTML interfaces, including fluid simulations and shader scenes. · [GitHub](https://github.com/DavidHDev/canvas-ui)
+[Looseleaf](https://github.com/kevintngo/looseleaf) | UI libraries | A shadcn-compatible React component registry with a hand-drawn paper aesthetic, Radix semantics, and accessible layout blocks. · [GitHub](https://github.com/kevintngo/looseleaf)
+[GSAP animation library](https://github.com/greensock/GSAP) | Motion | JavaScript animation runtime for DOM, SVG, canvas and WebGL, with timelines and ScrollTrigger for coordinated motion. · [GitHub](https://github.com/greensock/GSAP)
+[Tegaki](https://github.com/gkurt/tegaki) | Motion | Animate text like handwriting using arbitrary supported fonts, without manually drawing the paths. · [GitHub](https://github.com/gkurt/tegaki)
+[ascii.rest](https://github.com/bas3line/ascii) | Creative coding | TypeScript animated ASCII art components for React, Next.js, Astro and plain HTML. · [GitHub](https://github.com/bas3line/ascii)
+[CSS Doodle](https://github.com/css-doodle/css-doodle) | Creative coding | CSS web component for generating procedural grids, patterns, textures and artwork using math and randomness. · [GitHub](https://github.com/css-doodle/css-doodle)
+[Spectral.js](https://github.com/rvanwijnen/spectral.js) | Creative coding | Paint-like pigment color mixing in JavaScript using the Kubelka–Munk absorption and scattering model. · [GitHub](https://github.com/rvanwijnen/spectral.js)
+[GLSL Studies](https://github.com/gokayfem/glsl-studies) | Creative coding | Collection of 1,000 procedural GLSL ES 3.00 and WebGL2 animated shader studies, with source and previews. · [GitHub](https://github.com/gokayfem/glsl-studies)
+[MapToPoster](https://github.com/originalankur/maptoposter) | Creative coding | Generate minimalist geographic map posters for cities, with customizable themes and exported artwork. · [GitHub](https://github.com/originalankur/maptoposter)
+[three.js](https://github.com/mrdoob/three.js) | Creative coding | General-purpose JavaScript 3D graphics library with WebGL and WebGPU renderers, plus scene, material and geometry tools. · [GitHub](https://github.com/mrdoob/three.js)
+[Pixelcore](https://github.com/xikhar/pixelcore) | Agent skills | Agent skill for layered pixel art, animated characters, games, seamless loops and exports using a bundled WebGL2 engine. · [GitHub](https://github.com/xikhar/pixelcore)
+[Anatomy](https://github.com/wheresryan22/anatomy) | Agent skills | Agent skill for precise interactive isometric illustrations of machines and systems, producing SVG and optional WebGL effects. · [GitHub](https://github.com/wheresryan22/anatomy)
 
 ## Logiaweb
 
@@ -487,22 +500,30 @@ Name | Group | Details
 - [anthropics/skills](https://github.com/anthropics/skills) — Frontend Design
 - [Atharvsinh-codez/skills](https://github.com/Atharvsinh-codez/skills) — design-to-code
 - [backnotprop/pstack](https://github.com/backnotprop/pstack) — pstack, architect, arena, automate-me, benchmark-checklist, blast-radius, bro, correct, create-formal-verification-skill, create-verification-skill, figure-it-out, how, in-your-own-words, interrogate, ketchup-video, ketchup, maintain-formal-verification-skill, maintain-verification-skill, make-bot-ui, no-comments, no-prose, poteto-help, poteto-mode, principle-attack-the-premise, principle-boundary-discipline, principle-build-the-lever, principle-encode-lessons-in-structure, principle-exhaust-the-design-space, principle-experience-first, principle-explain-the-number, principle-fix-root-causes, principle-foundational-thinking, principle-guard-the-context-window, principle-laziness-protocol, principle-make-operations-idempotent, principle-migrate-callers-then-delete-legacy-apis, principle-minimize-reader-load, principle-model-the-domain, principle-never-block-on-the-human, principle-outcome-oriented-execution, principle-prove-it-works, principle-redesign-from-first-principles, principle-separate-before-serializing-shared-state, principle-sequence-verifiable-units, principle-subtract-before-you-add, principle-test-behavior-not-implementation, principle-type-system-discipline, recall, reflect, reframe, setup-pstack, sharpen, show-me-your-work, statechart, swarm, tdd, teach, technical-writing, typescript-best-practices, unslop, why
+- [bas3line/ascii](https://github.com/bas3line/ascii) — ascii.rest
 - [benjitaylor/agentation](https://github.com/benjitaylor/agentation) — Agentation
 - [benjitaylor/skills](https://github.com/benjitaylor/skills) — Stageshow
 - [bilalgursen/liquid-glass](https://github.com/bilalgursen/liquid-glass) — Liquid Glass UI, Liquid Glass agent skill, GlassButton, GlassActionButton, GlassTabs, GlassBadge, GlassSlideToConfirm, GlassCard, RangeSlider, Switch, Checkbox, GlassSelect, GlassButtonGroup, GlassDropdownMenu, GlassPopover, GlassMenu, GlassSearch, GlassInput, GlassDialog, GlassAccordion, GlassToaster, GlassDateReel, sweepPage
 - [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) — Chrome DevTools MCP for WebView2
+- [css-doodle/css-doodle](https://github.com/css-doodle/css-doodle) — CSS Doodle
 - [cursor/plugins](https://github.com/cursor/plugins) — pstack, Thermo-Nuclear Code Quality Review
+- [DavidHDev/canvas-ui](https://github.com/DavidHDev/canvas-ui) — Canvas UI
 - [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — Ponytail
 - [EmbarkStudios/cargo-deny](https://github.com/EmbarkStudios/cargo-deny) — cargo-deny
 - [emilkowalski/skills](https://github.com/emilkowalski/skills) — Apple Design, Break UI, emil-ui-craft
+- [enesozturk/dimensional-drawing](https://github.com/enesozturk/dimensional-drawing) — Dimensional Drawing
 - [figma/mcp-server-guide](https://github.com/figma/mcp-server-guide) — Figma Design to Code
 - [G1NYU/TSUGI](https://github.com/G1NYU/TSUGI) — TSUGI visual QA runner
+- [gkurt/tegaki](https://github.com/gkurt/tegaki) — Tegaki
+- [gokayfem/glsl-studies](https://github.com/gokayfem/glsl-studies) — GLSL Studies
+- [greensock/GSAP](https://github.com/greensock/GSAP) — GSAP animation library
 - [greensock/gsap-skills](https://github.com/greensock/gsap-skills) — GSAP
 - [heydamir/unslop](https://github.com/heydamir/unslop) — unslop
 - [Jaksenc/icon-design](https://github.com/Jaksenc/icon-design) — Icon Design
 - [jakubkrehel/make-interfaces-feel-better](https://github.com/jakubkrehel/make-interfaces-feel-better) — Make Interfaces Feel Better, make-interfaces-feel-better
 - [joshpuckett/dialkit](https://github.com/joshpuckett/dialkit) — DialKit
 - [juliobsz/skills](https://github.com/juliobsz/skills) — Awwwards
+- [kevintngo/looseleaf](https://github.com/kevintngo/looseleaf) — Looseleaf
 - [kubai087/kubai-icons](https://github.com/kubai087/kubai-icons) — Kubai Icons
 - [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) — Cinetic
 - [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) — Taste, design-taste-frontend
@@ -515,17 +536,22 @@ Name | Group | Details
 - [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) — Playwright MCP
 - [microsoft/win-dev-skills](https://github.com/microsoft/win-dev-skills) — Microsoft WinDbg skill, Microsoft WinApp CLI skill
 - [microsoft/winappcli](https://github.com/microsoft/winappcli) — Microsoft WinApp CLI skill
+- [mrdoob/three.js](https://github.com/mrdoob/three.js) — three.js
 - [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) — ui-ux-pro-max
 - [Nutlope/hallmark](https://github.com/Nutlope/hallmark) — hallmark
 - [obra/superpowers](https://github.com/obra/superpowers) — Superpowers
 - [oil-oil/oil-ui](https://github.com/oil-oil/oil-ui) — Oil UI
 - [openai/codex-security](https://github.com/openai/codex-security) — Codex Security
 - [openai/skills](https://github.com/openai/skills) — Playwright CLI skill
+- [originalankur/maptoposter](https://github.com/originalankur/maptoposter) — MapToPoster
 - [pbakaus/impeccable](https://github.com/pbakaus/impeccable) — Impeccable, impeccable-design, Impeccable (official plugin)
 - [remotion-dev/skills](https://github.com/remotion-dev/skills) — Remotion
+- [rvanwijnen/spectral.js](https://github.com/rvanwijnen/spectral.js) — Spectral.js
 - [shadcn-ui/ui](https://github.com/shadcn-ui/ui) — shadcn
 - [trailofbits/skills](https://github.com/trailofbits/skills) — Trail of Bits Rust Review
 - [uizze/uizze](https://github.com/uizze/uizze) — uizze
 - [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) — Web Design Guidelines, web-design-guidelines, Vercel React Best Practices
 - [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) — Awesome Design MD
 - [webpro-nl/knip](https://github.com/webpro-nl/knip) — Knip MCP
+- [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) — Anatomy
+- [xikhar/pixelcore](https://github.com/xikhar/pixelcore) — Pixelcore

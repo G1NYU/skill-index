@@ -13,13 +13,13 @@ Plugins | 46 | 37 skill providers and 9 other tool interfaces. A provider can ex
 Environment | 5 | Local skills in the original snapshot, excluding duplicate personal skill mounts
 [Logiaweb](https://logiaweb.net/hub/library/skills) | 25 | All listing pages, including author, category, price, compatibility, related entries, destination and setup notes. 24 GitHub links and one Limora workflow.
 [Magic UI](https://magicui.design/docs/components/pointer) | 78 | Pointer installation, usage, props, example variants and documentation links. The 77 other component links are navigation references only.
-Extras | 3 | Ponytail, pstack and Thermo-Nuclear Code Quality Review
+Extras | 16 | Three engineering tools and 13 verified public design, motion, component, creative-coding and agent-skill repositories. The additional resources are references, not installed tools.
 [pstack](https://github.com/backnotprop/pstack/tree/8dc8b6a4d148e04599f0f09ea5043e7a8f87a343) | 60 | Top-level skill files from the standalone mirror. Nested fixtures excluded. See the mirror README for dependencies.
 [Liquid Glass](https://liquidglass.onemorethink.dev/docs/dialog) | 23 | 21 documented React components, the full kit and one agent skill from [bilalgursen/liquid-glass](https://github.com/bilalgursen/liquid-glass).
 [Ken](https://g1nyu.github.io/skill-index/#ken) | 8 | Four first-party copy-to-file skills and four curated tools/references.
 [TSUGI stack](https://g1nyu.github.io/skill-index/#tsugi-stack) | 21 | Windows-native, renderer QA, design references, security, engineering and optional ChatGPT plugin recommendations.
 
-427 records across sources. Names may recur in different collections. GitHub links are grouped by owner and repository in the Markdown directory. Related projects are references and do not establish which version is installed.
+440 records across sources. Names may recur in different collections. GitHub links are grouped by owner and repository in the Markdown directory. Related projects are references and do not establish which version is installed.
 
 ## Ginyu’s Workflow
 

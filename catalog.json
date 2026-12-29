@@ -4326,5 +4326,151 @@
     "url": "https://chatgpt.com/plugins/plugins_6a5028ae047081918e3dfde753112690",
     "repo": "https://github.com/pbakaus/impeccable",
     "usage": "Connect the official plugin in the target workspace. This is distinct from the blocked raw skill import."
+  },
+  {
+    "name": "Dimensional Drawing",
+    "source": "Extras",
+    "group": "Agent skills",
+    "summary": "Generate measured Apple-style technical drawings of UI components, including spacing, radii, layers and viewport placement.",
+    "url": "https://github.com/enesozturk/dimensional-drawing",
+    "repo": "https://github.com/enesozturk/dimensional-drawing",
+    "usage": "Optional agent skill and companion motion workflow. Not installed or reviewed for execution; use the upstream examples and inspect actual rendered measurements before relying on drawings."
+  },
+  {
+    "name": "Canvas UI",
+    "source": "Extras",
+    "group": "UI libraries",
+    "summary": "Framework-agnostic canvas components and WebGL/WebGPU effects for live HTML interfaces, including fluid simulations and shader scenes.",
+    "url": "https://github.com/DavidHDev/canvas-ui",
+    "repo": "https://github.com/DavidHDev/canvas-ui",
+    "usage": "Optional component reference, not an installed skill. The upstream uses MIT with Commons Clause; review its restrictions before copying or shipping code.",
+    "links": {
+      "Project site": "https://canvasui.dev/",
+      "License": "https://github.com/DavidHDev/canvas-ui/blob/main/LICENSE.md"
+    }
+  },
+  {
+    "name": "Looseleaf",
+    "source": "Extras",
+    "group": "UI libraries",
+    "summary": "A shadcn-compatible React component registry with a hand-drawn paper aesthetic, Radix semantics, and accessible layout blocks.",
+    "url": "https://github.com/kevintngo/looseleaf",
+    "repo": "https://github.com/kevintngo/looseleaf",
+    "usage": "Optional UI reference; not installed. Use selected patterns rather than replacing an established product’s visual language.",
+    "links": {
+      "Project site": "https://kevintngo.github.io/looseleaf/"
+    }
+  },
+  {
+    "name": "GSAP animation library",
+    "source": "Extras",
+    "group": "Motion",
+    "summary": "JavaScript animation runtime for DOM, SVG, canvas and WebGL, with timelines and ScrollTrigger for coordinated motion.",
+    "url": "https://github.com/greensock/GSAP",
+    "repo": "https://github.com/greensock/GSAP",
+    "usage": "Actual animation library, distinct from the existing GSAP agent skill. Review the GreenSock standard license and reduced-motion behavior before reuse.",
+    "links": {
+      "Project site": "https://gsap.com",
+      "Standard license": "https://gsap.com/standard-license"
+    }
+  },
+  {
+    "name": "Tegaki",
+    "source": "Extras",
+    "group": "Motion",
+    "summary": "Animate text like handwriting using arbitrary supported fonts, without manually drawing the paths.",
+    "url": "https://github.com/gkurt/tegaki",
+    "repo": "https://github.com/gkurt/tegaki",
+    "usage": "Optional text-animation library, not installed. Preserve readable text and provide reduced-motion alternatives.",
+    "links": {
+      "Project site": "https://tegaki.ink"
+    }
+  },
+  {
+    "name": "ascii.rest",
+    "source": "Extras",
+    "group": "Creative coding",
+    "summary": "TypeScript animated ASCII art components for React, Next.js, Astro and plain HTML.",
+    "url": "https://github.com/bas3line/ascii",
+    "repo": "https://github.com/bas3line/ascii",
+    "usage": "Reference animated pieces and text-based visual techniques; not installed. Use only deliberate decorative motion and respect reduced-motion preferences.",
+    "links": {
+      "Project site": "https://ascii.rest"
+    }
+  },
+  {
+    "name": "CSS Doodle",
+    "source": "Extras",
+    "group": "Creative coding",
+    "summary": "CSS web component for generating procedural grids, patterns, textures and artwork using math and randomness.",
+    "url": "https://github.com/css-doodle/css-doodle",
+    "repo": "https://github.com/css-doodle/css-doodle",
+    "usage": "Reference generative CSS for intentional artwork. Review the MPL-2.0 obligations before copying modified source.",
+    "links": {
+      "Project site": "https://css-doodle.com"
+    }
+  },
+  {
+    "name": "Spectral.js",
+    "source": "Extras",
+    "group": "Creative coding",
+    "summary": "Paint-like pigment color mixing in JavaScript using the Kubelka–Munk absorption and scattering model.",
+    "url": "https://github.com/rvanwijnen/spectral.js",
+    "repo": "https://github.com/rvanwijnen/spectral.js",
+    "usage": "Optional color-mixing library, not installed. Useful for pigment-inspired illustration and transitions rather than ordinary UI contrast calculations.",
+    "links": {
+      "Project site": "https://spectraljs.com/"
+    }
+  },
+  {
+    "name": "GLSL Studies",
+    "source": "Extras",
+    "group": "Creative coding",
+    "summary": "Collection of 1,000 procedural GLSL ES 3.00 and WebGL2 animated shader studies, with source and previews.",
+    "url": "https://github.com/gokayfem/glsl-studies",
+    "repo": "https://github.com/gokayfem/glsl-studies",
+    "usage": "Shader learning and design reference, not an installed skill. Review the credited material, shader performance and compatibility before adopting examples."
+  },
+  {
+    "name": "MapToPoster",
+    "source": "Extras",
+    "group": "Creative coding",
+    "summary": "Generate minimalist geographic map posters for cities, with customizable themes and exported artwork.",
+    "url": "https://github.com/originalankur/maptoposter",
+    "repo": "https://github.com/originalankur/maptoposter",
+    "usage": "Standalone Python artwork tool, not installed. Preserve required map-data attribution when rendering or sharing posters."
+  },
+  {
+    "name": "three.js",
+    "source": "Extras",
+    "group": "Creative coding",
+    "summary": "General-purpose JavaScript 3D graphics library with WebGL and WebGPU renderers, plus scene, material and geometry tools.",
+    "url": "https://github.com/mrdoob/three.js",
+    "repo": "https://github.com/mrdoob/three.js",
+    "usage": "Optional 3D graphics reference, not an installed skill. Reuse an existing renderer when possible and consider device performance.",
+    "links": {
+      "Project site": "https://threejs.org/"
+    }
+  },
+  {
+    "name": "Pixelcore",
+    "source": "Extras",
+    "group": "Agent skills",
+    "summary": "Agent skill for layered pixel art, animated characters, games, seamless loops and exports using a bundled WebGL2 engine.",
+    "url": "https://github.com/xikhar/pixelcore",
+    "repo": "https://github.com/xikhar/pixelcore",
+    "usage": "Reference only; not installed or executed. Review the bundled engine and scripts before enabling this skill."
+  },
+  {
+    "name": "Anatomy",
+    "source": "Extras",
+    "group": "Agent skills",
+    "summary": "Agent skill for precise interactive isometric illustrations of machines and systems, producing SVG and optional WebGL effects.",
+    "url": "https://github.com/wheresryan22/anatomy",
+    "repo": "https://github.com/wheresryan22/anatomy",
+    "usage": "Reference only; not installed or executed. Verify geometry and technical labels against the actual subject.",
+    "links": {
+      "Project site": "https://skills.wheresryan.sh/anatomy"
+    }
   }
 ]
