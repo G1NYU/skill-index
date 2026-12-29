@@ -1,0 +1,2 @@
+# Skill Index
+Skill Index is Will's reference and migration catalogue: 440 recorded resources spanning agent skills, plugins, design and development libraries. Visitors need to find, inspect, compare, save, copy commands and restore tool setup quickly. This is a static, standalone HTML catalogue; nothing is installed by browsing it. Preserve all records, statuses, export and deep links. The audience is creative developers who can appreciate a technically real visual demonstration but should never have to use it to reach the catalogue.

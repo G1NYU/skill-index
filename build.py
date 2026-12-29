@@ -70,7 +70,13 @@ for name in ['manrope.woff2','inter.woff2']:
  mime='font/woff2'
  assert page.count('assets/'+name)==1
  page=page.replace('assets/'+name,'data:'+mime+';base64,'+base64.b64encode((assets/name).read_bytes()).decode())
-licenses='\n'.join(f.read_text() for f in sorted(assets.glob('*LICENSE.txt')))
+fontdir=root/'fonts'
+for name in ['hanken-grotesk-latin-wght-normal.woff2','ibm-plex-mono-latin-400-normal.woff2']:
+ assert page.count('fonts/'+name)==1
+ page=page.replace('fonts/'+name,'data:font/woff2;base64,'+base64.b64encode((fontdir/name).read_bytes()).decode())
+assert page.count('/*SPECIMEN*/')==1
+page=page.replace('/*SPECIMEN*/',(assets/'specimen.js').read_text())
+licenses='\n'.join(f.read_text() for f in sorted(assets.glob('*LICENSE.txt'))+sorted(fontdir.glob('*LICENSE.txt')))
 page=page.replace('</head>','<!--\n'+licenses.replace('--','- -')+'\n-->\n</head>')
 page=page.replace('/*ICONS*/',(assets/'icons.json').read_text())
 assert page.count('/*DATA*/')==1 and page.count('/*MIGRATION*/')==1
